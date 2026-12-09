@@ -13,7 +13,7 @@
     a{color:var(--accent);text-decoration:none}
     a:hover{text-decoration:underline}
     *:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-    #top-banner{background:var(--ink);color:var(--gold);display:flex;align-items:center;justify-content:space-between;padding:7px 22px;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-family:'Inter',sans-serif}
+    #top-banner{background:var(--ink);color:var(--gold);display:flex;align-items:center;justify-content:space-between;padding:7px 22px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-family:'Inter',sans-serif}
     #top-banner-right{color:rgba(232,200,74,.65)}
     #site-nav{background:var(--cream);display:flex;align-items:center;justify-content:space-between;border-bottom:3px solid var(--ink);padding:0 22px;white-space:nowrap;overflow-x:auto}
     #nav-brand{font-family:'Playfair Display',Georgia,serif;font-size:18px;font-weight:900;color:var(--ink);text-decoration:none;padding:12px 0;flex-shrink:0;line-height:1.2}
@@ -25,7 +25,7 @@
     .page-wrap{max-width:1000px;margin:0 auto;padding:32px 24px 80px}
     .page-eyebrow{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-4);margin-bottom:10px;font-family:'Inter',sans-serif}
     h1{font-family:'Playfair Display',Georgia,serif;font-size:30px;font-weight:900;margin-bottom:6px;line-height:1.2}
-    .page-sub{font-size:14px;color:var(--ink-3);margin-bottom:24px;padding-bottom:18px;border-bottom:2px solid var(--ink);font-family:'Inter',sans-serif}
+    .page-sub{font-size:16px;color:var(--ink-3);margin-bottom:24px;padding-bottom:18px;border-bottom:2px solid var(--ink);font-family:'Inter',sans-serif}
     footer{background:var(--ink);color:rgba(255,255,255,.5);font-size:12px;padding:22px 24px;text-align:center;margin-top:60px;font-family:'Inter',sans-serif}
     footer a{color:rgba(255,255,255,.75)}
     @media(max-width:600px){#top-banner{padding:6px 16px}#site-nav{padding:0 16px}#nav-brand{font-size:16px}.nav-link{padding:12px 10px;font-size:12px}.page-wrap{padding:20px 16px 60px}}
@@ -50,6 +50,7 @@
   <div class="nav-links">
     <a class="nav-link" href="/index.html">Map</a>
     <a class="nav-link active" href="/news.html" aria-current="page">All News</a>
+    <a class="nav-link" href="/screen-swaps.html">Screen Swaps</a>
     <a class="nav-link" href="/about.html">About</a>
     <a class="nav-link" href="/methodology.html">Methodology</a>
   </div>
@@ -81,7 +82,7 @@
 .nf-pill{font-size:12px;font-weight:600;padding:5px 12px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;font-family:'Inter',sans-serif;letter-spacing:.02em;transition:all .12s;line-height:1}
 .nf-pill.active,.nf-pill[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
 .nf-pill:hover{background:var(--ink);color:#fff}
-.nf-state-tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:1px 6px;margin-right:4px;color:#fff;font-family:'Inter',sans-serif}
+.nf-state-tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:1px 6px;margin-right:4px;color:#fff;font-family:'Inter',sans-serif}
 .nf-state-tag[data-region="northeast"]{background:#1a4a70}
 .nf-state-tag[data-region="southeast"]{background:#7b2d2d}
 .nf-state-tag[data-region="midwest"]{background:#2e7d4f}
@@ -102,11 +103,11 @@
 .nf-item:nth-child(even){padding-left:20px}
 .nf-item:hover .nf-item-headline,.nf-item:focus .nf-item-headline{color:var(--red)}
 .nf-item-top{display:flex;align-items:center;gap:6px;margin-bottom:5px;flex-wrap:wrap}
-.nf-item-tag{font-size:10px;font-weight:700;padding:1px 5px;text-transform:uppercase;letter-spacing:.05em;color:#fff;flex-shrink:0;font-family:'Inter',sans-serif}
+.nf-item-tag{font-size:11px;font-weight:700;padding:1px 5px;text-transform:uppercase;letter-spacing:.05em;color:#fff;flex-shrink:0;font-family:'Inter',sans-serif}
 .nf-item-tag.just-in{background:var(--red)}
 .nf-item-tag.community{background:#1a5276}
 .nf-item-headline{font-family:'Inter','Helvetica Neue',Arial,sans-serif;font-size:14px;font-weight:700;line-height:1.4;margin-bottom:4px;color:var(--ink)}
-.nf-item-summary{font-size:12px;color:var(--ink-3);line-height:1.5;margin-bottom:5px;font-family:'Inter',sans-serif}
+.nf-item-summary{font-size:13px;color:var(--ink-3);line-height:1.5;margin-bottom:5px;font-family:'Inter',sans-serif}
 .nf-item-meta{font-size:11px;color:var(--ink-4);display:flex;gap:8px;flex-wrap:wrap;font-family:'Inter',sans-serif}
 .nf-item-src{color:var(--red);font-weight:600}
 .nf-empty{padding:20px 0;color:var(--ink-4);font-style:italic;font-family:'Inter',sans-serif}
@@ -117,7 +118,7 @@
 const REGIONS={northeast:["Connecticut","Maine","Massachusetts","New Hampshire","Rhode Island","Vermont","New Jersey","New York","Pennsylvania"],southeast:["Alabama","Arkansas","Delaware","Florida","Georgia","Kentucky","Louisiana","Maryland","Mississippi","North Carolina","South Carolina","Tennessee","Virginia","West Virginia"],midwest:["Illinois","Indiana","Iowa","Kansas","Michigan","Minnesota","Missouri","Nebraska","North Dakota","Ohio","South Dakota","Wisconsin"],southwest:["Arizona","New Mexico","Oklahoma","Texas"],west:["Alaska","California","Colorado","Hawaii","Idaho","Montana","Nevada","Oregon","Utah","Washington","Wyoming"]};
 const STATE_REGION={};Object.entries(REGIONS).forEach(([r,s])=>s.forEach(st=>STATE_REGION[st]=r));
 function stateRegion(s){return STATE_REGION[s]||'midwest';}
-const CAT_LABELS={phone:{label:'📱 Phone Ban',bg:'#1a4a70',color:'#fff'},screen:{label:'💻 Screen Time',bg:'#c9282d',color:'#fff'},other:{label:'📰 Other',bg:'#888',color:'#fff'}};
+const CAT_LABELS={phone:{label:'📱 Phone Ban',bg:'#1a4a70',color:'#fff'},screen:{label:'💻 Screen Time',bg:'#c9282d',color:'#fff'},other:{label:'📰 Other',bg:'#666',color:'#fff'}};
 function categorize(a){
   const text=((a.headline||'')+(a.summary||'')+(a.url||'')).toLowerCase();
   const phone=['cell phone','cellphone','phone ban','phone-free','bell to bell','bell-to-bell','smartphone ban','smartphone policy','mobile phone','phone policy','phone storage','phone pouch','phone lock','yondr','phone restriction','phone free','phone use','personal phone','student phone'];
@@ -154,9 +155,9 @@ function renderFeed(){
   const top=items[0];const cat=categorize(top);const cc=CAT_LABELS[cat];
   feat.innerHTML=`<div class="nf-feature-eyebrow">
     ${top.state?`<span class="nf-state-tag" data-region="${stateRegion(top.state)}">${top.state}</span>`:''}
-    <span style="font-size:10px;font-weight:700;padding:1px 5px;background:${cc.bg};color:${cc.color};text-transform:uppercase;letter-spacing:.05em">${cc.label}</span>
-    ${isWithin24h(top.date)?'<span style="color:#c9282d;font-weight:700;font-size:10px">● Just In</span>':''}
-    ${top.national?'<span style="color:#1a3a54;font-weight:700;font-size:10px">🌐 National</span>':''}
+    <span style="font-size:11px;font-weight:700;padding:1px 5px;background:${cc.bg};color:${cc.color};text-transform:uppercase;letter-spacing:.05em">${cc.label}</span>
+    ${isWithin24h(top.date)?'<span style="color:#c9282d;font-weight:700;font-size:11px">● Just In</span>':''}
+    ${top.national?'<span style="color:#1a3a54;font-weight:700;font-size:11px">🌐 National</span>':''}
   </div>
   <div class="nf-feature-headline" onclick="${top.url?`window.open('${esc(top.url)}','_blank','noopener')`:''}"> ${top.headline}</div>
   <div class="nf-feature-summary">${top.summary||''}</div>
@@ -201,7 +202,7 @@ loadAndRender();
 </main>
 <footer>
   <p>© 2026 <a href="/">screentimeinschools.org</a> &nbsp;·&nbsp; <a href="/about.html">About</a> &nbsp;·&nbsp; <a href="/methodology.html">Methodology</a> &nbsp;·&nbsp; <a href="https://screentimeinschools.substack.com" target="_blank" rel="noopener">Newsletter</a></p>
-  <p style="margin-top:6px;color:rgba(255,255,255,.35)">Built with care by an educator 💙</p>
+  <p style="margin-top:6px;color:rgba(255,255,255,.6)">Built with care by an educator 💙</p>
 </footer>
 </body>
 </html>

@@ -24,7 +24,7 @@ fetch("/news-cache.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
 <style>
 /* ── TOP BANNER ── */
-#top-banner{background:var(--ink);color:var(--gold);display:flex;align-items:center;justify-content:space-between;padding:7px 22px;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-family:'Inter',sans-serif;flex-shrink:0}
+#top-banner{background:var(--ink);color:var(--gold);display:flex;align-items:center;justify-content:space-between;padding:7px 22px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-family:'Inter',sans-serif;flex-shrink:0}
 #top-banner-right{color:rgba(232,200,74,.65)}
 /* ── SITE NAV ── */
 #site-nav{background:var(--cream);display:flex;align-items:center;justify-content:space-between;border-bottom:3px solid var(--ink);padding:0 22px;white-space:nowrap;overflow-x:auto;flex-shrink:0}
@@ -42,7 +42,7 @@ fetch("/news-cache.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=
   --accent:#c9282d;--red:#c9282d;--orange:#d97a1a;--green:#2e7d4f;
   --purple:#5e3b87;--gold:#e8c84a;--navy:#1a4a70;
 }
-body{font-family:'Inter','Helvetica Neue',Arial,sans-serif;background:var(--cream);color:var(--ink);min-height:100vh;display:flex;flex-direction:column;font-size:14px}
+body{font-family:'Inter','Helvetica Neue',Arial,sans-serif;background:var(--cream);color:var(--ink);min-height:100vh;display:flex;flex-direction:column;font-size:16px}
 #skip-nav{position:absolute;top:-100px;left:16px;z-index:9999;background:var(--ink);color:#fff;padding:10px 16px;font-size:14px;font-weight:600;text-decoration:none;transition:top .15s}
 #skip-nav:focus{top:8px}
 *:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
@@ -54,7 +54,7 @@ body{font-family:'Inter','Helvetica Neue',Arial,sans-serif;background:var(--crea
 #masthead-meta{font-size:12px;color:var(--ink-4);padding:8px 0;border-top:1px solid var(--rule);display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap}
 /* MODE SWITCHER */
 #mode-switcher{background:var(--paper);border-bottom:2px solid var(--ink);padding:0 22px;display:flex;align-items:stretch;gap:0}
-#mode-switcher-label{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-4);display:flex;align-items:center;padding-right:18px;border-right:1px solid var(--rule);margin-right:0;white-space:nowrap;flex-shrink:0}
+#mode-switcher-label{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-4);display:flex;align-items:center;padding-right:18px;border-right:1px solid var(--rule);margin-right:0;white-space:nowrap;flex-shrink:0}
 .mode-btn{flex:1;padding:16px 24px;background:transparent;border:none;border-right:1px solid var(--rule);cursor:pointer;text-align:left;transition:background .15s;display:flex;align-items:center;gap:14px;position:relative;font-family:inherit}
 .mode-btn:last-child{border-right:none}
 .mode-btn:hover{background:#eee9e0}
@@ -64,7 +64,7 @@ body{font-family:'Inter','Helvetica Neue',Arial,sans-serif;background:var(--crea
 .mode-btn-text{pointer-events:none}
 .mode-btn-title{font-family:'Playfair Display',Georgia,serif;font-size:15px;font-weight:700;color:var(--ink);display:block;margin-bottom:2px;line-height:1.2;pointer-events:none}
 .mode-btn-desc{font-size:11px;color:var(--ink-4);display:block;line-height:1.4;font-style:italic;pointer-events:none}
-.mode-btn-badge{margin-left:auto;flex-shrink:0;font-size:10px;font-weight:700;padding:3px 8px;text-transform:uppercase;letter-spacing:.06em;background:var(--ink);color:#fff;display:none;pointer-events:none}
+.mode-btn-badge{margin-left:auto;flex-shrink:0;font-size:11px;font-weight:700;padding:3px 8px;text-transform:uppercase;letter-spacing:.06em;background:var(--ink);color:#fff;display:none;pointer-events:none}
 .mode-btn.active .mode-btn-badge{display:inline-block}
 /* TOOLBAR */
 #toolbar{background:var(--paper);border-bottom:1px solid var(--rule);padding:8px 22px;display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
@@ -80,11 +80,11 @@ body{font-family:'Inter','Helvetica Neue',Arial,sans-serif;background:var(--crea
 .fp[data-policy="district"].active{background:var(--green)}
 .fp[data-policy="social"].active{background:var(--purple)}
 .fp[data-policy="guidance"].active{background:#8b6e3a}
-.fp[data-policy="pending"].active,.fp[data-flt="pending"].active{background:var(--gold)}
+.fp[data-policy="pending"].active,.fp[data-flt="pending"].active{background:var(--gold);color:var(--ink)}
 .fp[data-policy="none"].active,.fp[data-flt="nolaw"].active{background:var(--ink-3)}
 .fp[data-flt="haslaw"].active{background:var(--ink)}
 .fp[data-dpolicy="ban"].active{background:var(--red)}
-.fp[data-dpolicy="cap"].active{background:var(--orange)}
+.fp[data-dpolicy="cap"].active{background:var(--orange);color:var(--ink)}
 .fp[data-dpolicy="ddist"].active{background:#1a6b58}
 .fp[data-dpolicy="advocacy"].active{background:#1a5276}
 .fp[data-dpolicy="dpend"].active{background:var(--purple)}
@@ -95,30 +95,30 @@ body{font-family:'Inter','Helvetica Neue',Arial,sans-serif;background:var(--crea
 #clrbtn{font-size:12px;color:var(--accent);background:none;border:none;cursor:pointer;text-decoration:underline;font-family:inherit}
 /* TICKER */
 #ticker-wrap{background:var(--ink);color:#fff;height:34px;display:flex;align-items:center;overflow:hidden;position:relative;border-bottom:2px solid var(--red);flex-shrink:0}
-#ticker-label{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:0 12px;height:100%;display:flex;align-items:center;white-space:nowrap;flex-shrink:0;z-index:2}
+#ticker-label{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:0 12px;height:100%;display:flex;align-items:center;white-space:nowrap;flex-shrink:0;z-index:2}
 #ticker-track-wrap{flex:1;overflow:hidden;position:relative;height:100%}
 #ticker-track{display:flex;align-items:center;height:100%;white-space:nowrap;will-change:transform}
 #ticker-track:hover{animation-play-state:paused}
 .ticker-item{font-size:12px;font-weight:500;padding:0 32px;color:#fff;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:8px;transition:color .15s}
 .ticker-item:hover{color:#ffd700}
-.ticker-state{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#ffd700;background:rgba(255,215,0,.15);padding:1px 6px}
-.ticker-sep{color:rgba(255,255,255,.3);padding:0 4px;font-size:16px}
+.ticker-state{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#ffd700;background:rgba(255,215,0,.15);padding:1px 6px}
+.ticker-sep{color:rgba(255,255,255,.5);padding:0 4px;font-size:16px}
 /* ticker scrolled via JS requestAnimationFrame */
 #ticker-wrap.hidden{display:none}
 /* BREAKING BANNER */
 #breaking-banner{display:none;background:#fdf3f3;border-bottom:2px solid var(--red);padding:10px 22px;align-items:flex-start;gap:12px;position:relative}
 #breaking-banner.visible{display:flex}
-#breaking-label{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--red);padding:3px 8px;white-space:nowrap;flex-shrink:0;margin-top:1px}
+#breaking-label{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--red);padding:3px 8px;white-space:nowrap;flex-shrink:0;margin-top:1px}
 #breaking-content{flex:1}
 #breaking-state{font-size:11px;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px}
 #breaking-headline{font-family:'Playfair Display',Georgia,serif;font-size:14px;font-weight:700;color:var(--ink);line-height:1.35;margin-bottom:2px;cursor:pointer}
 #breaking-headline:hover{text-decoration:underline;color:var(--red)}
-#breaking-summary{font-size:12px;color:var(--ink-3);line-height:1.5}
+#breaking-summary{font-size:13px;color:var(--ink-3);line-height:1.55}
 #breaking-meta{font-size:11px;color:var(--ink-4);margin-top:3px;font-style:italic}
 #breaking-close{background:none;border:none;font-size:20px;color:var(--ink-4);cursor:pointer;line-height:1;padding:0 4px;flex-shrink:0;align-self:flex-start}
 /* LEGEND */
 #legend{display:flex;gap:14px;flex-wrap:wrap;padding:10px 22px;border-bottom:1px solid var(--rule);background:var(--cream)}
-.li{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:500;color:var(--ink-2);white-space:nowrap}
+.li{display:flex;align-items:center;gap:7px;font-size:14px;font-weight:500;color:var(--ink-2);white-space:nowrap}
 .ld{width:14px;height:14px;border:1px solid rgba(0,0,0,.1);flex-shrink:0}
 /* MAIN */
 #main-content{display:flex;flex:1;min-height:480px}
@@ -134,7 +134,7 @@ body{font-family:'Inter','Helvetica Neue',Arial,sans-serif;background:var(--crea
 #map-err p{font-size:14px;color:var(--ink-3);line-height:1.6;max-width:320px}
 #map-err a{color:var(--accent)}
 /* JUST IN BADGES */
-.just-in-badge{position:absolute;background:var(--red);color:#fff;font-size:9px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 5px;pointer-events:all;cursor:pointer;white-space:nowrap;z-index:10;box-shadow:0 2px 6px rgba(0,0,0,.25);animation:badge-pulse 2s ease-in-out infinite;transform:translateX(-50%)}
+.just-in-badge{position:absolute;background:var(--red);color:#fff;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 5px;pointer-events:all;cursor:pointer;white-space:nowrap;z-index:10;box-shadow:0 2px 6px rgba(0,0,0,.25);animation:badge-pulse 2s ease-in-out infinite;transform:translateX(-50%)}
 .just-in-badge::before{content:'';position:absolute;bottom:-5px;left:50%;transform:translateX(-50%);border-left:5px solid transparent;border-right:5px solid transparent;border-top:5px solid var(--red)}
 @keyframes badge-pulse{0%,100%{box-shadow:0 2px 6px rgba(0,0,0,.25),0 0 0 0 rgba(201,40,45,.4)}50%{box-shadow:0 2px 6px rgba(0,0,0,.25),0 0 0 8px rgba(201,40,45,0)}}
 /* TOOLTIP */
@@ -158,17 +158,17 @@ body{font-family:'Inter','Helvetica Neue',Arial,sans-serif;background:var(--crea
 .pbadge{display:inline-block;font-size:11px;font-weight:700;padding:3px 9px;letter-spacing:.05em;margin-bottom:10px;text-transform:uppercase}
 .gc-label{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-4);margin-bottom:6px;margin-top:10px;border-top:1px solid var(--rule-light);padding-top:8px}
 .gdots{display:flex;gap:3px;flex-wrap:wrap;margin-bottom:10px}
-.gd{width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;transition:transform .1s}
+.gd{width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;transition:transform .1s}
 .gd.cov{background:#1a4a70;color:#fff}
-.gd.cov-d{background:var(--orange);color:#fff}
+.gd.cov-d{background:var(--orange);color:var(--ink)}
 .gd.cov-ban{background:var(--red);color:#fff}
 .gd.unc{background:var(--rule-light);color:var(--ink-4)}
 .gd.hl{transform:scale(1.2);outline:2px solid var(--gold);outline-offset:1px}
 .plaw{font-size:11px;color:var(--ink-3);font-weight:600;margin-bottom:4px;text-transform:uppercase;letter-spacing:.04em}
-.ptext{font-size:12px;color:var(--ink-2);line-height:1.65;margin-bottom:10px}
+.ptext{font-size:14px;color:var(--ink-2);line-height:1.65;margin-bottom:10px}
 /* SOURCE DISCLOSURE */
 .src-disclosure{margin-top:12px;padding-top:10px;border-top:1px solid var(--rule-light)}
-.src-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-4);margin-bottom:6px}
+.src-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-4);margin-bottom:6px}
 .src-link{display:flex;align-items:center;justify-content:space-between;font-size:11.5px;font-weight:600;color:var(--accent);background:#eaf2f8;border:1px solid #b8d4e8;padding:6px 10px;margin-bottom:4px;text-decoration:none;transition:background .12s;line-height:1.3}
 .src-link:last-child{margin-bottom:0}
 .src-link:hover{background:#d0e8f4}
@@ -181,9 +181,9 @@ body{font-family:'Inter','Helvetica Neue',Arial,sans-serif;background:var(--crea
 .dc-name{font-size:13px;font-weight:700;color:var(--ink);margin-bottom:3px;font-family:'Playfair Display',Georgia,serif}
 .dc-students{font-size:11px;color:var(--ink-4);font-weight:400}
 .dc-grades{display:flex;gap:2px;margin-bottom:6px;flex-wrap:wrap}
-.dc-g{width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;background:var(--rule-light);color:var(--ink-4)}
+.dc-g{width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;background:var(--rule-light);color:var(--ink-4)}
 .dc-g.cov{background:var(--accent);color:#fff}
-.dc-action{font-size:12px;color:var(--ink-2);line-height:1.55}
+.dc-action{font-size:13px;color:var(--ink-2);line-height:1.55}
 .dc-date{font-size:11px;color:var(--ink-4);margin-top:4px;font-style:italic}
 .dc-sources{margin-top:9px;display:flex;flex-direction:column;gap:5px}
 .dc-src-lbl{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-4);margin-bottom:2px}
@@ -196,10 +196,10 @@ body{font-family:'Inter','Helvetica Neue',Arial,sans-serif;background:var(--crea
 .news-stamp{font-size:11px;color:var(--ink-4);margin-bottom:8px;font-style:italic}
 .ni{padding:9px 0;border-bottom:1px solid var(--rule-light);animation:fi .3s ease}
 .ni:last-child{border-bottom:none}
-.nh{font-size:13px;color:var(--ink);line-height:1.4;margin-bottom:3px;font-weight:600;font-family:'Playfair Display',Georgia,serif}
+.nh{font-size:14px;color:var(--ink);line-height:1.4;margin-bottom:3px;font-weight:600;font-family:'Playfair Display',Georgia,serif}
 a.nh{display:block;text-decoration:none;color:var(--ink)}
 a.nh:hover{color:var(--accent);text-decoration:underline}
-.ns{color:var(--ink-3);font-size:12px;margin-bottom:3px;line-height:1.45}
+.ns{color:var(--ink-3);font-size:13px;margin-bottom:3px;line-height:1.5}
 .nd{font-size:11px;color:var(--ink-4);font-style:italic}
 @keyframes fi{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
 .lds{display:flex;gap:5px;padding:12px 0;align-items:center}
@@ -214,7 +214,7 @@ a.nh:hover{color:var(--accent);text-decoration:underline}
 #news-feed-header h2{font-family:'Playfair Display',Georgia,serif;font-size:22px;font-weight:700;color:var(--ink)}
 .nf-meta{font-size:11px;color:var(--ink-4);font-style:italic}
 #news-feed-filter-row{display:flex;align-items:center;gap:10px;padding:10px 22px;border-bottom:1px solid var(--rule);flex-wrap:wrap;background:var(--paper)}
-.nf-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-4);white-space:nowrap}
+.nf-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-4);white-space:nowrap}
 .nf-pill{font-size:11px;font-weight:600;padding:4px 11px;border:1px solid var(--rule);background:#fff;color:var(--ink-3);cursor:pointer;transition:all .12s;font-family:inherit}
 .nf-pill:hover{border-color:var(--ink-3);color:var(--ink)}
 .nf-pill.active{background:var(--ink);border-color:var(--ink);color:#fff}
@@ -222,8 +222,8 @@ a.nh:hover{color:var(--accent);text-decoration:underline}
 #news-feed-search:focus{border-color:var(--accent)}
 #news-feed-body{display:grid;grid-template-columns:1fr 1fr;gap:0;padding:0 22px;max-width:1400px}
 #news-feed-feature{padding:22px 28px 22px 0;border-right:1px solid var(--rule);position:sticky;top:0;align-self:start}
-.nf-feature-eyebrow{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--red);margin-bottom:6px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.nf-feature-state{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:#fff;padding:2px 7px;margin-right:4px}
+.nf-feature-eyebrow{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--red);margin-bottom:6px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.nf-feature-state{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:#fff;padding:2px 7px;margin-right:4px}
 .nf-feature-headline{font-family:'Playfair Display',Georgia,serif;font-size:22px;font-weight:700;color:var(--ink);line-height:1.3;margin-bottom:10px;cursor:pointer}
 .nf-feature-headline:hover{text-decoration:underline;color:var(--accent)}
 .nf-feature-summary{font-size:14px;color:var(--ink-3);line-height:1.7;margin-bottom:12px}
@@ -237,49 +237,49 @@ a.nh:hover{color:var(--accent);text-decoration:underline}
 .nf-item:last-child{border-bottom:none}
 .nf-item:hover .nf-item-headline{color:var(--accent);text-decoration:underline}
 .nf-item-top{display:flex;align-items:center;gap:7px;margin-bottom:4px;flex-wrap:wrap}
-.nf-item-state{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:#fff;padding:1px 6px;flex-shrink:0}
-.nf-item-tag{font-size:10px;font-weight:700;padding:1px 6px;text-transform:uppercase;letter-spacing:.06em;flex-shrink:0}
+.nf-item-state{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:#fff;padding:1px 6px;flex-shrink:0}
+.nf-item-tag{font-size:11px;font-weight:700;padding:1px 6px;text-transform:uppercase;letter-spacing:.06em;flex-shrink:0}
 .nf-item-tag.just-in{background:var(--red);color:#fff}
 .nf-item-tag.community{background:#1a5276;color:#fff}
 .nf-item-headline{font-family:'Playfair Display',Georgia,serif;font-size:14px;font-weight:700;color:var(--ink);line-height:1.35;margin-bottom:3px}
-.nf-item-summary{font-size:12px;color:var(--ink-3);line-height:1.5;margin-bottom:4px}
+.nf-item-summary{font-size:13px;color:var(--ink-3);line-height:1.5;margin-bottom:4px}
 .nf-item-meta{font-size:11px;color:var(--ink-4);font-style:italic;display:flex;gap:10px;flex-wrap:wrap}
 .nf-item-src{color:var(--accent);text-decoration:none;font-style:normal;font-weight:600}
 .nf-item-src:hover{text-decoration:underline}
 .nf-empty{padding:40px 0;text-align:center;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:14px;color:var(--ink-4)}
 #news-feed-count{padding:8px 22px;font-size:11px;color:var(--ink-4);border-bottom:1px solid var(--rule-light);font-style:italic}
 /* NEWSLETTER */
-#newsletter-section{background:#1a3a54;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);padding:40px 22px}
+#newsletter-section{background:var(--ink);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);padding:40px 22px}
 #newsletter-inner{max-width:640px;margin:0 auto;text-align:center}
-#newsletter-eyebrow{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#8ab4cc;margin-bottom:10px}
+#newsletter-eyebrow{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:10px;font-family:'Inter',sans-serif}
 #newsletter-inner h2{font-family:'Playfair Display',Georgia,serif;font-size:26px;font-weight:700;color:#fff;line-height:1.25;margin-bottom:10px}
-#newsletter-inner p{font-size:14px;color:rgba(255,255,255,.65);line-height:1.65;margin-bottom:28px;font-family:'Playfair Display',Georgia,serif;font-style:italic}
+#newsletter-inner p{font-size:14px;color:rgba(255,255,255,.65);line-height:1.65;margin-bottom:28px;font-family:'Inter',sans-serif}
 #newsletter-form{display:flex;gap:0;max-width:480px;margin:0 auto 14px}
 #newsletter-email{flex:1;padding:13px 16px;border:2px solid rgba(255,255,255,.3);border-right:none;background:rgba(255,255,255,.08);color:#fff;font-size:14px;font-family:inherit;outline:none;-webkit-appearance:none;border-radius:0}
-#newsletter-email::placeholder{color:rgba(255,255,255,.4)}
+#newsletter-email::placeholder{color:rgba(255,255,255,.55)}
 #newsletter-email:focus{border-color:rgba(255,255,255,.7)}
-#newsletter-submit{padding:13px 22px;background:#ff85a1;border:2px solid #ff85a1;color:#fff;font-size:13px;font-weight:700;font-family:inherit;text-transform:uppercase;letter-spacing:.06em;cursor:pointer;transition:all .15s;white-space:nowrap;border-radius:0}
-#newsletter-submit:hover{background:#e06080;border-color:#e06080}
+#newsletter-submit{padding:13px 22px;background:#fff;border:2px solid #fff;color:var(--ink);font-size:13px;font-weight:700;font-family:inherit;text-transform:uppercase;letter-spacing:.06em;cursor:pointer;transition:all .15s;white-space:nowrap;border-radius:0}
+#newsletter-submit:hover{background:rgba(255,255,255,.85);border-color:rgba(255,255,255,.85)}
 #newsletter-submit:disabled{opacity:.6;cursor:not-allowed}
-#newsletter-note{font-size:11px;color:rgba(255,255,255,.4);font-style:italic}
+#newsletter-note{font-size:11px;color:rgba(255,255,255,.6);font-style:italic;font-family:'Inter',sans-serif}
 #newsletter-note a{color:rgba(255,255,255,.6);text-decoration:underline}
-#newsletter-success{display:none;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);padding:16px 20px;font-size:14px;color:#fff;font-family:'Playfair Display',Georgia,serif;font-style:italic}
-#newsletter-error{display:none;font-size:12px;color:#ff85a1;margin-top:8px}
+#newsletter-success{display:none;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);padding:16px 20px;font-size:14px;color:#fff;font-family:'Inter',sans-serif}
+#newsletter-error{display:none;font-size:12px;color:rgba(255,255,255,.85);margin-top:8px;font-family:'Inter',sans-serif}
 /* FOOTER */
-#site-footer{background:var(--ink);color:#fff;border-top:3px solid #ff85a1;padding:32px 22px 24px;margin-top:0}
+#site-footer{background:var(--ink);color:#fff;border-top:3px solid rgba(255,255,255,.15);padding:32px 22px 24px;margin-top:0}
 #footer-inner{display:flex;align-items:flex-start;gap:32px;flex-wrap:wrap;max-width:1200px}
 #footer-brand{flex:1;min-width:200px}
 #footer-logo{font-family:'Playfair Display',Georgia,serif;font-size:18px;font-weight:700;color:#fff;margin-bottom:6px}
-#footer-tagline{font-size:12px;color:rgba(255,255,255,.55);line-height:1.5}
+#footer-tagline{font-size:12px;color:rgba(255,255,255,.55);line-height:1.5;font-family:'Inter',sans-serif}
 #footer-badge-wrap{flex-shrink:0}
-#woman-badge{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.2);border-left:4px solid #ff85a1;padding:14px 18px;min-width:240px}
-#woman-badge-heart{font-size:32px;line-height:1;color:#ff85a1;flex-shrink:0}
+#woman-badge{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.2);border-left:4px solid rgba(255,255,255,.4);padding:14px 18px;min-width:240px}
+#woman-badge-heart{font-size:32px;line-height:1;color:#fff;flex-shrink:0}
 #woman-badge-title{font-family:'Playfair Display',Georgia,serif;font-size:15px;font-weight:700;color:#fff;margin-bottom:3px}
 #woman-badge-sub{font-size:11px;color:rgba(255,255,255,.6);line-height:1.4}
 #footer-links{flex:1;min-width:180px;text-align:right}
 #footer-url{font-family:'Playfair Display',Georgia,serif;font-size:14px;font-weight:700;color:#fff;margin-bottom:5px}
 #footer-update{font-size:11px;color:rgba(255,255,255,.5);margin-bottom:4px}
-#footer-credit{font-size:11px;color:rgba(255,255,255,.4);font-style:italic}
+#footer-credit{font-size:11px;color:rgba(255,255,255,.6);font-style:italic}
 /* MOBILE */
 @media(max-width:768px){
   #masthead{padding:12px 16px 0}
@@ -318,7 +318,7 @@ a.nh:hover{color:var(--accent);text-decoration:underline}
   .lrow.hid{display:none}
   .lrow-sw{width:14px;height:14px;flex-shrink:0;border:1px solid rgba(0,0,0,.08)}
   .lrow-name{font-family:'Playfair Display',Georgia,serif;font-size:15px;font-weight:700;color:var(--ink);flex:1}
-  .lrow-badge{font-size:10px;font-weight:600;padding:3px 7px;text-transform:uppercase;letter-spacing:.04em;flex-shrink:0;max-width:90px;text-align:right;line-height:1.3}
+  .lrow-badge{font-size:11px;font-weight:600;padding:3px 7px;text-transform:uppercase;letter-spacing:.04em;flex-shrink:0;max-width:90px;text-align:right;line-height:1.3}
   .lrow-arrow{font-size:18px;color:var(--ink-4);flex-shrink:0}
   #side{width:100%;min-width:0;border-left:none;border-top:3px solid var(--ink);position:fixed;bottom:0;left:0;right:0;max-height:75vh;transform:translateY(100%);transition:transform .28s cubic-bezier(.4,0,.2,1);z-index:300;box-shadow:0 -6px 32px rgba(0,0,0,.15);overflow:hidden}
   #side.open{transform:translateY(0)}
@@ -373,13 +373,13 @@ a.nh:hover{color:var(--accent);text-decoration:underline}
 @keyframes dot-pulse{0%,100%{opacity:1}50%{opacity:.35}}
 #hero h1{font-family:'Playfair Display',Georgia,serif;font-size:28px;font-weight:900;line-height:1.2;color:var(--ink)}
 #hero h1 em{font-style:italic}
-#hero-sub{font-size:13px;color:var(--ink-3);line-height:1.6;font-family:'Inter',sans-serif}
+#hero-sub{font-size:14px;color:var(--ink-3);line-height:1.6;font-family:'Inter',sans-serif}
 #hero-stats{display:grid;grid-template-columns:1fr 1fr;border-top:1.5px solid var(--ink);margin-top:4px}
 .hero-stat{padding:14px 16px;border-right:1.5px solid var(--rule);border-bottom:1.5px solid var(--rule)}
 .hero-stat:nth-child(2n){border-right:none}
 .hero-stat:nth-child(n+3){border-bottom:none}
 .hero-stat-num{font-family:'Playfair Display',Georgia,serif;font-size:26px;font-weight:900;color:var(--ink);line-height:1}
-.hero-stat-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-4);margin-top:5px;font-family:'Inter',sans-serif;line-height:1.4}
+.hero-stat-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-4);margin-top:5px;font-family:'Inter',sans-serif;line-height:1.4}
 #hero-right{background:#fff;display:flex;flex-direction:column;border-left:none}
 #hero-top-stories-hdr{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--ink);padding:12px 18px;border-bottom:1.5px solid var(--ink);font-family:'Inter',sans-serif;background:#fff}
 #hero-stories-list{flex:1}
@@ -387,9 +387,9 @@ a.nh:hover{color:var(--accent);text-decoration:underline}
 .hero-story:last-child{border-bottom:none}
 .hero-story:hover{background:#f5f3ee}
 .hero-story-tags{display:flex;gap:5px;margin-bottom:5px;flex-wrap:wrap}
-.hero-story-region{font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff;padding:2px 6px}
-.hero-story-cat{font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff;padding:2px 6px}
-.hero-story-headline{font-size:13px;font-weight:700;color:var(--ink);line-height:1.35;font-family:'Inter',sans-serif;margin-bottom:3px}
+.hero-story-region{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff;padding:2px 6px}
+.hero-story-cat{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff;padding:2px 6px}
+.hero-story-headline{font-size:14px;font-weight:700;color:var(--ink);line-height:1.35;font-family:'Inter',sans-serif;margin-bottom:3px}
 .hero-story-meta{font-size:11px;color:var(--ink-4);font-family:'Inter',sans-serif}
 #hero-stories-footer{padding:10px 18px;border-top:1px solid var(--rule);font-family:'Inter',sans-serif}
 #hero-stories-footer a{color:var(--red);text-decoration:none;font-size:12px;font-weight:700}
@@ -404,7 +404,7 @@ a.nh:hover{color:var(--accent);text-decoration:underline}
 /* ── PRO-KIDS CALLOUT ── */
 #prokids{background:#fff;border:1.5px solid var(--ink);border-left:5px solid var(--gold);padding:18px 24px;margin:20px 22px;font-family:'Inter',sans-serif}
 #prokids-headline{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:5px}
-#prokids-sub{font-size:13px;color:var(--ink-3);line-height:1.65}
+#prokids-sub{font-size:14px;color:var(--ink-3);line-height:1.65}
 /* ── HERO MOBILE ── */
 @media(max-width:768px){
   #top-banner{padding:6px 16px}
@@ -429,6 +429,7 @@ a.nh:hover{color:var(--accent);text-decoration:underline}
   <div class="nav-links">
     <a class="nav-link active" href="/index.html">Map</a>
     <a class="nav-link" href="/news.html">All News</a>
+    <a class="nav-link" href="/screen-swaps.html">Screen Swaps</a>
     <a class="nav-link" href="/about.html">About</a>
     <a class="nav-link" href="/methodology.html">Methodology</a>
   </div>
@@ -518,6 +519,16 @@ a.nh:hover{color:var(--accent);text-decoration:underline}
         <button class="fp" data-dpolicy="dpend">Pending</button>
       </div>
     </div>
+    <div class="fg" id="ai-filters" style="display:none">
+      <div class="fg-label">AI policy status</div>
+      <div class="pr">
+        <button class="fp" data-aipolicy="law">State law</button>
+        <button class="fp" data-aipolicy="guidance">State guidance</button>
+        <button class="fp" data-aipolicy="taskforce">Task force / pilot</button>
+        <button class="fp" data-aipolicy="pending">Pending</button>
+        <button class="fp" data-aipolicy="district">District-led</button>
+      </div>
+    </div>
     <div class="fg">
       <div class="fg-label">Law status</div>
       <div class="pr">
@@ -555,9 +566,9 @@ a.nh:hover{color:var(--accent);text-decoration:underline}
   <div id="map-section-title">Explore the map</div>
   <div id="map-pills" role="group" aria-label="Map filter">
     <button class="map-pill active" data-filter="all" aria-pressed="true">All</button>
-    <button class="map-pill" data-filter="screen" aria-pressed="false">Screen time</button>
-    <button class="map-pill" data-filter="phone" aria-pressed="false">Phone bans</button>
-    <button class="map-pill" data-filter="pending" aria-pressed="false">Pending</button>
+    <button class="map-pill" data-filter="screen" aria-pressed="false">&#128187; Screen time</button>
+    <button class="map-pill" data-filter="phone" aria-pressed="false">&#128241; Phone bans</button>
+    <button class="map-pill" data-filter="ai" aria-pressed="false">&#129302; AI Policy</button>
   </div>
 </div>
 <div id="fstatus" role="status" aria-live="polite"><span id="ftxt"></span><button id="clrbtn">Clear all filters &#215;</button></div>
@@ -584,10 +595,12 @@ a.nh:hover{color:var(--accent);text-decoration:underline}
       <div id="stabs" role="tablist">
         <button class="stab active" data-tab="phone" role="tab" aria-selected="true">&#128241; Phone</button>
         <button class="stab" data-tab="device" role="tab" aria-selected="false">&#128187; Device</button>
+        <button class="stab" data-tab="ai" role="tab" aria-selected="false">&#129302; AI</button>
         <button class="stab" data-tab="news" role="tab" aria-selected="false">&#128240; News</button>
       </div>
       <div id="tab-phone" class="tab-pane active" role="tabpanel"></div>
       <div id="tab-device" class="tab-pane" role="tabpanel"></div>
+      <div id="tab-ai" class="tab-pane" role="tabpanel"></div>
       <div id="tab-news" class="tab-pane" role="tabpanel"></div>
     </div>
   </aside>
@@ -669,6 +682,16 @@ a.nh:hover{color:var(--accent);text-decoration:underline}
         <button class="fp" data-dpolicy="dpend">Pending</button>
       </div>
     </div>
+    <div class="fg" id="sheet-ai-filters" style="display:none">
+      <div class="fg-label">AI policy status</div>
+      <div class="pr">
+        <button class="fp" data-aipolicy="law">State law</button>
+        <button class="fp" data-aipolicy="guidance">State guidance</button>
+        <button class="fp" data-aipolicy="taskforce">Task force / pilot</button>
+        <button class="fp" data-aipolicy="pending">Pending</button>
+        <button class="fp" data-aipolicy="district">District-led</button>
+      </div>
+    </div>
     <div class="fg">
       <div class="fg-label">Law status</div>
       <div class="pr">
@@ -704,7 +727,7 @@ a.nh:hover{color:var(--accent);text-decoration:underline}
     <button id="fsheet-apply">Apply Filters</button>
   </div>
 </div>
-<div id="tip"><strong></strong><span class="tip-phone"></span><span class="tip-device"></span></div>
+<div id="tip"><strong></strong><span class="tip-phone"></span><span class="tip-device"></span><span class="tip-ai"></span></div>
 <script>
 const PHONE = {
   "Alabama":{level:"bell",law:"HB 166 (signed May 14, 2025)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Bell-to-bell ban (FOCUS Act) for all public K-12. Devices off and stored off-person from first bell to last. Exceptions for medical needs and IEPs.",sources:[{"label":"HB 166 Bill Text (LegiScan)","url":"https://legiscan.com/AL/bill/HB166/2025"},{"label":"AL Dept. of Education","url":"https://www.alsde.edu/sec/ce/Pages/focusact-all.aspx"},{"label":"Gov. Ivey Signing","url":"https://governor.alabama.gov/newsroom/2025/05/governor-ivey-signs-focus-act/"}]},
@@ -834,6 +857,60 @@ const DEVICE = {
   "Wyoming":{dlevel:"dnil",dlaw:"No statewide law",dGrades:[],dsummary:"No statewide policy on school-issued device screen time.",stateSources:[{"label":"No primary state law","url":"https://edu.wyoming.gov/"}],districts:[]}
 };
 
+// AI DATA
+const AI = {
+  "Alabama":{level:"guidance",law:"AL State Dept. of Education AI Policy Template for Local Education Agencies (2024)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Following a 2023 ALSDE AI Summit, the state released a customizable AI policy template (updated May 2024) covering strategy, governance, data privacy/security, procurement, and risk management for districts to adapt locally; it is voluntary, not a mandate.",sources:[{"label":"ALSDE AI Policy Template for LEAs (docx)","url":"https://static1.squarespace.com/static/64398599b0c21f1705fb8fb3/t/678fd217426bd7762e1de99a/1737478679458/AL+AI_PolicyTemplate_UPDATED_20240524.docx"},{"label":"Govtech: Alabama Schools Establish Committees, Rules to Deal With AI","url":"https://www.govtech.com/education/k-12/alabama-schools-establish-committees-rules-to-deal-with-ai"}]},
+  "Alaska":{level:"guidance",law:"Alaska K-12 AI Strategic Framework (Oct. 2025)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"The Dept. of Education and Early Development issued a statewide framework built on seven guiding principles (human-centered design, fair access, transparency, oversight, security, ethical use, cultural responsiveness) to guide district-level AI policy; it recommends AI literacy programs for staff and students but sets no binding mandates.",sources:[{"label":"Alaska K-12 AI Framework (State Board packet)","url":"https://education.alaska.gov/State_Board/october-2025/9.1_Alaska%20K12%20AI%20Framework_final_v2.pdf"},{"label":"EdTech Innovation Hub coverage","url":"https://www.edtechinnovationhub.com/news/alaska-becomes-32nd-us-state-to-release-k-12-ai-education-framework"}]},
+  "Arizona":{level:"guidance",law:"Generative AI Guidance for Arizona Schools and School Systems (v26.01, June 2026 rewrite; orig. published May 2024)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Developed by Northern Arizona University's Arizona Institute for Education and the Economy with Arizona Dept. of Education (ADE) staff participation and referenced by ADE's own AI resource page; it recommends AI literacy instruction and ethical/responsible-use practices for districts but is non-binding. Separately, HB4040 (2026), which would require K-12 schools to adopt formal AI-use policies, remains pending, and a related bill mandating AI-ethics instruction (HB4005) was vetoed by Gov. Hobbs in June 2026.",sources:[{"label":"AZ Dept. of Education - Artificial Intelligence (IT resource page)","url":"https://www.azed.gov/information-technology/artificial-intelligence"},{"label":"AZ GenAI Guidance v26.01 (NAU / Arizona Institute for Education and the Economy)","url":"https://in.nau.edu/wp-content/uploads/sites/359/2025/05/AZ-GenAI-Guidance-v26.01.pdf"},{"label":"Arizona HB4040 (2026) - LegiScan","url":"https://legiscan.com/AZ/bill/HB4040/2026"}]},
+  "Arkansas":{level:"law",law:"Act 848 of 2025 (HB1958) – Public Entity AI Policy Requirement",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Signed April 17, 2025, Act 848 requires all Arkansas public entities, explicitly including public school districts and open-enrollment charter schools, to adopt a formal policy on authorized AI and automated-decision-tool use with human oversight; it followed a 2025 state AI task force report recommending AI literacy and data-privacy safeguards for schools.",sources:[{"label":"LegiScan – Arkansas HB1958 (2025)","url":"https://legiscan.com/AR/bill/HB1958/2025"},{"label":"Arkansas General Assembly – HB1958 bill detail","url":"https://arkleg.state.ar.us/Bills/Detail/?id=HB1958&ddBienniumSession=2025%2F2025R"}]},
+  "California":{level:"law",law:"SB 1288 (2024) AI Working Group & AB 2876 (2024) AI Literacy Curriculum",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"SB 1288 requires a statewide AI Working Group to study AI use in public schools and report to the Legislature by 2027, while AB 2876 requires the State Board of Education to incorporate AI literacy into K-12 math, science, and history-social science curriculum frameworks and instructional materials.",sources:[{"label":"CA Legislature - SB 1288 bill text","url":"https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB1288"},{"label":"CA Legislature - AB 2876 bill text","url":"https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB2876"}]},
+  "Colorado":{level:"guidance",law:"Colorado Roadmap for AI in K-12 Education (Aug. 2024)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"There is no statewide AI mandate; the Colorado Dept. of Education hosts AI competency profiles and points districts to the Colorado Education Initiative's Roadmap for AI in K-12 Education, a non-binding resource recommending AI/data literacy be added to graduation expectations.",sources:[{"label":"CDE Artificial Intelligence resource page","url":"https://ed.cde.state.co.us/artificialintelligence"},{"label":"Colorado Roadmap for AI in K-12 Education (PDF)","url":"https://www.coloradoedinitiative.org/wp-content/uploads/2024/08/Colorado-Roadmap-for-AI-in-K-12-Education_August-2024.pdf"}]},
+  "Connecticut":{level:"law",law:"Public Act 24-151 (2024, from HB 5524)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Enacted law requires CSDE to run an AI tool pilot program (grants to five school boards, grades 7-12) during the 2024-25 school year and to develop, with the Commission for Educational Technology, a model K-12 digital citizenship curriculum addressing AI by January 1, 2025.",sources:[{"label":"CT Public Act 24-151 (full text)","url":"https://www.cga.ct.gov/2024/act/Pa/pdf/2024PA-00151-R00HB-05524-PA.PDF"},{"label":"LegiScan - CT HB05524 (2024)","url":"https://legiscan.com/CT/bill/HB05524/2024"},{"label":"CSDE AI Pilot Program press release","url":"https://portal.ct.gov/sde/press-room/press-releases/2025/csde-launches-groundbreaking-artificial-intelligence-pilot-program"}]},
+  "Delaware":{level:"guidance",law:"DE Dept. of Education Generative AI Guidance for Schools (Aug. 2024)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Developed over eight months with DDOE's Council on Educational Technology Generative AI Subcommittee, the guidance covers understanding AI, classroom integration, classroom management/academic integrity, and professional learning for districts and charter schools.",sources:[{"label":"Delaware.gov: State Releases Guidance on Generative AI in Classrooms","url":"https://news.delaware.gov/2024/08/07/state-releases-guidance-on-generative-artificial-intelligence-in-classrooms/"},{"label":"DE Dept. of Education – Generative AI in Delaware Education","url":"https://education.delaware.gov/educators/academic-support/standards-and-instruction/digital-de/instructional-resources/ai-in-delaware-education/generative-ai/"}]},
+  "Florida":{level:"law",law:"FL HB 1361 (2024, Ch. 2024-162) – AI Grant Program for Schools",grades:[6,7,8,9,10,11,12],summary:"HB 1361 funds the University of Florida Lastinger Center to award grants to school districts for AI-based tutoring tools and teacher professional learning in grades 6-12; a separate 2024 K-12 AI Task Force is developing broader guidance, and a wider 'AI Bill of Rights' bill (SB 482) died in the 2026 session.",sources:[{"label":"Florida Senate – HB 1361 (2024)","url":"https://flsenate.gov/Session/Bill/2024/1361"},{"label":"Florida K-12 AI Task Force","url":"https://fl-aitaskforce.org/"}]},
+  "Georgia":{level:"guidance",law:"GA DOE \"Leveraging AI in the K-12 Setting\" (Jan. 2025)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"GaDOE issued voluntary statewide guidance using a 'traffic light' risk framework (prohibited/caution/encouraged) for AI tools, followed by a June 2025 companion document on ethical AI use for educators; both are district-adaptive, non-mandatory frameworks.",sources:[{"label":"Georgia Dept. of Education – Artificial Intelligence","url":"https://gadoe.org/learning/artificial-intelligence/"},{"label":"AI for Education: New AI State Guidance Released","url":"https://www.aiforeducation.io/blog/new-ai-state-guidance-released"}]},
+  "Hawaii":{level:"guidance",law:"HIDOE AI Guidance for Employees and Students",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"The Hawaii Dept. of Education issued separate AI guidance for employees and for students, requiring students to have an approved, signed Technology Responsible Use Form before using school-sanctioned AI tools, and directing staff toward accountable, equitable, human-overseen AI use.",sources:[{"label":"HIDOE Artificial Intelligence page","url":"https://hawaiipublicschools.org/student-programs/artificial-intelligence/"}]},
+  "Idaho":{level:"law",law:"Idaho SB 1227 - Generative AI in Public Education Act (2026, Session Law Ch. 71)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Signed by Gov. Little on March 19, 2026 and effective July 1, 2026, SB 1227 requires districts to adopt AI-use policies aligned with a state framework, directs SDE to develop generative-AI literacy standards and educator PD, and sets AI procurement/data-privacy requirements.",sources:[{"label":"LegiScan - Idaho S1227 (2026)","url":"https://legiscan.com/ID/bill/S1227/2026"},{"label":"Idaho Dept. of Education - Artificial Intelligence page","url":"https://www.sde.idaho.gov/about-us/departments/content-and-curriculum/artificial-intelligence/"}]},
+  "Illinois":{level:"law",law:"IL Public Act 104-0399 (SB 1920) – ISBE AI Guidance Mandate",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Public Act 104-0399 directed the Illinois State Board of Education to publish statewide guidance on generative AI use in PreK-12 schools; ISBE released its resulting guidance document in July 2026, covering classroom use, student data privacy, and AI literacy while leaving specific implementation decisions to local districts.",sources:[{"label":"ISBE AI Guidance","url":"https://www.isbe.net/aiguidance"},{"label":"Illinois Public Act 104-0399","url":"https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/104-0399"}]},
+  "Indiana":{level:"law",law:"IN House Bill 1296 – AI Inventory and School Policies Act (2025)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Effective July 1, 2025, HB 1296 requires the Indiana Dept. of Education to issue AI guidelines and a model policy and maintain an inventory of at least 20 AI platforms, and requires every school corporation and charter school to adopt and publicly post its own AI use policy; it also bars penalizing students solely on AI-detector results.",sources:[{"label":"Indiana General Assembly – HB 1296 (2025)","url":"https://iga.in.gov/legislative/2025/bills/house/1296"},{"label":"LegiScan – IN HB1296","url":"https://legiscan.com/IN/bill/HB1296/2025"}]},
+  "Iowa":{level:"district",law:"No statewide law",grades:[],summary:"Iowa leaves decisions on generative-AI tool use, academic-honesty expectations, and website blocking to individual districts and their Area Education Agencies; the state has funded a district-facing AI reading-tutor pilot (Amira/EPS) but has not issued generative-AI classroom guidance or policy.",sources:[{"label":"Iowa Dept. of Education","url":"https://educate.iowa.gov/"},{"label":"Iowa Capital Dispatch – AI reading tutor program","url":"https://iowacapitaldispatch.com/briefs/iowa-department-of-education-launches-ai-powered-reading-tutor-program/"}]},
+  "Kansas":{level:"none",law:"No known state-level action",grades:[],summary:"As of late 2025, the Kansas State Department of Education had not issued AI guidance to districts and had not discussed plans to do so; AI-in-education activity in Kansas has come from university partners such as the University of Kansas rather than KSDE.",sources:[{"label":"Kansas State Dept. of Education","url":"https://www.ksde.gov/"},{"label":"CRPE – Only 13 States Are Offering Guidance for Schools","url":"https://crpe.org/ai-disrupt-ed-13-states/"}]},
+  "Kentucky":{level:"guidance",law:"KY Dept. of Education Guidance for the Use of AI in the K-12 Classroom (2024)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"KDE issued formal guidance outlining three paradigms (AI-directed, AI-supported, AI-empowered learning) for safe, secure, and responsible AI use in classrooms, among the first states to do so, with continued updates through 2025-2026.",sources:[{"label":"KY Dept. of Education – Guidance for the Use of AI in the K-12 Classroom (PDF)","url":"https://www.education.ky.gov/districts/tech/Documents/Guidance%20for%20the%20Use%20of%20AI%20in%20the%20K-12%20Classroom.pdf"},{"label":"KY Dept. of Education – AI in Kentucky Education","url":"https://www.education.ky.gov/districts/tech/Pages/A.I.-in-Kentucky-Education.aspx"}]},
+  "Louisiana":{level:"guidance",law:"LA Dept. of Education Guidance for Responsible Use of AI in K-12 Classrooms (Aug. 2024)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Based on recommendations from LDOE's AI Task Force, the guidance addresses cybersecurity, student data privacy, fairness, transparency, and professional development for school systems developing local AI policies.",sources:[{"label":"LA Dept. of Education – Guidance press release (Aug. 28, 2024)","url":"https://doe.louisiana.gov/about/2024/08/28/louisiana-releases-guidance-for-responsible-use-of-artificial-intelligence-in-k-12-classrooms"},{"label":"LA Dept. of Education – AI Guidance for K-12 Schools (PDF)","url":"https://doe.louisiana.gov/docs/default-source/technology-footprint/ldoe-ai-guidance.pdf?sfvrsn=cf9b333a_4"}]},
+  "Maine":{level:"guidance",law:"Maine DOE AI Guidance Toolkit (Feb. 2025)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Maine DOE's Office of Teaching and Learning published an interactive PreK-12 AI Guidance Toolkit pairing practical classroom scenarios with digital-citizenship and computer-science-grounded principles for responsible AI use.",sources:[{"label":"Maine DOE Newsroom - AI Guidance Toolkit release","url":"https://mainedoenews.net/2025/02/20/maine-department-of-education-releases-interactive-ai-guidance-toolkit-for-schools-and-educators/"},{"label":"Maine DOE Technology Guidance page","url":"https://www.maine.gov/doe/index.php/learning/technology/guidance"}]},
+  "Maryland":{level:"law",law:"MD AI Ready Schools Act (SB 720 / Ch. 634, 2026)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Effective June 1, 2026, the Act requires MSDE to issue statewide AI guidelines and best practices covering data privacy, academic integrity, equity, and vendor/procurement rules, requires every local school system to adopt an aligned AI policy and designate an AI coordinator, and creates the Maryland AI Education Collaborative.",sources:[{"label":"LegiScan – Maryland SB720 (2026, Enrolled)","url":"https://legiscan.com/MD/text/SB720/id/3417914"},{"label":"Maryland State Board of Education – AI Guidance","url":"https://www.marylandpublicschools.org/stateboard/Documents/2026/0224/Artificial-Intelligence-Guidance-A.pdf"}]},
+  "Massachusetts":{level:"guidance",law:"Massachusetts Guidance for Artificial Intelligence in K-12 Education (Aug. 2025)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"DESE issued statewide guidance recommending districts adopt core principles for AI use covering data privacy/FERPA-COPPA compliance, AI literacy, and educator training, with a multi-year roadmap for professional development (2025-26) and curriculum-framework integration beginning 2026.",sources:[{"label":"MA DESE - AI Guidance document (PDF)","url":"https://www.doe.mass.edu/edtech/ai/ai-guidance.pdf"},{"label":"MA DESE - AI in K-12 Schools (EdTech) page","url":"https://www.doe.mass.edu/edtech/ai/default.html"}]},
+  "Michigan":{level:"guidance",law:"MI DOE / Michigan Virtual Artificial Intelligence Guidance Resource (2026)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"In June 2026 the Michigan Dept. of Education partnered with Michigan Virtual to release a statewide AI Guidance Resource for districts, including a Comprehensive AI Guide, a 52-week phased implementation timeline, and standards for transparency and student data privacy under FERPA/COPPA.",sources:[{"label":"Michigan.gov MDE – AI Guidance Press Release","url":"https://www.michigan.gov/mde/news-and-information/press-releases/2026/06/25/mde-partners-with-mv-on-statewide-ai-guidance-for-k-12-schools"},{"label":"Michigan.gov MDE – Artificial Intelligence","url":"https://www.michigan.gov/mde/services/academic-standards/educational-technology/artificial-intelligence"}]},
+  "Minnesota":{level:"guidance",law:"MN DOE Artificial Intelligence in Education Guiding Principles",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"The Minnesota Dept. of Education publishes guiding principles and resources — developed with the Minnesota Generative AI Alliance for Education — to help districts create local AI policy covering data privacy, transparency, and equitable access, but it does not mandate a single statewide policy.",sources:[{"label":"MDE – Artificial Intelligence in Education","url":"https://education.mn.gov/MDE/dse/tech/AI/AIEd/index.htm"},{"label":"MDE – Creating Guidance","url":"https://education.mn.gov/MDE/dse/tech/AI/AIEd/CreatingGuidance/index.htm"}]},
+  "Mississippi":{level:"guidance",law:"MS Dept. of Education Artificial Intelligence: Guidance for K-12 Classrooms (2024)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"MDE released a resource guide on appropriate AI use for district leaders, school leaders, and classroom teachers, covering instructional strategies and policy considerations; separate 2026 legislation (SB 2294) will require high school computer science/CTE credit including AI instruction starting with the 2029-2030 ninth-grade class.",sources:[{"label":"MS Dept. of Education – AI Guidance for K-12 Classrooms (PDF)","url":"https://www.mdek12.org/sites/default/files/Offices/MDE/OTSS/DL/ai_guidance_final.pdf"},{"label":"MDE EdUpdate – AI Resource Guide Released","url":"https://msachieves.mdek12.org/artificial-intelligence-resource-guide-released-webinar-set-for-april-17/"}]},
+  "Missouri":{level:"guidance",law:"MO DESE Artificial Intelligence Guidance for Local Education Agencies (2025)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Released July 2025 for the 2025-26 school year, DESE's guidance recommends best practices such as always having a human review AI output for bias and accuracy, but under Missouri law districts remain free to set their own AI policies and procedures.",sources:[{"label":"Missouri DESE – AI Guidance for LEAs","url":"https://dese.mo.gov/media/pdf/artificial-intelligence-guidance-local-education-agencies"},{"label":"KY3 – Missouri AI implementation guidelines","url":"https://www.ky3.com/2025/07/18/missouris-education-department-provides-guidelines-responsible-ai-implementation-schools/"}]},
+  "Montana":{level:"guidance",law:"Montana K-12 AI Guidance (OPI, Oct. 2025)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"The Office of Public Instruction, working with the Montana Digital Academy, released a living-document guidance covering data privacy, transparency, and honest/responsible AI use in coursework, while preserving local district control over specific AI policies.",sources:[{"label":"OPI - Montana AI in K-12 Education Guidelines (PDF)","url":"https://opi.mt.gov/Portals/182/Page%20Files/Homepage/Docs/Montana%20Artificial%20Intelligence%20in%20K12%20Education%20Guidelines.pdf"},{"label":"OPI news release","url":"https://news.mt.gov/Office-of-Public-Instruction/Superintendent-Hedalen-Announces-Release-of-New-AI-Guidance-for-Montanas-K12-Schools"}]},
+  "Nebraska":{level:"district",law:"No statewide law",grades:[],summary:"Nebraska has not issued state-level generative AI guidance; individual districts (e.g., Omaha, Westside, Lincoln Public Schools) have written their own AI policies, while Educational Service Units and an NDE self-paced AI course support but do not replace local decision-making.",sources:[{"label":"Nebraska Dept. of Education","url":"https://www.education.ne.gov/"},{"label":"Nebraska Public Media – Schools debate AI regulation","url":"https://nebraskapublicmedia.org/en/news/news-articles/ai-in-nebraska-education-schools-debate-how-much-ai-regulation-is-enough/"}]},
+  "Nevada":{level:"guidance",law:"Nevada's STELLAR Pathway to AI Teaching and Learning (2025)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"The Nevada Dept. of Education, with the Nevada AI Alliance, published a 52-page ethics and principles guide (Security, Transparency, Empowerment, Learning, Leadership, Achievement, Responsible use) for PK-12 AI use, leaving specific implementation policy to districts and charter schools.",sources:[{"label":"NDE press release on AI ethics document","url":"https://doe.nv.gov/news-media/2025-press-releases/nevada-department-of-education-announces-release-of-ai-ethics-document"},{"label":"NDE Nevada Digital Learning page","url":"https://doe.nv.gov/offices/office-of-teaching-and-learning/nevada-digital-learning"}]},
+  "New Hampshire":{level:"taskforce",law:"NHED-Khan Academy Khanmigo AI Pilot (since June 2024)",grades:[5,6,7,8,9,10,11,12],summary:"New Hampshire's Department of Education contracted with Khan Academy to make the Khanmigo AI tutoring/teaching-assistant tool free statewide for grades 5-12 as a pilot; the state has not issued its own comprehensive written K-12 AI guidance.",sources:[{"label":"NH DOE press release - free Khanmigo AI pilot","url":"https://www.education.nh.gov/news-and-media/new-hampshire-department-education-enables-free-access-khanmigo-ai-pilot-all-new-hampshire-educators"},{"label":"GovTech - New Hampshire Piloting AI Teaching Assistant Statewide","url":"https://www.govtech.com/education/k-12/new-hampshire-piloting-ai-teaching-assistant-statewide"}]},
+  "New Jersey":{level:"guidance",law:"NJDOE Artificial Intelligence Resources (2024)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"NJDOE's Office of Innovation published non-binding K-12 AI resources and principles (e.g., 'keep humans in the loop') to help districts responsibly integrate AI; separate pending bills (A4352/S2862) would mandate AI-literacy instruction in the K-12 curriculum but have not been enacted.",sources:[{"label":"NJDOE - Artificial Intelligence page","url":"https://www.nj.gov/education/innovation/ai/"},{"label":"Chalkbeat Newark - NJ AI resources for schools","url":"https://www.chalkbeat.org/newark/2024/06/20/department-of-education-artificial-intelligence-resources-to-help-educators-schools/"}]},
+  "New Mexico":{level:"guidance",law:"New Mexico AI Guidance for K-12 Education 1.0 (NM PED, signed April 29, 2025)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"The New Mexico Public Education Department issued statewide guidance, developed with the Friday Institute for Educational Innovation at NC State, covering AI literacy, guiding principles, and a framework for AI integration in classrooms. The guidance is voluntary; districts retain authority to set their own local AI policies.",sources:[{"label":"New Mexico AI Guidance for K-12 Education 1.0 (NM PED)","url":"https://web.ped.nm.gov/wp-content/uploads/2025/05/NM-AI-Guidance-Signed-4-29-2025.pdf"},{"label":"Source NM - more than half the states have issued AI guidance","url":"https://sourcenm.com/briefs/more-than-half-the-states-have-issued-ai-guidance-for-schools/"}]},
+  "New York":{level:"pending",law:"Pending 2025-26 session bills (e.g., A6972, S10133)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"NYSED has not issued statewide K-12 AI guidance; multiple bills remain pending in the legislature, including one creating a state AI working group to develop model district policy (A6972) and one restricting AI use before high school (S10133). New York City's district (not the state) has issued its own AI guidance separately.",sources:[{"label":"NY Senate Bill A6972 (AI working group)","url":"https://www.nysenate.gov/legislation/bills/2025/A6972"},{"label":"NY Senate Bill S10133 (restrict AI pre-high school)","url":"https://www.nysenate.gov/legislation/bills/2025/S10133"}]},
+  "North Carolina":{level:"guidance",law:"NC DPI Generative AI Implementation Recommendations and Considerations (Jan. 2024)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"NCDPI became the fourth state education agency nationally to issue AI guidance, publishing a guidebook built around the 'EVERY' framework (Evaluate, Verify, Edit, Revise) covering leadership, curriculum, and data privacy/cybersecurity; the guidebook is a living document, last updated February 2026.",sources:[{"label":"NC DPI – NCDPI releases guidance on the use of AI in schools","url":"https://www.dpi.nc.gov/news/press-releases/2024/01/16/ncdpi-releases-guidance-use-artificial-intelligence-schools"},{"label":"NCDPI Generative AI Implementation Recommendations (PDF)","url":"https://content.govdelivery.com/attachments/NCSBE/2024/01/16/file_attachments/2749425/NCDPI%20Generative%20AI%20Implementation%20Recommendations%20and%20Considerations%20for%20PK-13%20Public%20Schools.pdf"}]},
+  "North Dakota":{level:"guidance",law:"ND DPI K-12 AI Guidance Framework (2024)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Published July 2024, NDDPI's framework is advisory rather than binding, offering an implementation roadmap, grade-band considerations, and definitions to help schools set up their own AI policies and programs.",sources:[{"label":"ND DPI – K-12 AI Guidance Framework","url":"https://www.nd.gov/dpi/policyguidelines/north-dakota-k-12-ai-guidance-framework"},{"label":"InForum – ND DPI releases AI guidance for schools","url":"https://www.inforum.com/news/north-dakota/north-dakota-department-of-public-instruction-releases-ai-guidance-for-schools"}]},
+  "Ohio":{level:"law",law:"OH House Bill 96 – AI Policy Mandate, ORC 3301.24 (2025)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"HB 96 required the Ohio Dept. of Education and Workforce to publish a model AI policy by Dec. 31, 2025, and requires every public school district, community school, and STEM school to adopt a board-approved AI use policy by July 1, 2026, addressing AI use by students and staff.",sources:[{"label":"Ohio DEW – AI Model Policy for Districts and Schools","url":"https://education.ohio.gov/Topics/AI-in-Ohio-s-Education/Model-Policy"},{"label":"GovTech – Ohio Unveils Model AI Policy","url":"https://www.govtech.com/education/k-12/ohio-unveils-model-ai-policy-for-use-by-k-12-schools"}]},
+  "Oklahoma":{level:"guidance",law:"Guidance and Considerations for Using AI in Oklahoma K-12 Schools, v2.0 (OSDE; v1.0 issued April 2024)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"The Oklahoma State Dept. of Education issued non-binding statewide guidance covering human-centered AI implementation, ethics, and data privacy, and also publishes a companion Model Policy template and AI Policy Toolkit to help districts draft local AI-use policies.",sources:[{"label":"Guidance and Considerations for Using AI in Oklahoma K-12 Schools 2.0 (OSDE)","url":"https://oklahoma.gov/content/dam/ok/en/osde/ai-and-digital-learning/Guidance%20and%20Considerations%20for%20Using%20Artificial%20Intelligence%20in%20Oklahoma%20K-12%20Schools%202.0.pdf"},{"label":"Oklahoma.gov - AI and Digital Learning","url":"https://oklahoma.gov/education/services/standards-learning/artificial-intelligence--ai--and-digital-learning1.html"}]},
+  "Oregon":{level:"guidance",law:"ODE Generative AI in K-12 Classrooms Guidance (2023, updated)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"The Oregon Dept. of Education was among the first two states (with California) to issue generative-AI guidance, covering equity, data privacy, and classroom use, and now maintains it as a continuously updated web resource rather than a static PDF.",sources:[{"label":"ODE Generative AI (AI) for K-12 Schools","url":"https://www.oregon.gov/ode/educator-resources/teachingcontent/pages/generative-artificial-intelligence-(ai)-for-k-12-schools.aspx"}]},
+  "Pennsylvania":{level:"taskforce",law:"PDE-sponsored Penn State AI Listening and Learning Tour (2026)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Pennsylvania has not issued statewide K-12 AI guidance; PDE sponsored a Penn State-led statewide listening tour (March-June 2026) gathering K-12 educator input, with a resulting report intended to inform future state guidance and policy.",sources:[{"label":"Penn State - AI listening tour wrap-up","url":"https://www.psu.edu/news/education/story/penn-state-wraps-first-listening-tour-k-12-leaders-shape-ai-education"},{"label":"GovTech - Pennsylvania Educators Ask for State Guidance on AI","url":"https://www.govtech.com/education/k-12/pennsylvania-educators-ask-for-state-guidance-on-ai"}]},
+  "Rhode Island":{level:"guidance",law:"RIDE AI Guidance for Local Education Agencies (Aug. 15, 2025)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"RIDE released non-binding guidance covering instructional use, academic integrity, equity/bias, and privacy, recommending K-2 students use AI only under direct teacher supervision; districts remain free to adopt their own policies, including bans.",sources:[{"label":"RIDE press release - AI Guidance for schools","url":"https://ride.ri.gov/press-releases/rhode-island-department-education-releases-guidance-responsible-use-artificial-intelligence-schools"},{"label":"RIDE AI Guidance for LEAs (PDF, 8/15/25)","url":"https://ride.ri.gov/sites/g/files/xkgbur806/files/2025-12/RIDE%20AI%20Guidance%208.15.25.pdf"}]},
+  "South Carolina":{level:"pending",law:"SC H.5253 (2026, introduced) – AI in Education",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Introduced Feb. 24, 2026 and currently in the House Education and Public Works Committee, H.5253 would add data-privacy, parental-notice/consent, and teacher-oversight requirements for generative AI use on public school coursework; South Carolina's DOE has not issued its own state-level AI guidance framework.",sources:[{"label":"SC Legislature – Bill 5253 (2025-2026 session)","url":"https://www.scstatehouse.gov/sess126_2025-2026/bills/5253.htm"},{"label":"LegiScan – South Carolina H5253 (2025)","url":"https://legiscan.com/SC/bill/H5253/2025"}]},
+  "South Dakota":{level:"none",law:"No statewide generative-AI guidance",grades:[],summary:"South Dakota adopted K-12 Computer Science Standards (April 2025) that include 'AI Core Ideas' for AI literacy, but the Department of Education has not issued separate guidance on generative AI tool use in classrooms; districts such as Sioux Falls set their own AI practices.",sources:[{"label":"South Dakota Dept. of Education","url":"https://doe.sd.gov/"},{"label":"SD Computer Science Standards (Adopted 4/14/2025)","url":"https://doe.sd.gov/contentstandards/documents/Adopted-ComputerScience-0425.pdf"}]},
+  "Tennessee":{level:"law",law:"TN Public Chapter 550 (2024, HB1630/SB1711)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Requires every local board of education and public charter school governing body to adopt, and annually report to the state, a policy governing AI use by students, teachers, and staff for instructional and assignment purposes; a 2026 follow-up adds a mandatory no-cost AI course for grades 6-12 teachers.",sources:[{"label":"Justia – Tennessee Code Sec. 49-13-118 (Artificial Intelligence policies)","url":"https://law.justia.com/codes/tennessee/title-49/chapter-13/section-49-13-118/"},{"label":"LegiScan – Tennessee HB1630 (2023-2024)","url":"https://legiscan.com/TN/bill/HB1630/2023"}]},
+  "Texas":{level:"none",law:"No statewide K-12 AI law or DOE guidance",grades:[],summary:"The Texas Education Agency has issued no formal statewide guidance on AI use in K-12 classrooms, leaving decisions to individual districts; bills that would have restricted AI use in classroom instruction (SB382/HB2400) died in committee in 2025. A university-run Texas AI in Education Task Force issued non-binding recommendations in June 2026, but the state has not yet acted on them.",sources:[{"label":"Texas Education Agency (official homepage)","url":"https://tea.texas.gov/"},{"label":"Texas SB382 (2025) - LegiScan","url":"https://legiscan.com/TX/bill/SB382/2025"}]},
+  "Utah":{level:"law",law:"Utah HB 273 - Classroom Technology Amendments (2026)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Signed March 18, 2026 and effective July 1, 2026, HB 273 requires the State Board of Education to publish a model AI-use policy by Dec. 1, 2026 (which districts must adopt or adapt), adds AI to core computer-science standards, and restricts AI use in grading.",sources:[{"label":"Utah Legislature - HB 273 bill page","url":"https://le.utah.gov/Session/2026/bills/static/HB0273.html"},{"label":"Utah House of Representatives release","url":"https://house.utleg.gov/utah-acts-on-maternity-leave-school-phone-use-and-classroom-technology/"}]},
+  "Vermont":{level:"guidance",law:"Vermont Agency of Education AI Guidance (Jan. 27, 2026)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Vermont AOE released its first comprehensive statewide AI guidance for K-12 schools, emphasizing human-centered, grade-differentiated implementation and explicitly naming uses AI should never be used for (high-stakes grading, sensitive student situations, legal/medical documentation).",sources:[{"label":"VT Agency of Education press release - AI Guidance","url":"https://education.vermont.gov/press-release/vermont-agency-education-releases-new-guidance-support-use-artificial-intelligence"}]},
+  "Virginia":{level:"law",law:"VA HB 1186 / SB 394 (2026)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Passed nearly unanimously and effective July 1, 2026, the law requires the Virginia Department of Education to publish statewide guidance on safe, ethical, and equitable AI system use in public schools, requires local school boards to adopt aligned policies, and establishes a $2 million AI Innovation in Education Pilot Program.",sources:[{"label":"Virginia LIS – SB394 (2026 Regular Session)","url":"https://lis.virginia.gov/bill-details/20261/SB394"},{"label":"Williams Mullen: Virginia To Establish Guidance for AI in Schools","url":"https://www.williamsmullen.com/insights/news/legal-news/virginia-establish-guidance-artificial-intelligence-schools"}]},
+  "Washington":{level:"guidance",law:"OSPI Human-Centered AI Guidance for K-12 Public Schools (v3, 2024)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"OSPI was the fifth state to issue AI guidance and the first with a human-centered framework; its guidance (now in its third version) covers foundations, classroom implementation, and ethics, with an ongoing OSPI AI advisory group developing district-facing protocols.",sources:[{"label":"OSPI Human-Centered Artificial Intelligence in Schools","url":"https://ospi.k12.wa.us/student-success/resources-subject-area/human-centered-artificial-intelligence-schools"},{"label":"Comprehensive Human-Centered AI Guidance v3 (PDF)","url":"https://ospi.k12.wa.us/sites/default/files/2024-07/comprehensive-ai-guidance-accessible-format_0.pdf"}]},
+  "West Virginia":{level:"guidance",law:"WV DOE Guidance, Considerations, and Intentions for the Use of AI (v1.2)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"WVDE issued checklist-style guidance for superintendents, district staff, and educators on integrating generative AI safely into instruction and operations, first released in May 2024 and updated to version 1.2 in March 2025; WV was the third state to issue PK-12 AI guidance.",sources:[{"label":"WVDE – Artificial Intelligence Guidance v1.2 (PDF)","url":"https://wvde.us/media/1608/wvde-ai-guidance-12-march-2025pdf"},{"label":"WV Dept. of Education – Artificial Intelligence","url":"https://wvde.us/educator-staff-development/artificial-intelligence"}]},
+  "Wisconsin":{level:"guidance",law:"WI DPI Lead with AI Guidance (2024)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"Released July 29, 2024, Wisconsin DPI's 22-page guidance addresses core AI concepts, ethics and data privacy, security, curriculum, and professional development for K-12 classrooms and libraries, with role-specific guides for educators, administrators, and librarians.",sources:[{"label":"DPI – Releases AI Guidance for Schools and Libraries","url":"https://dpi.wi.gov/news/dpi-connected/dpi-releases-ai-guidance-schools-and-libraries"},{"label":"DPI – AI Guidance Hub / Role Guides","url":"https://dpi.wi.gov/imt/ai-guidance/role-guides"}]},
+  "Wyoming":{level:"guidance",law:"WDE Guidance for Developing an AI Use Policy (July 2024)",grades:[0,1,2,3,4,5,6,7,8,9,10,11,12],summary:"The Wyoming Dept. of Education, working with its Digital Learning Plan Advisory Panel, published guidance to help districts write their own generative-AI policies, introducing an AI-free/AI-assisted/AI-enhanced/AI-empowered usage continuum and principles for ethical, human-centered AI use.",sources:[{"label":"WDE Releases Guidance for Developing AI Use Policy","url":"https://edu.wyoming.gov/sups-memo/07-15-2024-wde-releases-guidance-for-developing-artificial-intelligence-use-policy/"},{"label":"Guidance for Wyoming School Districts (PDF)","url":"https://edu.wyoming.gov/wp-content/uploads/2024/06/Guidance-for-AI-Policy-Development.pdf"}]}
+};
+
 
 // ── REGION MAP ────────────────────────────────────────────────────
 const REGIONS = {
@@ -852,14 +929,18 @@ const PLL={bell:"Bell-to-bell ban",class:"Class restriction",district:"District 
 const PBS={bell:"background:#1a4a70;color:#fff;",class:"background:#2a7f7f;color:#fff;",district:"background:#2e7d4f;color:#fff;",social:"background:#5e3b87;color:#fff;",pending:"background:#8a6a00;color:#fff;",guidance:"background:#8b6e3a;color:#fff;",none:"background:#c8c0b4;color:#444;"};
 const DLC={ban:"#c9282d",cap:"#d97a1a",ddist:"#1a6b58",advocacy:"#1a5276",dpend:"#5e3b87",dnil:"#d8d0c4"};
 const DLL={ban:"Device ban",cap:"Screen cap",ddist:"District action",advocacy:"Community advocacy",dpend:"Pending",dnil:"No law"};
-const DBS={ban:"background:#c9282d;color:#fff;",cap:"background:#d97a1a;color:#fff;",ddist:"background:#1a6b58;color:#fff;",advocacy:"background:#1a5276;color:#fff;",dpend:"background:#5e3b87;color:#fff;",dnil:"background:#c8c0b4;color:#444;"};
+const DBS={ban:"background:#c9282d;color:#fff;",cap:"background:#d97a1a;color:#1a1a1a;",ddist:"background:#1a6b58;color:#fff;",advocacy:"background:#1a5276;color:#fff;",dpend:"background:#5e3b87;color:#fff;",dnil:"background:#c8c0b4;color:#444;"};
 const BG={"K-2":[0,1,2],"3-5":[3,4,5],"6-8":[6,7,8],"9-12":[9,10,11,12]};
 const PHONE_LEGEND=[{c:"#1a4a70",l:"Bell-to-bell ban"},{c:"#2a7f7f",l:"Class restriction"},{c:"#2e7d4f",l:"District policies"},{c:"#5e3b87",l:"Social media limits"},{c:"#c8a84b",l:"Pending"},{c:"#8b6e3a",l:"Guidance only"},{c:"#d8d0c4",l:"No law"}];
 const DEVICE_LEGEND=[{c:"#c9282d",l:"Device ban"},{c:"#d97a1a",l:"Daily screen cap"},{c:"#1a6b58",l:"District action"},{c:"#1a5276",l:"Community advocacy"},{c:"#5e3b87",l:"Pending"},{c:"#d8d0c4",l:"No law"}];
+const ALC={law:"#4a1a70",guidance:"#2a5f8f",taskforce:"#c8a84b",pending:"#8a4a00",district:"#2e7d4f",none:"#d8d0c4"};
+const ALL={law:"State law enacted",guidance:"State guidance issued",taskforce:"Task force / pilot",pending:"Pending legislation",district:"District-led, no state action",none:"No known state action"};
+const ABS={law:"background:#4a1a70;color:#fff;",guidance:"background:#2a5f8f;color:#fff;",taskforce:"background:#8a6a00;color:#fff;",pending:"background:#8a4a00;color:#fff;",district:"background:#2e7d4f;color:#fff;",none:"background:#c8c0b4;color:#444;"};
+const AI_LEGEND=[{c:"#4a1a70",l:"State law enacted"},{c:"#2a5f8f",l:"State guidance issued"},{c:"#c8a84b",l:"Task force / pilot"},{c:"#8a4a00",l:"Pending legislation"},{c:"#2e7d4f",l:"District-led"},{c:"#d8d0c4",l:"No known action"}];
 
 // ── STATE ────────────────────────────────────────────────────────
 let mapMode="device";
-let AF={policies:new Set(),dPolicies:new Set(),flts:new Set(),band:null,grade:null};
+let AF={policies:new Set(),dPolicies:new Set(),aiPolicies:new Set(),flts:new Set(),band:null,grade:null};
 let SPM={},NC={},currentState=null,mobileView="map";
 
 // ── HELPERS ──────────────────────────────────────────────────────
@@ -900,9 +981,22 @@ function deviceMatches(name){
   }
   return true;
 }
-function stateMatches(name){return mapMode==="phone"?phoneMatches(name):deviceMatches(name)}
+function aiMatches(name){
+  const d=AI[name];if(!d)return false;
+  const any=AF.aiPolicies.size||AF.flts.size||AF.band||AF.grade!==null;
+  if(!any)return true;
+  if(AF.aiPolicies.size&&!AF.aiPolicies.has(d.level))return false;
+  if(AF.flts.has("haslaw")&&d.level!=="law")return false;
+  if(AF.flts.has("pending")&&d.level!=="pending")return false;
+  if(AF.flts.has("nolaw")&&d.level!=="none")return false;
+  if(AF.band&&!BG[AF.band].some(g=>d.grades.includes(g)))return false;
+  if(AF.grade!==null&&!d.grades.includes(AF.grade))return false;
+  return true;
+}
+function stateMatches(name){if(mapMode==="phone")return phoneMatches(name);if(mapMode==="ai")return aiMatches(name);return deviceMatches(name)}
 function stateColor(name){
   if(mapMode==="phone"){const d=PHONE[name];return d?PLC[d.level]:PLC.none}
+  if(mapMode==="ai"){const d=AI[name];return d?ALC[d.level]:ALC.none}
   const d=DEVICE[name];
   if(!d)return DLC.dnil;
   if(d.dlevel==="dnil"&&d.districts&&d.districts.length)return DLC.ddist;
@@ -911,7 +1005,7 @@ function stateColor(name){
 
 // ── LEGEND ───────────────────────────────────────────────────────
 function renderLegend(){
-  const items=mapMode==="phone"?PHONE_LEGEND:DEVICE_LEGEND;
+  const items=mapMode==="phone"?PHONE_LEGEND:mapMode==="ai"?AI_LEGEND:DEVICE_LEGEND;
   document.getElementById("legend").innerHTML=items.map(i=>`<div class="li"><div class="ld" style="background:${i.c}"></div>${i.l}</div>`).join("");
 }
 
@@ -919,13 +1013,14 @@ function renderLegend(){
 function applyFilters(){
   let cnt=0;
   Object.entries(SPM).forEach(([n,s])=>{const v=stateMatches(n);s.classed("hid",!v);if(v)cnt++;});
-  const any=AF.policies.size||AF.dPolicies.size||AF.flts.size||AF.band||AF.grade!==null;
+  const any=AF.policies.size||AF.dPolicies.size||AF.aiPolicies.size||AF.flts.size||AF.band||AF.grade!==null;
   const fs=document.getElementById("fstatus");
   if(any){
     fs.style.display="flex";
     const parts=[];
     if(AF.policies.size)parts.push([...AF.policies].map(p=>PLL[p]).join(", "));
     if(AF.dPolicies.size)parts.push([...AF.dPolicies].map(p=>DLL[p]).join(", "));
+    if(AF.aiPolicies.size)parts.push([...AF.aiPolicies].map(p=>ALL[p]).join(", "));
     if(AF.flts.has("haslaw"))parts.push("has any law");
     if(AF.flts.has("pending"))parts.push("pending");
     if(AF.flts.has("nolaw"))parts.push("no law");
@@ -937,7 +1032,7 @@ function applyFilters(){
   if(mobileView==="list")buildList();
 }
 function updateBadge(){
-  const cnt=AF.policies.size+AF.dPolicies.size+AF.flts.size+(AF.band?1:0)+(AF.grade!==null?1:0);
+  const cnt=AF.policies.size+AF.dPolicies.size+AF.aiPolicies.size+AF.flts.size+(AF.band?1:0)+(AF.grade!==null?1:0);
   const el=document.getElementById("fcnt");
   if(el){el.textContent=cnt;el.classList.toggle("on",cnt>0)}
 }
@@ -953,11 +1048,13 @@ function setMapMode(mode){
   document.querySelectorAll(".tt-btn").forEach(b=>b.classList.toggle("active",b.dataset.map===mode));
   document.getElementById("phone-filters").style.display=mode==="phone"?"":"none";
   document.getElementById("device-filters").style.display=mode==="device"?"":"none";
-  const sf=document.getElementById("sheet-phone-filters"),sd=document.getElementById("sheet-device-filters");
+  document.getElementById("ai-filters").style.display=mode==="ai"?"":"none";
+  const sf=document.getElementById("sheet-phone-filters"),sd=document.getElementById("sheet-device-filters"),sa=document.getElementById("sheet-ai-filters");
   if(sf)sf.style.display=mode==="phone"?"":"none";
   if(sd)sd.style.display=mode==="device"?"":"none";
+  if(sa)sa.style.display=mode==="ai"?"":"none";
   const md=document.getElementById("map-desc");
-  if(md)md.textContent=mode==="phone"?"Statewide laws banning students' personal phones at school.":"Statewide & major district policies limiting school-issued device screen time.";
+  if(md)md.textContent=mode==="phone"?"Statewide laws banning students' personal phones at school.":mode==="ai"?"State laws, guidance, and task forces on generative AI use in K-12 classrooms.":"Statewide & major district policies limiting school-issued device screen time.";
   Object.entries(SPM).forEach(([n,s])=>s.attr("fill",stateColor(n)));
   renderLegend();applyFilters();
   if(currentState)renderSidePanel(currentState);
@@ -973,6 +1070,7 @@ document.getElementById("type-toggle")&&document.getElementById("type-toggle").a
 function handleFilterClick(b){
   if(b.dataset.policy){b.classList.toggle("active");const p=b.dataset.policy;AF.policies.has(p)?AF.policies.delete(p):AF.policies.add(p);document.querySelectorAll(`[data-policy="${p}"]`).forEach(x=>x.classList.toggle("active",AF.policies.has(p)))}
   if(b.dataset.dpolicy){b.classList.toggle("active");const p=b.dataset.dpolicy;AF.dPolicies.has(p)?AF.dPolicies.delete(p):AF.dPolicies.add(p);document.querySelectorAll(`[data-dpolicy="${p}"]`).forEach(x=>x.classList.toggle("active",AF.dPolicies.has(p)))}
+  if(b.dataset.aipolicy){b.classList.toggle("active");const p=b.dataset.aipolicy;AF.aiPolicies.has(p)?AF.aiPolicies.delete(p):AF.aiPolicies.add(p);document.querySelectorAll(`[data-aipolicy="${p}"]`).forEach(x=>x.classList.toggle("active",AF.aiPolicies.has(p)))}
   if(b.dataset.flt){const f=b.dataset.flt,al=b.classList.contains("active");document.querySelectorAll("[data-flt]").forEach(x=>{x.classList.remove("active");AF.flts.delete(x.dataset.flt)});if(!al){b.classList.add("active");AF.flts.add(f);document.querySelectorAll(`[data-flt="${f}"]`).forEach(x=>x.classList.add("active"))}}
   if(b.dataset.band!==undefined){const al=b.classList.contains("active");document.querySelectorAll("[data-band],[data-grade]").forEach(x=>x.classList.remove("active"));AF.band=al?null:b.dataset.band;AF.grade=null;if(!al){b.classList.add("active");document.querySelectorAll(`[data-band="${b.dataset.band}"]`).forEach(x=>x.classList.add("active"))}}
   if(b.dataset.grade!==undefined){const g=parseInt(b.dataset.grade),al=b.classList.contains("active");document.querySelectorAll("[data-band],[data-grade]").forEach(x=>x.classList.remove("active"));AF.band=null;AF.grade=al?null:g;if(!al){b.classList.add("active");document.querySelectorAll(`[data-grade="${b.dataset.grade}"]`).forEach(x=>x.classList.add("active"))}}
@@ -981,7 +1079,7 @@ function handleFilterClick(b){
 }
 document.getElementById("filter-bar").addEventListener("click",e=>{const b=e.target.closest(".fp");if(b)handleFilterClick(b)});
 document.getElementById("clrbtn").addEventListener("click",()=>{
-  AF={policies:new Set(),dPolicies:new Set(),flts:new Set(),band:null,grade:null};
+  AF={policies:new Set(),dPolicies:new Set(),aiPolicies:new Set(),flts:new Set(),band:null,grade:null};
   document.querySelectorAll(".fp").forEach(b=>b.classList.remove("active"));
   applyFilters();if(currentState)renderSidePanel(currentState);
 });
@@ -1005,8 +1103,9 @@ function renderSidePanel(name){
   const ag=getActiveGrades();
   renderPhoneTab(name,ag);
   renderDeviceTab(name,ag);
+  renderAiTab(name,ag);
   document.getElementById("tab-news").innerHTML="";
-  const activeTab=mapMode==="device"?"device":"phone";
+  const activeTab=mapMode==="device"?"device":mapMode==="ai"?"ai":"phone";
   document.querySelectorAll(".stab").forEach(b=>{b.classList.toggle("active",b.dataset.tab===activeTab);b.setAttribute("aria-selected",b.dataset.tab===activeTab?"true":"false")});
   document.querySelectorAll(".tab-pane").forEach(p=>p.classList.toggle("active",p.id==="tab-"+activeTab));
   if(isMob())document.getElementById("side").classList.add("open");
@@ -1025,6 +1124,18 @@ function renderPhoneTab(name,ag){
   const dots=[0,1,2,3,4,5,6,7,8,9,10,11,12].map(g=>`<div class="gd ${d.grades.includes(g)?"cov":"unc"}${ag&&ag.includes(g)?" hl":""}">${gl(g)}</div>`).join("");
   document.getElementById("tab-phone").innerHTML=`
     <span class="pbadge" style="${PBS[d.level]}">${PLL[d.level]}</span>
+    <div class="gc-label">Grade coverage</div>
+    <div class="gdots">${dots}</div>
+    <div class="plaw">${d.law}</div>
+    <div class="ptext">${d.summary}</div>
+    ${renderSources(d.sources)}`;
+}
+
+function renderAiTab(name,ag){
+  const d=AI[name]||{level:"none",law:"No data",grades:[],summary:"No data.",sources:[]};
+  const dots=[0,1,2,3,4,5,6,7,8,9,10,11,12].map(g=>`<div class="gd ${d.grades.includes(g)?"cov":"unc"}${ag&&ag.includes(g)?" hl":""}">${gl(g)}</div>`).join("");
+  document.getElementById("tab-ai").innerHTML=`
+    <span class="pbadge" style="${ABS[d.level]}">${ALL[d.level]}</span>
     <div class="gc-label">Grade coverage</div>
     <div class="gdots">${dots}</div>
     <div class="plaw">${d.law}</div>
@@ -1074,7 +1185,7 @@ function renderNews(el,arts,name){
   const stamp=`<div class="news-stamp">Fetched ${todayStr()}</div>`;
   if(!arts.length){el.innerHTML=`<div class="news-hdr">Latest news ${rb}</div>${stamp}<p style="color:var(--ink-4);font-size:12px;font-style:italic">No news found. Try refreshing.</p>`;return}
   el.innerHTML=`<div class="news-hdr">Latest news ${rb}</div>${stamp}`+arts.map(a=>`<div class="ni">${a.url?`<a class="nh" href="${a.url}" target="_blank" rel="noopener">${a.headline}</a>`:`<div class="nh">${a.headline}</div>`}
-      <div style="margin:3px 0"><span style="font-size:10px;font-weight:700;padding:1px 5px;text-transform:uppercase;letter-spacing:.05em;background:${CAT_LABELS[categorize(a)].bg};color:${CAT_LABELS[categorize(a)].color}">${CAT_LABELS[categorize(a)].label}</span></div>
+      <div style="margin:3px 0"><span style="font-size:11px;font-weight:700;padding:1px 5px;text-transform:uppercase;letter-spacing:.05em;background:${CAT_LABELS[categorize(a)].bg};color:${CAT_LABELS[categorize(a)].color}">${CAT_LABELS[categorize(a)].label}</span></div>
       <div class="ns">${a.summary}</div><div class="nd">${a.date||""}</div></div>`).join("");
 }
 async function fetchNews(name){
@@ -1123,12 +1234,13 @@ async function initMap(){
     .on("mousemove",function(ev,d){
       if(isMob())return;
       const n=SN[d.id.toString().padStart(2,"0")]||"Unknown";
-      const pd=PHONE[n],dd=DEVICE[n];
+      const pd=PHONE[n],dd=DEVICE[n],ad=AI[n];
       const deff=dd&&dd.dlevel==="dnil"&&dd.districts&&dd.districts.length?"ddist":(dd?dd.dlevel:"dnil");
       tip.style.display="block";tip.style.left=(ev.clientX+14)+"px";tip.style.top=(ev.clientY-10)+"px";
       tip.querySelector("strong").textContent=n;
       tip.querySelector(".tip-phone").textContent="📱 "+(pd?PLL[pd.level]:"No data");
       tip.querySelector(".tip-device").textContent="💻 "+DLL[deff];
+      tip.querySelector(".tip-ai").textContent="🤖 "+(ad?ALL[ad.level]:"No data");
     })
     .on("mouseleave",()=>{tip.style.display="none"})
     .on("click",function(ev,d){
@@ -1160,10 +1272,12 @@ function openFSheet(){
   document.getElementById("fsheet").classList.add("open");
   document.getElementById("sheet-phone-filters").style.display=mapMode==="phone"?"":"none";
   document.getElementById("sheet-device-filters").style.display=mapMode==="device"?"":"none";
+  document.getElementById("sheet-ai-filters").style.display=mapMode==="ai"?"":"none";
   document.querySelectorAll("#fsheet-body .fp").forEach(b=>{
     b.classList.remove("active");
     if(b.dataset.policy&&AF.policies.has(b.dataset.policy))b.classList.add("active");
     if(b.dataset.dpolicy&&AF.dPolicies.has(b.dataset.dpolicy))b.classList.add("active");
+    if(b.dataset.aipolicy&&AF.aiPolicies.has(b.dataset.aipolicy))b.classList.add("active");
     if(b.dataset.flt&&AF.flts.has(b.dataset.flt))b.classList.add("active");
     if(b.dataset.band&&AF.band===b.dataset.band)b.classList.add("active");
     if(b.dataset.grade!==undefined&&AF.grade===parseInt(b.dataset.grade))b.classList.add("active");
@@ -1178,7 +1292,7 @@ document.getElementById("fsheet-overlay").addEventListener("click",closeFSheet);
 document.getElementById("fsheet-close").addEventListener("click",closeFSheet);
 document.getElementById("fsheet-apply").addEventListener("click",closeFSheet);
 document.getElementById("fsheet-clear").addEventListener("click",()=>{
-  AF={policies:new Set(),dPolicies:new Set(),flts:new Set(),band:null,grade:null};
+  AF={policies:new Set(),dPolicies:new Set(),aiPolicies:new Set(),flts:new Set(),band:null,grade:null};
   document.querySelectorAll(".fp").forEach(b=>b.classList.remove("active"));
   applyFilters();closeFSheet();if(currentState)renderSidePanel(currentState);
 });
@@ -1192,11 +1306,11 @@ function buildList(){
   const cont=document.getElementById("list-rows");if(!cont)return;
   const q=(document.getElementById("list-search")?.value||"").toLowerCase().trim();
   cont.innerHTML=ALL_STATES.map(name=>{
-    const pd=PHONE[name],dd=DEVICE[name];
-    const lvl=mapMode==="phone"?pd.level:((dd.dlevel==="dnil"&&dd.districts&&dd.districts.length)?"ddist":dd.dlevel);
-    const clr=mapMode==="phone"?PLC[pd.level]:DLC[lvl];
-    const lbl=mapMode==="phone"?PLL[pd.level]:DLL[lvl];
-    const bst=mapMode==="phone"?PBS[pd.level]:DBS[lvl];
+    const pd=PHONE[name],dd=DEVICE[name],ad=AI[name];
+    const lvl=mapMode==="phone"?pd.level:mapMode==="ai"?(ad?ad.level:"none"):((dd.dlevel==="dnil"&&dd.districts&&dd.districts.length)?"ddist":dd.dlevel);
+    const clr=mapMode==="phone"?PLC[pd.level]:mapMode==="ai"?ALC[lvl]:DLC[lvl];
+    const lbl=mapMode==="phone"?PLL[pd.level]:mapMode==="ai"?ALL[lvl]:DLL[lvl];
+    const bst=mapMode==="phone"?PBS[pd.level]:mapMode==="ai"?ABS[lvl]:DBS[lvl];
     const hide=!stateMatches(name)||(q&&!name.toLowerCase().includes(q));
     return`<div class="lrow${hide?" hid":""}" data-state="${name}" role="listitem" tabindex="0" aria-label="${name}: ${lbl}">
       <div class="lrow-sw" style="background:${clr}"></div>
@@ -1207,7 +1321,7 @@ function buildList(){
   }).join("");
   cont.querySelectorAll(".lrow").forEach(row=>{
     const open=()=>{currentState=row.dataset.state;renderSidePanel(currentState);
-      const t=mapMode==="device"?"device":"phone";
+      const t=mapMode==="device"?"device":mapMode==="ai"?"ai":"phone";
       document.querySelectorAll(".stab").forEach(b=>{b.classList.toggle("active",b.dataset.tab===t);b.setAttribute("aria-selected",b.dataset.tab===t?"true":"false")});
       document.querySelectorAll(".tab-pane").forEach(p=>p.classList.toggle("active",p.id==="tab-"+t));
     };
@@ -1662,7 +1776,7 @@ function categorize(a){
 const CAT_LABELS = {
   phone:  {label:'📱 Phone Ban',  bg:'#1a4a70', color:'#fff'},
   screen: {label:'💻 Screen Time', bg:'#c9282d', color:'#fff'},
-  other:  {label:'📰 Other',       bg:'#888',    color:'#fff'}
+  other:  {label:'📰 Other',       bg:'#666',    color:'#fff'}
 };
 
 // ── TICKER SCROLL ENGINE ─────────────────────────────────────────
@@ -1713,10 +1827,10 @@ function buildTicker(results){
   const makeItems=()=>sorted.map(r=>`
     <span class="ticker-item" onclick="tickerClick('${(r.state||"").replace(/'/g,"\'")}','${(r.url||"").replace(/'/g,"\'")}')">
       ${r.state?`<span class="ticker-state" data-region="${stateRegion(r.state)}">${r.state}</span>`:""}
-      ${isWithin24h(r.date)?'<span style="color:var(--red);font-weight:700;font-size:10px">● JUST IN</span>':""}
-      ${(()=>{const cat=categorize(r);return cat==='phone'?'<span style="color:#a8d5ff;font-size:10px">📱 PHONE BAN</span>':cat==='screen'?'<span style="color:#ffd700;font-size:10px">💻 SCREEN TIME</span>':'<span style="color:rgba(255,255,255,.5);font-size:10px">📰 OTHER</span>';})()}
+      ${isWithin24h(r.date)?'<span style="color:#ff5a5f;font-weight:700;font-size:11px">● JUST IN</span>':""}
+      ${(()=>{const cat=categorize(r);return cat==='phone'?'<span style="color:#a8d5ff;font-size:11px">📱 PHONE BAN</span>':cat==='screen'?'<span style="color:#ffd700;font-size:11px">💻 SCREEN TIME</span>':'<span style="color:rgba(255,255,255,.55);font-size:11px">📰 OTHER</span>';})()}
       ${r.headline}
-      ${r.date?`<span style="color:rgba(255,255,255,.4);font-size:10px">${r.date}</span>`:""}
+      ${r.date?`<span style="color:rgba(255,255,255,.6);font-size:11px">${r.date}</span>`:""}
     </span><span class="ticker-sep">·</span>
   `).join("");
   // Duplicate for seamless loop
@@ -1824,9 +1938,9 @@ function renderNewsFeed(){
     <div class="nf-feature-eyebrow">
       ${top.state?`<span class="nf-state-tag" data-region="${stateRegion(top.state)}">${top.state}</span>`:""}
       ${topIsNew?'<span style="color:var(--red);font-weight:700">● Just In</span>':""}
-      ${(()=>{const cat=categorize(top);const c=CAT_LABELS[cat];return `<span style="background:${c.bg};color:${c.color};font-size:10px;font-weight:700;padding:1px 6px;text-transform:uppercase;letter-spacing:.06em">${c.label}</span>`;})()}
-      ${top.national?'<span style="color:#1a3a54;font-weight:700;font-size:10px">🌐 National</span>':''}
-      ${topIsCom?'<span style="color:#1a5276;font-weight:700;font-size:10px">👥 Community</span>':''}
+      ${(()=>{const cat=categorize(top);const c=CAT_LABELS[cat];return `<span style="background:${c.bg};color:${c.color};font-size:11px;font-weight:700;padding:1px 6px;text-transform:uppercase;letter-spacing:.06em">${c.label}</span>`;})()}
+      ${top.national?'<span style="color:#1a3a54;font-weight:700;font-size:11px">🌐 National</span>':''}
+      ${topIsCom?'<span style="color:#1a5276;font-weight:700;font-size:11px">👥 Community</span>':''}
     </div>
     <div class="nf-feature-headline" onclick="${top.state&&PHONE[top.state]?`currentState='${top.state.replace(/'/g,"\\'")}';renderSidePanel('${top.state.replace(/'/g,"\\'")}');document.getElementById('main-content').scrollIntoView({behavior:'smooth'})`:""}">${top.headline}</div>
     <div class="nf-feature-summary">${top.summary||""}</div>
@@ -1911,9 +2025,9 @@ window.showScrapeModal=function(){
   m.innerHTML=`<div style="padding:14px 18px;border-bottom:2px solid var(--ink);position:sticky;top:0;background:#fff;display:flex;justify-content:space-between;align-items:center;"><span style="font-family:'Playfair Display',Georgia,serif;font-size:16px;font-weight:700">Today's Updates</span><button onclick="document.getElementById('scrape-modal').remove()" style="background:none;border:none;font-size:22px;cursor:pointer;color:var(--ink-4);line-height:1">×</button></div>
   <div style="padding:7px 18px;font-size:12px;color:var(--ink-4);border-bottom:1px solid var(--rule);font-style:italic">Scraped ${todayStr()} · ${sorted.length} items · sorted most recent first</div>
   ${sorted.map(r=>`<div style="padding:13px 18px;border-bottom:1px solid #eee${isWithin24h(r.date)?";background:#fdf3f3":""}">
-    <div style="font-size:10px;font-weight:700;color:var(--accent);margin-bottom:4px;text-transform:uppercase;letter-spacing:.06em">${isWithin24h(r.date)?'<span style="color:#fff;background:var(--red);padding:1px 6px;margin-right:4px">● Just In</span>':""}📍 ${r.state||""}${r.district?" — "+r.district:""}</div>
-    <div style="font-size:13px;color:var(--ink);font-weight:600;line-height:1.4;margin-bottom:3px;font-family:'Playfair Display',Georgia,serif">${r.headline}</div>
-    <div style="font-size:12px;color:var(--ink-3);line-height:1.5;margin-bottom:5px">${r.summary||""}</div>
+    <div style="font-size:11px;font-weight:700;color:var(--accent);margin-bottom:4px;text-transform:uppercase;letter-spacing:.06em">${isWithin24h(r.date)?'<span style="color:#fff;background:var(--red);padding:1px 6px;margin-right:4px">● Just In</span>':""}📍 ${r.state||""}${r.district?" — "+r.district:""}</div>
+    <div style="font-size:14px;color:var(--ink);font-weight:600;line-height:1.4;margin-bottom:3px;font-family:'Playfair Display',Georgia,serif">${r.headline}</div>
+    <div style="font-size:13px;color:var(--ink-3);line-height:1.5;margin-bottom:5px">${r.summary||""}</div>
     <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span style="font-size:11px;color:var(--ink-4);font-style:italic">${r.date||""}</span>${r.url?`<a href="${r.url}" target="_blank" rel="noopener" style="font-size:11px;color:var(--accent);background:#eaf2f8;border:1px solid #b8d4e8;padding:2px 8px;text-decoration:none">${r.source||"Source"} →</a>`:""}</div>
   </div>`).join("")}
   <div style="padding:14px 18px"><button onclick="document.getElementById('scrape-modal').remove()" style="width:100%;padding:10px;background:var(--ink);border:none;color:#fff;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit;text-transform:uppercase;letter-spacing:.05em">CLOSE</button></div>`;
@@ -1950,8 +2064,8 @@ function renderTop10(items){
     return `<div class="t10-item" onclick="${onClick}">
       <div class="t10-eyebrow">
         ${r.state?`<span class="nf-state-tag" data-region="${region}">${r.state}</span>`:''}
-        <span style="font-size:10px;font-weight:700;padding:1px 5px;background:${catC.bg};color:${catC.color};text-transform:uppercase;letter-spacing:.05em">${catC.label}</span>
-        ${isWithin24h(r.date)?'<span style="font-size:10px;font-weight:700;color:var(--red)">● Just In</span>':''}
+        <span style="font-size:11px;font-weight:700;padding:1px 5px;background:${catC.bg};color:${catC.color};text-transform:uppercase;letter-spacing:.05em">${catC.label}</span>
+        ${isWithin24h(r.date)?'<span style="font-size:11px;font-weight:700;color:var(--red)">● Just In</span>':''}
       </div>
       <div class="t10-headline">${r.headline}</div>
       <div class="t10-meta">${r.date||''}${r.source?' · '+r.source:''}</div>
@@ -2046,16 +2160,13 @@ function renderHeroStories(items) {
       });
       this.classList.add('active');
       this.setAttribute('aria-pressed','true');
-      AF.policies.clear(); AF.dPolicies.clear(); AF.flts.clear(); AF.band=null; AF.grade=null;
+      AF.policies.clear(); AF.dPolicies.clear(); AF.aiPolicies.clear(); AF.flts.clear(); AF.band=null; AF.grade=null;
       document.querySelectorAll('.fp').forEach(b => b.classList.remove('active'));
       const f = this.dataset.filter;
       if (f === 'phone') {
         setMapMode('phone');
-      } else if (f === 'pending') {
-        AF.flts.add('pending');
-        document.querySelectorAll('[data-flt="pending"]').forEach(x => x.classList.add('active'));
-        applyFilters();
-        if(currentState) renderSidePanel(currentState);
+      } else if (f === 'ai') {
+        setMapMode('ai');
       } else {
         setMapMode('device');
       }

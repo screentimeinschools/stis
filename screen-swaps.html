@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Screen Swaps — Screen Time in Schools</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,900;1,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#1a1a1a;--ink-2:#2d2d2d;--ink-3:#555;--ink-4:#666;--cream:#faf8f3;--gold:#e8c84a;--accent:#c9282d;--red:#c9282d;--rule:#ddd;--navy:#1a4a70;--green:#2e7d4f;--purple:#5e3b87}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'Inter','Helvetica Neue',Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    *:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+    #top-banner{background:var(--ink);color:var(--gold);display:flex;align-items:center;justify-content:space-between;padding:7px 22px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-family:'Inter',sans-serif}
+    #top-banner-right{color:rgba(232,200,74,.65)}
+    #site-nav{background:var(--cream);display:flex;align-items:center;justify-content:space-between;border-bottom:3px solid var(--ink);padding:0 22px;white-space:nowrap;overflow-x:auto}
+    #nav-brand{font-family:'Playfair Display',Georgia,serif;font-size:18px;font-weight:900;color:var(--ink);text-decoration:none;padding:12px 0;flex-shrink:0;line-height:1.2}
+    #nav-brand em{font-style:italic}
+    .nav-links{display:flex;align-items:stretch;gap:0;margin-left:auto}
+    .nav-link{font-size:13px;font-weight:500;color:var(--ink-3);padding:14px 16px;text-decoration:none;transition:color .12s;border-bottom:3px solid transparent;margin-bottom:-3px;font-family:'Inter',sans-serif;display:flex;align-items:center;flex-shrink:0}
+    .nav-link:hover{color:var(--ink);text-decoration:none}
+    .nav-link.active{color:var(--ink);border-bottom-color:var(--red)}
+    .page-wrap{max-width:860px;margin:0 auto;padding:40px 24px 80px}
+    .page-eyebrow{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-4);margin-bottom:10px;font-family:'Inter',sans-serif}
+    h1{font-family:'Playfair Display',Georgia,serif;font-size:30px;font-weight:900;margin-bottom:6px;line-height:1.2}
+    .page-sub{font-size:16px;color:var(--ink-3);margin-bottom:28px;padding-bottom:20px;border-bottom:2px solid var(--ink);font-family:'Inter',sans-serif}
+    .swap-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+    .swap-tab{font-size:14px;font-weight:700;padding:9px 16px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;font-family:'Inter',sans-serif;transition:all .12s}
+    .swap-tab:hover{background:#eee9e0}
+    .swap-tab.active{background:var(--ink);color:#fff}
+    .swap-section{display:none;margin-bottom:12px}
+    .swap-section.active{display:block}
+    h2{font-family:'Playfair Display',Georgia,serif;font-size:19px;font-weight:900;margin:28px 0 10px}
+    h2:first-child{margin-top:0}
+    p{font-size:16px;line-height:1.75;color:var(--ink-2);margin-bottom:14px;font-family:'Inter',sans-serif}
+    .swap-list{list-style:none;padding:0;margin-bottom:14px;display:flex;flex-direction:column;gap:10px}
+    .swap-item{background:#fff;border:1px solid var(--rule);border-left:4px solid var(--navy);padding:14px 16px;font-size:16px;line-height:1.6;color:var(--ink-2)}
+    .swap-section[data-aud="teachers"] .swap-item{border-left-color:var(--green)}
+    .swap-section[data-aud="everyone"] .swap-item{border-left-color:var(--purple)}
+    .swap-item strong{color:var(--ink);display:block;margin-bottom:3px;font-size:15px}
+    .callout{background:#fff;border:1.5px solid var(--ink);border-left:5px solid var(--gold);padding:16px 20px;margin:24px 0;font-size:15px;color:var(--ink-2);line-height:1.7;font-family:'Inter',sans-serif}
+    footer{background:var(--ink);color:rgba(255,255,255,.5);font-size:12px;padding:22px 24px;text-align:center;margin-top:60px;font-family:'Inter',sans-serif}
+    footer a{color:rgba(255,255,255,.75)}
+    @media(max-width:600px){#top-banner{padding:6px 16px}#site-nav{padding:0 16px}#nav-brand{font-size:16px}.nav-link{padding:12px 10px;font-size:12px}}
+  </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NVGFWQ9RM4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-NVGFWQ9RM4');
+</script>
+</head>
+<body>
+<a href="#main-content" class="skip-link" style="position:absolute;top:-100px;left:16px;z-index:9999;background:var(--ink);color:#fff;padding:10px 16px;font-size:14px;font-weight:600;text-decoration:none;transition:top .15s" onfocus="this.style.top='8px'" onblur="this.style.top='-100px'">Skip to main content</a>
+<div id="top-banner" aria-hidden="true">
+  <span>Screen Time in Schools</span>
+  <span id="top-banner-right">All 50 states &middot; Updated daily</span>
+</div>
+<nav id="site-nav" aria-label="Site navigation">
+  <a id="nav-brand" href="/index.html">Screen Time <em>in Schools</em></a>
+  <div class="nav-links">
+    <a class="nav-link" href="/index.html">Map</a>
+    <a class="nav-link" href="/news.html">All News</a>
+    <a class="nav-link active" href="/screen-swaps.html" aria-current="page">Screen Swaps</a>
+    <a class="nav-link" href="/about.html">About</a>
+    <a class="nav-link" href="/methodology.html">Methodology</a>
+  </div>
+</nav>
+<main id="main-content">
+<div class="page-wrap">
+  <div class="page-eyebrow">Practical Alternatives</div>
+  <h1>Screen Swaps</h1>
+  <p class="page-sub">Simple, screen-free activity swaps for the moments kids usually reach for a device — picked for parents, teachers, and anyone else who spends time with kids. We're not anti-tech; these are just easy options to have ready.</p>
+
+  <div class="swap-tabs" role="tablist" aria-label="Choose an audience">
+    <button class="swap-tab active" data-aud="parents" role="tab" aria-selected="true" aria-controls="section-parents">For Parents</button>
+    <button class="swap-tab" data-aud="teachers" role="tab" aria-selected="false" aria-controls="section-teachers">For Teachers</button>
+    <button class="swap-tab" data-aud="everyone" role="tab" aria-selected="false" aria-controls="section-everyone">For Everyone</button>
+  </div>
+
+  <section class="swap-section active" data-aud="parents" id="section-parents" role="tabpanel">
+    <h2>At home</h2>
+    <ul class="swap-list">
+      <li class="swap-item"><strong>Instead of scrolling before bed</strong> — a few minutes of an audiobook chapter or a calm playlist while the lights go down.</li>
+      <li class="swap-item"><strong>Instead of a phone at the table</strong> — a travel-size notepad, a deck of cards, or a round of "I Spy" while you wait for food.</li>
+      <li class="swap-item"><strong>Instead of a tablet in the car</strong> — license plate bingo, 20 Questions, or a round-robin story where everyone adds a sentence.</li>
+      <li class="swap-item"><strong>Instead of solo screen time after school</strong> — a 10-minute "kitchen helper" job: measuring, stirring, or washing produce.</li>
+      <li class="swap-item"><strong>Instead of a screen as the reward</strong> — extra playground time, picking what's for dinner, or a short walk together.</li>
+      <li class="swap-item"><strong>For the "I'm bored" moment</strong> — keep a short list of go-to activities posted somewhere visible (a deck of cards, a puzzle, sidewalk chalk) so there's always an answer ready that isn't a device.</li>
+    </ul>
+  </section>
+
+  <section class="swap-section" data-aud="teachers" id="section-teachers" role="tabpanel">
+    <h2>In the classroom</h2>
+    <ul class="swap-list">
+      <li class="swap-item"><strong>Instead of a video during indoor recess</strong> — Heads Up Seven Up, a quick trivia round, or charades with topic cards.</li>
+      <li class="swap-item"><strong>Instead of a clip to fill transition time</strong> — a read-aloud chapter, picked up where you left off yesterday.</li>
+      <li class="swap-item"><strong>Instead of a digital brain break</strong> — a 90-second stretch or movement break led live, no screen needed.</li>
+      <li class="swap-item"><strong>For early finishers</strong> — a hands-on station: building blocks, a logic puzzle, or a simple science kit, instead of free tablet time.</li>
+      <li class="swap-item"><strong>Instead of a device-based reward system</strong> — a classroom job or responsibility chart that rotates weekly.</li>
+      <li class="swap-item"><strong>Instead of silent reading on a device</strong> — a paper book paired with a reading buddy for a few minutes of quiet discussion.</li>
+    </ul>
+  </section>
+
+  <section class="swap-section" data-aud="everyone" id="section-everyone" role="tabpanel">
+    <h2>For grandparents, coaches &amp; caregivers</h2>
+    <ul class="swap-list">
+      <li class="swap-item"><strong>Instead of handing over your phone</strong> — a deck of cards, a small travel game, or a notebook and pencil in your bag for exactly this moment.</li>
+      <li class="swap-item"><strong>Instead of background TV at a family gathering</strong> — music on and a shared puzzle or board game out on the table.</li>
+      <li class="swap-item"><strong>At pickup or drop-off</strong> — skip the device and ask a simple "high, low, and funny" question about the day instead.</li>
+      <li class="swap-item"><strong>If a show is already on</strong> — pick one you can watch together and talk about afterward, rather than scrolling solo nearby.</li>
+      <li class="swap-item"><strong>At practice or on the sideline</strong> — a ball, a jump rope, or a simple game that fills the same "waiting around" time a phone usually does.</li>
+    </ul>
+  </section>
+
+  <div class="callout">
+    Have a swap that's worked well for your family or classroom? We'd love to add it here — reach out via <a href="https://screentimeinschools.substack.com" target="_blank" rel="noopener">Substack</a>.
+  </div>
+</div>
+</main>
+<footer>
+  <p>© 2026 <a href="/">screentimeinschools.org</a> &nbsp;·&nbsp; <a href="/about.html">About</a> &nbsp;·&nbsp; <a href="/methodology.html">Methodology</a> &nbsp;·&nbsp; <a href="https://screentimeinschools.substack.com" target="_blank" rel="noopener">Newsletter</a></p>
+  <p style="margin-top:6px;color:rgba(255,255,255,.6)">Built with care by an educator 💙</p>
+</footer>
+<script>
+document.querySelector('.swap-tabs').addEventListener('click', function(e){
+  const btn = e.target.closest('.swap-tab');
+  if(!btn) return;
+  document.querySelectorAll('.swap-tab').forEach(function(b){
+    b.classList.remove('active');
+    b.setAttribute('aria-selected','false');
+  });
+  btn.classList.add('active');
+  btn.setAttribute('aria-selected','true');
+  const aud = btn.dataset.aud;
+  document.querySelectorAll('.swap-section').forEach(function(s){
+    s.classList.toggle('active', s.dataset.aud === aud);
+  });
+});
+</script>
+</body>
+</html>
