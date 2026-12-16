@@ -1,7 +1,87 @@
 window.NEWS_CACHE_DATA = {
-  "generatedAt": "2026-12-15T07:08:02.018Z",
+  "generatedAt": "2026-12-16T04:34:06.120Z",
   "count": 400,
   "items": [
+    {
+      "state": "Alaska",
+      "district": null,
+      "headline": "Thou shalt let it stand: Supreme Court leaves Texas, Louisiana classroom Ten Commandments laws in place",
+      "date": "Wed, 16 Dec 2026 02:30:45 GMT",
+      "source": "Alaska Story",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcDhqckZqcUZqUWh4TlBvOUtoc2JFNlNoNGlEWVRlWkVhNm8xN1ZMSXdSTThrWjR6clhQWHluYkJRaDJvOEhUN18zMGJGaTBlRVBRTU44VVpHZ3owNnZ2SGpCWk54WDgxbnBpUl8wd01SOGZrRTlWc1JkOXVjUWVhYXZZeTloY1dxZWxUalpSb3RQU3V6U01idFNkdHJZdW4xTXdjVzFQNHlzTW95alV4NWV5LTNINTl0TzVwYjdFZDZZNFNoY2dVNQ?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Hawaii",
+      "district": null,
+      "headline": "Kahului and Hahaione Elementary become first elementary schools to earn Hawaii Schools of Democracy distinction",
+      "date": "Wed, 16 Dec 2026 01:43:37 GMT",
+      "source": "KITV",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRElrTkowQl9fV1NIMFltc1hkYWQ1MmhZc2FLdFBCOUt3d2d4a3JhYTVZR2pCbHJMT0V1YkV4UzJHR2dtNUc3Z3pNb1g0el9MaEV2ZzVxMC1CSElaSUN3RGxDQl9wQUVDdi1JX09LVFVkUWQ5LWNjRmQwUjhsdm80RnprdGhqVXhDeG1KQU9wQVVucFFMQnN1ZTUzTFM5Smp6OVN6WDVRMzc1ckRJUlJESW5ZNFVoU0EzOWpHeTVCbERfSlR1eURQRFlGVWZVRGhfVEYwc0tCNDNyUlkyZHBqTG9ZUXZCTVBLQjFmbDlzUnJaZzZid1E4b2REdHYyc3AtSDJBejlaWWJqdHlFSmV2SVItUlV5eldGTF82SjVn?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Nevada",
+      "district": null,
+      "headline": "Roblox’s Classmates feature reaches high schools in Alabama and Nevada",
+      "date": "Wed, 16 Dec 2026 00:17:26 GMT",
+      "source": "EdTech Innovation Hub",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOejl1ZldxQUpHVVdLMDBtZmw5NVFGNmw3MTRyMDV0eUVIUmRyeEdKRTZoRUNwQ3JIamxfWkx5WGItZFpadmJwNUw0NTF3Uno4UjE5NnljaTRHX3NKYUJNZU9zS0pMVk1ibHk0OHRSMWE2R1NONi1EaV9pQklCWGJGdHlXdFR1aXljbEpBMEJvMUs2aXNENkdPZTR2ZEh5cElTVW5XRndZekVMQWxkU3dR?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Minnesota",
+      "district": null,
+      "headline": "Minnesota teachers union backs bell-to-bell cellphone ban for schools",
+      "date": "Tue, 15 Dec 2026 21:24:23 GMT",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSmtNdUVNejhwZGFHWVRhOUxMeUYwNTVrdXJQNUtMRnc3Y2s0NV9yVkdCNzRFQjdHRDVYZi1KOXJlaWZrV3cwdXY0cWZvY25DdVpySWRXdWRTQkFfWUlMUGd4aHVfN0RLRnAycFRnMEFLU0lENW9iWEtoUWgtVWYyZE5ha29hd1hkTHBQRElzakgwMzdQZnNCZHcyRURHcFA5bzJQa2R6QU1uNm9UQldHVU5WQ3B1bms?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Georgia",
+      "district": null,
+      "headline": "Banning Of The Disconnected: Georgia’s Bell-To-Bell Phone Ban Sparks Debate Over Safety And Distraction",
+      "date": "Tue, 15 Dec 2026 18:06:00 GMT",
+      "source": "Georgia Public Broadcasting",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVXEycUJDdDBDWUZicElUOENXQV9UVm80VmFiSmxkeFlybTRFN1RKV0VRNlBHbzlJY3pTZDVSNndKY001WTMtZ1RHWDBRQ0tkVTk0bU9kUWpPYkhBUTUwTnc4WW54ZHgxaF9zVFNORm9xQ0JvYmFLbVpSbUFNN1IwRXFuc1ZUZGUxNU1XU2RWSkFla2k2X3RVMk1VM29hVXQ1NGdhRUxHYTN3b2RKYlE1UGVrcjdHNmpaemFz?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Alaska",
+      "district": null,
+      "headline": "GCI charges some Alaska schools $80,000 or more per student for internet",
+      "date": "Tue, 15 Dec 2026 15:23:38 GMT",
+      "source": "Juneau Independent",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZUtENXhDSHZWcm1vVVBreWROOWRUMld3TndlR0FMeVU0MFJPWHZROGNVendBQnNsYWdBTGtQWUVmZDJUVDQweFcwdTZpWjdoMmJiNTJWOE81YklFaXlrVW5uQjF1Zko4dFZJUzJNYkE3T1NQRzNzYXZuRHJqejVaa2lLN0ZMc3lONmpiLUpMc1VIMkNvSVFZUktDSjh5SlduRmhtZWxtRTdUMnJHMTZz?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Alaska",
+      "district": null,
+      "headline": "This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet",
+      "date": "Tue, 15 Dec 2026 10:00:00 GMT",
+      "source": "ProPublica",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLbGo4b2VUS0dXdk14eThYOE03d2VDcGRESXNxSXl2MXhUYXNiNUFXVGRQT2tVejZrMDJQZFBScWZvbkhyRGVJMmZkdW9QR1hNcTYtSjhIeW12WEppcllvX0FKclZubFVyTXdXWTZDUQ?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "New York",
+      "district": null,
+      "headline": "School cellphone bans linked to small learning gains: What the research means for New York",
+      "date": "Tue, 15 Dec 2026 08:30:00 GMT",
+      "source": "Fingerlakes1.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMjY5eFhYaF9nQ3RmZmpUQmNzdm1OS0IwTEgwTDVtdllhRkJjZThEWTkzcllPemY0eFNydExHUDlsU1paOFBQT2xGYVNKZDJveW9ocWtwWEFNYkEtRzNTdTRiQjNRMkhkVWZxOGYtOWV2OGZjRkRMelFqTWpmbENIZ191Z3dTYkJaQ1pHcWZNbnlxZkxGOHh1MnpxNXlNbHpMMFM1S01aVlowVHBhbm9GQ0FfUW1QUXBkc0NXZHNGcHZTcGwtNEwxcldB?oc=5",
+      "type": "scrape",
+      "free": true
+    },
     {
       "state": "Idaho",
       "district": null,
@@ -83,6 +163,16 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "Hawaii",
+      "district": null,
+      "headline": "Hawaii's school cellphone ban progress report",
+      "date": "Sun, 13 Dec 2026 22:19:00 GMT",
+      "source": "KITV",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPODBPVjhDajJvQ0ZtMmp5NlAyQkNGMGRWS0JiVHRTOHdIalBpNHV1dDRLckN5VUJEdGN1YXg3aHg4Y0J2N1RNbzFhYlEyTEFpZEg4TEpob1VUeEh1Vng5X3BaX0dGU2JSTXRoamVEN0hqTE41R25QNGV0ZmotcmhEUEM5RFkxWVVQNFM0YW4zajNwU21YXzdCX1dHOG9YYnExT09QNG1pVjZ4ZTFVb1BDcEdDeDhWVjNCT0ZnaWhqanZ4dw?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "Washington",
       "district": null,
       "headline": "Washington lawmakers pre-file bills on classroom phones, immigration, gun bans",
@@ -123,22 +213,22 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Hawaii",
-      "district": null,
-      "headline": "Teachers see more classroom interaction after cellphone ban in Hawaii schools",
-      "date": "Sat, 12 Dec 2026 08:14:00 GMT",
-      "source": "KITV",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWDlWRExOMVlSRkFfV0hjRC16Q1V3ZlJyd1lSeGtIS2VHTXkteGFZN2c5SS1vYXI0cjVORzF4SW14ZjI2MTRhNC1TOHN4eHVJX1dGNjNwY0NLLU5pZ2VlbGJscVRLNUFsci1pTG1OdkZlXzhFUlJiV3RHMk0xcVVyQmoxQmVTU19CM2I3Ty1ON2lvZW9wRG1iY3k1aER6S09zWnluV0VtajJjWGxieXZvbWVMQzkwaXpTN2dNMGtNTktiaE1NX3ZRWjBzMllBNU1JOG9JR1B4MjJtWEpKdkRTVXp5LXNmQ0NSY1czQjBR?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
       "state": "Washington",
       "district": null,
       "headline": "Gov. Bob Ferguson pre-files Phone-Free Schools Act in WA",
       "date": "Sat, 12 Dec 2026 04:36:04 GMT",
       "source": "FOX 13 Seattle",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rRzVEbXNQVWlWUzZFR2ZWRURGNDdlRUlPbWR0WlEtN09JMXlSM3lBN0NwQzBNeUVlVWwyVHZodjJ0OVZZZVB5bnhxaVp1N3BscVdibnl4Mk9hdElOYXplUl9ZX055VnhMNDRaanNEaVFQemlTTjBrTl8yQWRsQdIBgwFBVV95cUxPRHhKZXVwZzZCZS1WOF8ycDV3Q2cxRnl4N3lDTkhXWmJaYlZLZk9Fa0cwQ0UtN0ZEYXo3ZkoxOFcwLTZoeGs5d2dzOFcxNHRwczJTcEoxVzlzdVhDOVUwTFBvejV4bkpLMmZEUFR6N3RCbFhuQWNjM2pQNVFrbFV3NXltTQ?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Washington",
+      "district": null,
+      "headline": "Ferguson Proposes All-Day Smartphone Ban in WA Schools",
+      "date": "Sat, 12 Dec 2026 00:59:26 GMT",
+      "source": "MyNorthwest.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc3Q1ZlI5YjV1bF9pZ2NZNmpjXzNSc08wdDBuVVpYQmFNNFJRLWxJMjdBNVJvLUR3WS1NeGNLU3BSd3dXbkhZaFJPX21hSEhzdmh0SWdEU2ctR2p5TGNkc2tGcldXZVRYX3FsVXRBUk0wSGtsNndScXJQdkNVc2pTbUFwNk9LVldZUlZjUHAtZnZBWVl5Y0VDSVBHd0twSmxraXNuZkJyT2pwOXhHSnJfVUk4S0dWVDdlSFhtYkxwWXBENU9N?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -213,16 +303,6 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Massachusetts",
-      "district": null,
-      "headline": "Massachusetts lawmakers pass bill banning cellphones in schools",
-      "date": "Fri, 11 Dec 2026 15:24:43 GMT",
-      "source": "WPRI.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaHlnam9oT0NPQkNfNk9wRXBBYnB5MlEzZzlybExZd0c4RFEzajFlZkdFWlY1ZmxVRmhpQnBodm03Qm04OUxYVnNEZGJzNGotaVBpSnphaGRuNGxIS3VOazlZQ1d1a0tuMHNud3BDNTVkNUxITnJmWEl3OUQ4RHRPYlNRNGEySUhVOVV0V2o1LVNxbFVBc2hmQUpvT0dIRnBKdlVyTVpaWER0QVB50gGyAUFVX3lxTE5DR05neERsNE1hSk9leWh1VDZwYnotdExNd3l4cnRLN1lmUlFGblg3dDlsNkZYcFNKY3FqcVdqVHJmSzdZWmVrRUNxdng5dThQZG1OenJ4WWMxLTNHMDRud3VGeFpJTVlzY3Yxd0FrR2tfcTFwOWdHX0RrRUtvWkFUMkR0U3VhdkVQY1JmV1ZXY1BsdjdBUmVxaC05RTA2ZWREdHZfS1BDY3BaY0hFZFdIM0E?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
       "state": "Kansas",
       "district": null,
       "headline": "Device dilemma | The Kansas phone ban 4 months in",
@@ -233,12 +313,32 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "Minnesota",
+      "district": null,
+      "headline": "Three MBA programs in Minnesota enroll almost two-thirds of region's MBA students",
+      "date": "Fri, 11 Dec 2026 14:00:00 GMT",
+      "source": "The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV2JxTHE1N3RydVhoVFhJT0VzODFaOXIta25uWmJKbFpOTzNaM2gyeGV6Nm8weTJGYUZINkFxUEwybmlPT2NsZ3Bnb25pTUJYcnJ4YzgtaHhXekQyWDhBdTRwbkhsNEp3VGFubk5GZnVybE8wcjlIanhfYlQ5Q2J0a2x4V0dHWEtnTHRHTllZSjVJVjVrcC05MVM1cDh5bWZRMUx6Q2FIbkNfVUIzdl9STDltUUY?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "Massachusetts",
       "district": null,
       "headline": "State grants support college prep for 34 Massachusetts school districts",
       "date": "Fri, 11 Dec 2026 11:55:15 GMT",
       "source": "AOL.com",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOW1qVWR3SGg3MGhoT2hKVmFJWVV3d2lrd3lWb2hJcTI3MGVCSXBpUlp3bmlVQ0tlNUI1NmZSVHQyMFd6M2pFUWwzazQwb3JaNzQ4S2JQdzhHdTVla3lERmJkMmRyNk1remRBODRkTTM1VjdmelFLOUJudjNyVzVnRm13WQ?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Massachusetts",
+      "district": null,
+      "headline": "State grants support college prep for 34 Massachusetts school districts",
+      "date": "Fri, 11 Dec 2026 11:55:15 GMT",
+      "source": "AOL.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWndqMi1iQ0JfVzhLRkhMWkdOeUtLM0hpYWpmYzFRV2szMGQ5c0NzV0ZRRkpUNW5pWGFoeUFzejdZNlZtX3ZIaE15b0l6b2tkbXhTUFJjY3FEZzVsX2NKa0V5cU1Yclg0NHhXVkZXcFNKRUNISFJVclJPWjJrbW4zMU9hbVRUUQ?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -273,6 +373,26 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "Montana",
+      "district": null,
+      "headline": "Parents push back on Massachusetts school district's ban on classroom holiday decorations",
+      "date": "Thu, 10 Dec 2026 17:04:37 GMT",
+      "source": "NBC Montana",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNUVPdVpIT0ptaEd4bzhSNTRacGYxTUtmelZqRlBXYmM4Rzl4VHdPSEV0OGhRSVRJRmR0SDhNLS1SNEk4V2FkN1dhTTExZVpXR1l1WHVfWVpNQk81TWlFUFNVd0hqamZnYTVqcVN5cFJBWnZWMEV1TlljWGJ2b2NVZmVsT0pKQ3BNVEpJN1FnN2I3enAxZm5BVm55MzFGUFRsa3pVWU11ek5GOXZVRm9nekFnZXBXRHhrcVJmZ2VrTl9SR1FEUkJubFlJazBjejRCeEpfQ2pSWjRKWE1xTERuMkVMNlBpZjAtc1o2bXV5cTJ4VHdzS3VwTw?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Ohio",
+      "district": null,
+      "headline": "Cyber incident cuts phones and internet at Ohio’s Upper Arlington Schools",
+      "date": "Thu, 10 Dec 2026 02:05:39 GMT",
+      "source": "DysruptionHub",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSHY3N2wzblczTDBNTHhyUWhKdGpWUjNDZUVhQU04ZUJrcWZvT3pfYnhYSWZvZExCc01TWXJtdWJWeEJpZlBLQzdyQkNkRW1PcnoxdXpQckY0NV9zUWtLMVVvNnk2RW9qdXVXWVZDVDBlakxIaC1Mb28zQUxSNGFLSmNOb01wNTFadmVnYm54Y2c3aDQ?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "Ohio",
       "district": null,
       "headline": "Strict cell phone bans in Ohio schools are working. But just how much?",
@@ -283,30 +403,10 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Wisconsin",
-      "district": null,
-      "headline": "Amy Klobuchar pushes for school cell phone ban; Wisconsin schools could offer roadmap",
-      "date": "Tue, 08 Dec 2026 04:21:10 GMT",
-      "source": "NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRWVEM3JKLVhTanVkSmRtVmx0OEUzV1BmYm5iNzY0OVRBd0Foa1NGSXdiajB2YjRaYnF2LWZnSlM4NXlhNXhqZVdvNTZjSmdUeUljMGRjX0RUYW1Ua01lejc2cFU4OEk3bWJ5bnBMYlpTczJOWFRRNFVVYkpPNDZyZUdGbFl0V21rWS1MQnRIVmtMcHVfMWVhWm5aUnpsZ180c3pKQnNlZUlaaWRKbXdqVWZkMm1GSk5ER1dHaDc0ZVl4U1B0d1JPZ3puUEg1aVp4dzQ3YTUtcklzaklhYmd6UnFRbDJhX2F4UnJydzJqTGZQbjRReFR1WG1oMTVKUmhPeGFuaFVZTXR1WEE5?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Wisconsin",
-      "district": null,
-      "headline": "Amy Klobuchar pushes for school cell phone ban; Wisconsin schools could offer roadmap",
-      "date": "Tue, 08 Dec 2026 04:00:36 GMT",
-      "source": "5 EYEWITNESS NEWS",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZWpJazRwVmozTExDTGQxY3JkX1ktck5CS2FOVFJZR0ZuNFBfZUtGeEd5ZXlMclcyZVdNMHJ3dVR5OUk1bFQ3YXI5TnlMdWw1dzlHUXVNWTZkTkFOZHF1d1VSbmlrTHN0OEU3T01zVUtyandoNlFlNmlycnRFSjlqR1U2Q2VwaEdnd2xSSlhPZUo1U1Y1eWVWQllSNTgySlp2VFZVRDhmTjZhX1ZFZFNBT2c5dU01X3lBcVVGT2xuMA?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
       "state": "Arkansas",
       "district": null,
       "headline": "Arkansas bill would ban ultra-processed food additives in schools",
-      "date": "Mon, 07 Dec 2026 18:49:58 GMT",
+      "date": "Mon, 07 Dec 2026 08:00:00 GMT",
       "source": "AOL.com",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOFUtZUVkTXVrMmRLRmo0V2ZOSjhNNTMyVXlKa1U0ZzJZaUN0TVM1MzdITmdYTUZmRnZMXzRSS25aQlhHQ1VSTXJwa29hb01tZURBbE9FTkFobXZ3T3JfOF9Sc1RnU0tkOGhZZFNPWW9xMWFWWDdMZ1VIMlI4bEd2aC1USQ?oc=5",
       "type": "scrape",
@@ -316,9 +416,19 @@ window.NEWS_CACHE_DATA = {
       "state": "New York",
       "district": null,
       "headline": "Opinion | Why I Ban Phones in My Classroom",
-      "date": "Mon, 07 Dec 2026 10:03:08 GMT",
+      "date": "Mon, 07 Dec 2026 08:00:00 GMT",
       "source": "The New York Times",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQczBfcnppT0lNal9qQkJmNVZSVHVJN0tmR09VbHV3YVIzREdHUDNldi1QYmVkclJ6cWR0SUpRX2lDcU9ZekxlZnlPMHByMVNLR0ZWUE5DVlN0amotZEhhMld1aDB6TE5fdzJMQjRDcUNmRzU2U2ZkeUtFX25JSjlPU3BpMA?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Wisconsin",
+      "district": null,
+      "headline": "Amy Klobuchar pushes for school cell phone ban; Wisconsin schools could offer roadmap",
+      "date": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "source": "5 EYEWITNESS NEWS",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZWpJazRwVmozTExDTGQxY3JkX1ktck5CS2FOVFJZR0ZuNFBfZUtGeEd5ZXlMclcyZVdNMHJ3dVR5OUk1bFQ3YXI5TnlMdWw1dzlHUXVNWTZkTkFOZHF1d1VSbmlrTHN0OEU3T01zVUtyandoNlFlNmlycnRFSjlqR1U2Q2VwaEdnd2xSSlhPZUo1U1Y1eWVWQllSNTgySlp2VFZVRDhmTjZhX1ZFZFNBT2c5dU01X3lBcVVGT2xuMA?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -346,9 +456,9 @@ window.NEWS_CACHE_DATA = {
       "state": "Kansas",
       "district": null,
       "headline": "Kansas City, Kansas Public Schools Invests in New Mobile Phone-Storage System as Kansas Schools Go Phone-Free",
-      "date": "Wed, 02 Dec 2026 22:29:55 GMT",
-      "source": "azcentral.com and The Arizona Republic",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTzd0X2JrbVV6MWNDaHVQWHMwYlZvZjhnclV6a0xzcWtBR0h1d1FoTHRJZXFlM1otMFU2Njh2dk5UcnBtQ005cFBMRXBFQ3d6T3FtVjdqcXdERWFWa1ZwYjh0b2pKdmFiMFBoY0xCLWN2Vkc2MTNOSXJaYTcyR3JBZm1oYlh5Y0NLdDUyWTFIdVM0WXRiNGFQalV3R1ZSM0pkZ1llOHZHaDFxMWFoVnVnb1YyMU53MUVKNlc3U2pCZFdOckFndndJUFVrVTU5Q2xSVDA5OTd0eGg2R25CR0tOYVlMcTVNeGZQRVBJZVRNT1RIdzVs?oc=5",
+      "date": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "source": "The Evening Sun",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeUozQVdvZ3pjaGFhdnhESTlXazFkRDVrUGUyVzJ4a2VwaVd4UE1hUEs4eFVFRGpSNzJDT21RMlhlOG8zZm5ScHQ1QUh1cjdqdzNtZnlpY2VWSm5HODl6eVpsdnBSWms3b2RDd3ZqS1VDUk5kS1p2VmpTbVlocTZWNVp5NnJvWmZ2QXZOd0ZFdG9TQVNPeVBWbHpaUE1FTmtLd052NElwNFNqMmRVUERyc3d0U2l5dGlmUUJ1V2tiSTJFY090RUY3NzQ1ZzdmcG5qR2x6RUlIUllCMThuY3cxSV9vc0g0UlNQRUxOWjV6bU1vTDVxeUE?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -359,16 +469,6 @@ window.NEWS_CACHE_DATA = {
       "date": "Wed, 02 Dec 2026 08:00:00 GMT",
       "source": "Dallas News",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLURwSkxHdW9jd0Z3OWduYWduUTlnOVlYS0NQM2xGTnpXeWN0OTlGZXlWMUt1ZjZfeWdxNmNFeFFBbExoYjU0ZFNpZ1U1d0RHVUsyYzBuamdvRjBfQmZEN21za00yZWtCY2gwSFl0dkN5TWRuLVNpbE9DV18xb25Kb2E3TUtPNDVPUE84TGh6ZFhxT1JIRDFoN3NTNWdNcFhucVcyajYtYWlxaGNm?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Washington",
-      "district": null,
-      "headline": "Ferguson pushes phone-free schools plan as session nears in WA",
-      "date": "Wed, 02 Dec 2026 01:25:47 GMT",
-      "source": "Nonstop Local News",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNEI2QnNLcEw1RlgzVmswTU9rOXd0X1RVYU9DXzBid2NDZElOenJ6NElCVmZ2UHV3S2hnc2NEbEdFVV9NV0dYdjl0TERWdm5reFFEOHE5VHhYWDV6Q1lTRndFU181WjRWV3ExZV90eFE1cTNva3JBUDI0Y3hvQTdGYUk5R1d4WktiT2tWYnBVWnFhMHJhaU9iSHBuM0NIWlNvUWgta1dRWlVOd19PLUtPdDdRWjlKWjVkbHFZQmJ6S2Y1Wi1Od3JvaVJHdDN2Q2hFV2tvcDZBT1Q4VUkzV0E?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -393,12 +493,12 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Kentucky",
+      "state": "Montana",
       "district": null,
-      "headline": "AI, Cellphones Abet Cheating on Kentucky's Standardized Tests",
-      "date": "Mon, 30 Nov 2026 19:18:49 GMT",
-      "source": "GovTech",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2Z6MEFpRjIydG1wOXE0dUJDY3FUcTVMeDFQQlN3Sk5UZHlMRjE2WkEyX2NtM3RoU0xLQnZwc1NiNE9EY0YzQV9ZTjdWWkhhTkllMHJVSnNMdEFuaGlZbUs1Z1FNWTRYQ1pSTmlVUlRwY21rTlBGSkt1NU9tMEhBRnF3UEFXazcxcy1xV1NwTGV3RW91T2FTLTJIMkhadlE?oc=5",
+      "headline": "Armed man patrols by elementary school, putting Montana gun laws to the test",
+      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOczBvMmZJVW41ZUFwZzNab0VkOWdGcDc0Y256cTdxMXA3SVJfYk1YcS1DdUNJZkRwb0hZRnRkbUMtdk1Vc21xXzhyVTNHSS1IQW80SkIzZXFoeFZuV182V1gyNVNqcG56VXV3XzROcHJNNEJIMUk2QkZQOUhiVXZZSW5DUFhYV0w1WTdQN0syeDIwenVhRHFQSkFoYw?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -413,12 +513,42 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "California",
+      "district": null,
+      "headline": "‘They’re Actually Communicating.’ How California School Cellphone Bans Are Changing Classrooms",
+      "date": "Sun, 29 Nov 2026 07:04:36 GMT",
+      "source": "The Good Men Project",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWmhSUUUzN1J2WW0wXzhtajM3RUw5MEVDU1JZYzN0MkVJR0RvZ0IzNkIzSzNhTm1YYmo4ZzZnemJRVkthVzI0MkhEeVo1U3ViS25HSDlTcndNNS01RlZyUTZKZWJLcm5ZbmpPN0VxMzd5dXMwTUhVSEEyZW1MNDVIV1BESHYwZllTYzQtNS1haW01eTZ2NmdXMU1FNG4zUDRKTEM4NmxrX05YOTRMZFd1aDh0Y2VsMXNfc1ViLXdUU0tkWjBPc3BMVG91dlYxNk1O?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "Idaho",
       "district": null,
       "headline": "Do school phone bans help students learn? So far, gains are ‘modest’",
       "date": "Sat, 28 Nov 2026 20:48:00 GMT",
       "source": "East Idaho News",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM1UzSllid1JyNFNsazd5aFJhUWhZRm5aVFJHb29Cb3BRdE9CMktLWndSb0V4d1VMV2xGNG5Tb1FTWlNSZXhOTnB5X3hXeXFRajI4VjU4UjdzOWlZWjVjekFXSFhvc0ZnUm5WbTBXRDdOX2EtbGI2Y2I4MWNNUDFaX2lpZmwtZkd3NzNPbVdab3hFQ29mNzRGSXJuQVJEdm5jdUc2VVZn?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Montana",
+      "district": null,
+      "headline": "Armed man patrolling near elementary school tests Montana’s gun laws",
+      "date": "Sat, 28 Nov 2026 14:00:00 GMT",
+      "source": "The Guam Daily Post",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQmwwWEJQQ1dmR3B1eHBOTUtTMlRQU3RGTlFQazdZd05ydkFkWm9CNjhpeC1NRVI3WkEwZUt6eGZ5WlJ4TklJLWc5LXVIZGFWVDF4SjlrYnE2anhMRWw5cHVKc1dtUzFuNjZVOElfSGdNLXdsZGNlR19uVWk0UEFCQVBjWHRfUU5HaGZuZWEyOTFhRUFUNHRZQjB1VzhGb2NIYk5Dd3ZKR1lucFFMSTluNzcyeXQ2dTE0Mmt6dE80VjBmdnF1MHVsVGQ0aFVEd0tVVHRLajhjZ2o3Zm9zbUZ4d2t0cnBpUm9uanlN?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Montana",
+      "district": null,
+      "headline": "Armed man patrolling next to elementary school tests Montana’s gun tolerance",
+      "date": "Sat, 28 Nov 2026 08:00:00 GMT",
+      "source": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOVVVWmVaOXUyVUdLZFRoNnJhaGItTFhaNkV0SWxpTHlMdS1XRExHYXl2cE9lX21FdEZ6U1cxS0llYTlCaW9ZUkxXeFpPLVdVRlhpNWkyRmllN2pOQng5c2tFLW9NMGZoR2owZUdheXowdjR0LXJEd2kzdF9WcW0tUndUaklOWkU4WndBS3RRVkQzd2VwZVpwaW1Ldnctc0hXWldtVC1nT0ZOY2FNNFkyalc5MENoeTVoblYweEw5aw?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -683,6 +813,16 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "New York",
+      "district": null,
+      "headline": "School phone bans show modest learning gains as New York weighs results",
+      "date": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "source": "Fingerlakes1.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdWdLSS16UldvRTJodFYxRU1UcjRfRng3RV9pYlVjZk1KRTNDeDdYNFJicHQzYnlSQndHcUw1SVR2eldkQUhaUlVMUF84dGdSRnpPQS1jd09ON25jVlRuVHhsM3N4TVJYeGgzZVdXdk9uUWxsOURSY2RLcjZrTF9kVjFyRFFwT1FWeUViZG1rRzQ4ajRoZW54NGo1c1hXdlRZUnJBOGdER2NuQU5XUVEzZC1n?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "Alabama",
       "district": null,
       "headline": "Do school phone bans help students learn? So far, gains are ‘modest’",
@@ -699,6 +839,16 @@ window.NEWS_CACHE_DATA = {
       "date": "Tue, 17 Nov 2026 08:00:00 GMT",
       "source": "Maine Public",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX0RwNm4yenR5WDIySmJqbjAyX2NWUnd5QjMtWGVxLUdJVTFzVnVrUUh2Nl9GRk9oMHBxYzBoSF9nOTByY2ZTZzR2VzRESWh0NTl4dV9BcFVHTlJBSTl2anpqc3FrTERBY1hkTVJ5Y0pIaVNmZjhNRFg0NllFSWxvNWNjVURUM1NQZkZ3S2NlUUxZQkhhSUtVVTBOelRtVUlFc2p6d3NYUUlGdFo4THc?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Maine",
+      "district": null,
+      "headline": "Does locking up a student's cellphone improve test scores? A new study suggests so",
+      "date": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "source": "Maine Public",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUXVteHZyQ1R3ZmVNQWpLSFVDcTdqRTRvblFZZmRyd3JfcEt0cGpDbnhFM0JWajlWNExTMjlnYUVjN2QyZ2h2Z0NhaERFUnYzakFWMGFhaGxyR1BKY3ZBaGZ5LTZ3YXZVZGJleGFFWmNBbXBjbzVKNWNacTZ6WGJfZXVaNjhCczc5TzVYM3JwNGpwODZnZTFpZEJieXF5dEdZdlhrc3BMTXpYY2tmUml1SHh4ZHZGa3dhd0hldmhEY1IyX2tKZFFR?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -723,32 +873,22 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "Montana",
+      "district": null,
+      "headline": "Great Falls Public Schools placing ban on e-bikes and e-scooters starting next week",
+      "date": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "source": "Nonstop Local News Montana",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQc2NHM25ESEs5eGQtX25zd01YQllDNVpaQ2hQbndKTnJ3ZFFhNHEtODU3eWNydU5reVVnb1ljVjRMa25Bd1RYd3BXSEt5TXZPNzI5RnYtaUVEdkh0TTdscVZZRjVJM0VTUHdNUkVQQzZsZEVNLU12MldIZ2NiZFU3WDU4andXOWxNN0J1Z1ZrblJaTkFDMmZsVUotbnJfdVB2clFyR2J2LUJpQ3hFWktLcDVzeVhudlJjOU00R3g0U3hhcGFRQ3NuaDVfaDQ2UGVLY2l2dVc0QW5UUVl4ODB6Vmw5MHE0MXNCT0ZaR3czcF9LWVdPMl92OEM2RXozZUxxTUQtb3l4MlE?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "New Hampshire",
       "district": null,
       "headline": "Does locking up a student's cellphone improve test scores? A new study suggests so",
       "date": "Tue, 17 Nov 2026 08:00:00 GMT",
       "source": "New Hampshire Public Radio",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMEVDWnVXdTVkeDVWMldmZGNBWVZvNERvY0RwNm84MEpFb0l1RlBfZWpjX28ySzBEVk95bm5hNXVxRTRfOXRicl9Pc3FfNnN1Y3JZUVZ6UlBvdE9TMUUtZk44TFA0TVFfd1U5bzFucF9KTkQzY0VUTjdsWGFxNHRQc3R3WkJrczF5Vl8zQzM0UE95NkNCLXhMVGpmMXZ4ZVk4ODFSS3JmQWNERDJuQS1IZDQycXF4YzUzZUp0VFoyMA?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "New York",
-      "district": null,
-      "headline": "School Phone Bans Are Gradually Improving Test Scores, New Evidence Shows",
-      "date": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZXY4QVhaa3lueGJEOF84Nms1YTdYSVNZd25TWEhaQlVHTXBZWFR1RlFxejBoSkRBSjJVYkUtRXVDSDNTLUlZWXAtc0gtZU9NWWFfRUt6RDd4Q2dRUjdiWHA5V3U4dngwMFhvcGVLaERSX1hrUlpBMXdhZUpXUWpHMGVfYw?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "New York",
-      "district": null,
-      "headline": "Harvard study finds cellphone bans improve learning",
-      "date": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "source": "ABC7 New York",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ3NMQjFDOUQtNm15d2Q2Q2xXVE5hUmNuaVFYQXNtN3d1eFRkN2x6SVU0dUtMVFUxdV9wNVVHTDNoaDc1X2otX1kzOG5wVlFWbXFQT0VEemljaVNoOG84d3R0Q2RwVWYyXzliX1JmS09OYTd6Rm5TZks3UWJKZnhXVmRfaGlnSzZaOVR1MGZB0gGTAUFVX3lxTE5ieWp5eGR4eTVabHJhV2dpUkVPdHVQXy14UTRHRHA4emdaamlpRnc3MzRFMFRzZWQxcXV1WWVaWjdMS3JaeXRwVUpTMGxodFdaVVRYVzVDVlBPTDJZY2xqVWNGVGFnRUxMX1YtQ1ptTW1ZeTluVGY3eFZUUUJ5LUFMWEh2c01RUkc1MUFsMjN3cUROQQ?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -783,12 +923,12 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Alaska",
+      "state": "Wisconsin",
       "district": null,
-      "headline": "Alaska legislative task force hears overwhelming public support for more investment in schools",
-      "date": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "source": "Alaska Beacon",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNHdjNE1wd2s2WlZxTEZfV29zRS1Ca0xEVTBOSkFneDF6V0RlOXFGRm9qNHh1eEt6eFB4TGJleFVDWEg4M1hHQTlJY1FmQVFvdkxDQ2JyTXY5a0ZxTC1SNk9OSTFBTVd0QkNHcFVHUnA4cFNnQnIyb1ktdE5pQUxFb1c2V011T01WZTROUXNxMHh2N056TWJuVjdvZmNTc1Z0ZXlPMnVLcjBLVll5UER2Y1dOdnZKcjYyTllUS0dNdmsydXJzdC1fMmNndw?oc=5",
+      "headline": "From Tornado Devastation to a $1 Million Victory: Wisconsin’s Menasha High School Wins T-Mobile's Friday Night 5...",
+      "date": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX3h2eWNzMDdwckd3bmRKVEZTQmxITnBpanlzMGhIT2VLREY5QjVXdjBjdDlBOTUxZmloSHhIaEY5ZkRWd3VUUWxXYk5ja1VxbUc5U055aFhNcmNDX0I1NGpHVExmMFVDUWpuRFgxLUQ1dG1BLU00V0stLTNrbzR3eEtOYnZaLVVhZXYxaVhlQlRaaUVGNVRCaDYxb05rR1BzWS1EaQ?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -973,6 +1113,16 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "Oregon",
+      "district": null,
+      "headline": "Oregon’s candidates for governor: How would they improve the state’s education system? - Oregon Public Broadcasting",
+      "date": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "source": "Oregon Public Broadcasting - OPB",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN2YzVGs3aGs0cVdyb013cjFFNEZsR0xHdDhmTWZfOFJmV2sxendYTGlGOVFvUWRMTzB2anhNUTlIa1VDQk51b0lXQ21BZFlWLXBMX2NpTWxhXy1sbmZycFZTR2JQR04zNkpUeUVwaUZ1V004UFBIMURZQ19KZWdMdVpTZ2FOOWxNOGpPN1ZZU3BJNllqTFE?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "Delaware",
       "district": null,
       "headline": "After a devastating fire at a southern Delaware school, district and state leaders focus on recovery",
@@ -989,6 +1139,16 @@ window.NEWS_CACHE_DATA = {
       "date": "Thu, 29 Oct 2026 07:00:00 GMT",
       "source": "Georgia Public Broadcasting",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ0xuYzNsVVpnQVo4dkowdlk2ZXEwUjM5blpZTWlzb0ducDNjNFl6OEt2VEVjb1UwOHhvMlFMNnVHSDRCeXpkSnZkOXZuNHNGUkZkZHpCZFhibll0UmZRWHo1bGJHQ2dFYjd0Q2d1SFpEZU1OejRtdnZnRjhwSGM3emFrNWJOLTdaZFBvN21GV1FUN0pkcEFMbzdHeXJHVXRkeFdXbW93bjZxVEoyQVRRVHJR?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Louisiana",
+      "district": null,
+      "headline": "Covington High looks to Louisiana for support in $1M school final",
+      "date": "Thu, 29 Oct 2026 07:00:00 GMT",
+      "source": "Crescent City Sports",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVi1IaUpoa1hGNEpfWW0wU3M1ajJKaUZhYXBMVHBjbFdlX3ZCaHl0WWZpTWJkd0Z3Y0E4UGhEZ3JFZXRFQ3FpeERHWExzTjBVT3BQX0x4bndNRjlZdTk0bzV2RnhQdFROeTNKOHdVTzEyaXlTZmhEWGxiRnZ3UFdMdFpaTEY1NG1xN3BZdVp0TDZLX2UxVGItbk1WT3I?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -1065,6 +1225,26 @@ window.NEWS_CACHE_DATA = {
     {
       "state": "Delaware",
       "district": null,
+      "headline": "District hopes to return Ross Elementary students to classrooms",
+      "date": "Mon, 26 Oct 2026 07:00:00 GMT",
+      "source": "Delawareonline.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbDFCZ2Rac1ItMW50MGQwMkYyNUdsWDhxcnl3cjZCOEplak95dksyRzBxQk5iQVlvTDhGYzZFR0sxdTNIS2ZaQzcxTHRCMDJFUU5kTmk4alBDRjlacnk4UlE2VFYzUGlLZVJfWTVEd0xJeWVOdHAtNTJqOHZFd054Mlc3OG4zd0pHRUw3THNwcjEyNk54Q1N4ZTJDWFk2VDl4S3hVWEFTTm9vcmlVc3J6TG9adHE5bkFZODdzakpaYlF6bE5wcG5IdUVEbDZPQmhLQnc?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "West Virginia",
+      "district": null,
+      "headline": "Pressure mounting in courts to deal with WV school funding as Berkeley County prepares lawsuit",
+      "date": "Mon, 26 Oct 2026 07:00:00 GMT",
+      "source": "West Virginia Watch",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMHpRWTBmbzRBVlA3Q1hpLWpwZFJ0UjcteFRjLWtIcENoUlhkN3VDVmlFZDF3ZGRoZWNmMmlxRDVHVFNFamdhSmE2ckw1aVBhZHgycjFEbG9SelZTR1dwUXNhbVNaYlloY3hPQU5qUElpS0lGaU4tSFh0UzlFWlVtQkUtd0F6UF85bjBuM01IR0dBVjAxdHZhbXpyYzBxdVg1NFl3eFNQMDREbXFMT0pFeVRCa1V5RENWZmZnMThST2hYR29RV1ZzeHhFaHhhS3dpTVE?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Delaware",
+      "district": null,
       "headline": "Many Delaware County school districts already have strict cellphone policies",
       "date": "Sun, 25 Oct 2026 07:00:00 GMT",
       "source": "Delco Times",
@@ -1093,16 +1273,6 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Nevada",
-      "district": null,
-      "headline": "Cybersecurity Breach at Vendor Compromises Personal Data in SafeVoice Nevada School Safety Tips",
-      "date": "Thu, 22 Oct 2026 07:00:00 GMT",
-      "source": "Nevada Globe",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONEtBZnJrQnlIb0xWUXlQcmVzQVM3amRSdXVmOXZQbUhyYVllcFQtSHN4MTNnNzhfejN1UnRCbk0xYWcxdzRJU2ZPTnNOdExnT2FsVEtXcGx3LVcwNzc0U2dSd3VFX09nRTRjVzY3MjNoQUxCSGhxWmZNNUhReERhTjUxYXdYR1B5Z0hUV0dWemFNdlJBaG13YUtFdXZXcGljUFIyaHFXYlB6enYyRTVSV2o3eWNoV3JkUVI2NlVUWEdYMHdMaEstMkxsNDc?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
       "state": "New Jersey",
       "district": null,
       "headline": "Governor Sherrill Highlights Positive Impact of New Jersey’s School Cell Phone Ban",
@@ -1115,10 +1285,20 @@ window.NEWS_CACHE_DATA = {
     {
       "state": "New Jersey",
       "district": null,
-      "headline": "Sherrill Celebrates School Cellphone Ban in Cherry Hill",
+      "headline": "Sherrill visits Cherry Hill school to assess impact of statewide cell phone ban",
       "date": "Thu, 22 Oct 2026 07:00:00 GMT",
-      "source": "Insider NJ",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPenEyU01tUEFxck5qMlJ3VVhidDlrTUtNN0VUUEFodUxNaklsZnhBamt5NEswdmxPTjlyZGhjNDZDQjVTVDFUMnRPQnVQaTBOR01qZTNrX3Z5TzRMQlNvbVZ2dHBpNmFYN2hYT2VKd1BEN3Y2eE9oWkJKdjhJbEF2Yk1NRTJhNzJ4U0E?oc=5",
+      "source": "New Jersey Globe",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWVxMkE3ZkxZdnJ0emE4SU5CRm05RnpOSE91T04yejl3dklUOUFPbXNNbjR1TVNSZzdOZkIxem1WQVNWXzA3NTlUWVBxTThaLTR3RkxQNEdhVUhYYk9ieVpNa1dDY3l1UHB0dHpwQU9Ob29oRlhqYm4zUkRELThJMDNYMmtobWc3WXpqYXNwcGtDa2FiUlh3X0oxOVVTQWR0VjZTV3JxMzNEVnNILWUtS2NjM09vNE0?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Oregon",
+      "district": null,
+      "headline": "Teacher injured in Oregon school shooting says she had no chance to protect students",
+      "date": "Thu, 22 Oct 2026 07:00:00 GMT",
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM29CeWwxX05ETjRFdDJ4cmxoOFJWeFZaeUZTNnpadlctVlNCZnpBTnV3eGJnSml4RURtTVNYMS1ucFZpUjh1ZUNzRl9NNzA5ZnZGcVlfdkh2cE1oTXVKdFFBZS1jdTFzQ3Z6QWNpd3pscGtEaVJQcUI3azNIcmxSMVg3TU82aVN0RE5waHQzdFJVTG9hSjkyUWs2dm9sWjhENGVaYUpmb0ZfN3Z6NHZhVnhkZ3NWRXIwRUJqdg?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -1139,6 +1319,16 @@ window.NEWS_CACHE_DATA = {
       "date": "Tue, 20 Oct 2026 07:00:00 GMT",
       "source": "WVVA",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa3E0UmwtYnRCeTlTci0yWk16QnQ2VTEta1FJdk41SFlySzdpNktGTnNhbGtZVFJwTEhweGRmQ0tGcFpHVUFnT2NlYmJxeTQzbjlhTXFkUXF3Y2NKWDVhZlRwamdNYmRRU2x5SGhPX09oeG0tUXBldVkzTUxwYkM1WmZ2SDNkRElVLThBNExOVkRkUGVEVDZqMXQtNkEwMEwySUY1X1FaTFZRZWljcEN5eHpOaU3SAcgBQVVfeXFMTVJQdWs4NkE5WGhhYkhmWVVRX0UwRjNpNUFwNWJ4UG5PTUdJYTE5aHhHYTJIU1VMM2lfd1FoOEZpY3BCUE0xaC1pZ3BsT3Vac0tJN3p5V3RFdkZEa1VmSmJyazhPaHJxc0Q2RlNCbzJpWVpfUFdhS2RqZ19DUkN0M0JMYzF1eVdidzVQcGRFRzNZREZwaTJaTW9hamN2azI0bW5YSEtLU1RvWG5NRW5DZEwtRFdxRkkxajlET3h6NGVuVzVucUJlalo?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Wyoming",
+      "district": null,
+      "headline": "Wyoming student test scores uniformly reach or exceed prepandemic levels for first time",
+      "date": "Tue, 20 Oct 2026 07:00:00 GMT",
+      "source": "WyoFile",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQjBRbUhNYi1MMUVpaWVjZU1TNFRUaU96LXNEQjU5TGV3NHplcXBRRUVrUGJhOHozVkJWbzdCMEVWb0M2c1JhNnV1ZE5ZQ2lFaVF0Q1RSakkzTjRlZGQtLUx1RlR5SUNxbHFvaTlwUzBBcDJ6eWlWRjB2aGNVakZ3OWY5Tzk5d3M0NXYxZldfcml2bkh2RXR3eXBZU0ZyaVpBUFM1QlRBZTVoZmxB?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -1193,22 +1383,22 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "Oregon",
+      "district": null,
+      "headline": "Oregon teacher fought school attacker before armed dad killed suspect",
+      "date": "Sat, 17 Oct 2026 07:00:00 GMT",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01aVBXeU5MVGNET3RhTC1tbld1cjZRV05ZQzRSeWYtd3gwd0tLS1JraHpBNzZqUzJfM1RnQTM5a3RFWmpob3FySVFtQlBDMUFQUXlEN0RQZy1nYTQ?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "Hawaii",
       "district": null,
       "headline": "Three more Hawaii schools locked down amid threat investigations",
       "date": "Sat, 17 Oct 2026 01:08:20 GMT",
       "source": "KITV",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSkJHR21vcXlrWmdrbFMwTUlIXzJRSURxWmR2WjVjdDRTUklTSmVGYUpQb1JLcmNXWmsteTlib0xKVkFqTkpwbW5rU0RXYnhOcHY5ZDM2M0tETDNLdUV1UnM2T3pkMDNBUVZaeWRseE93RXBuaWFBWlFCd09sdjRmaWVoSjJpb2luYy1lbExCbXYyTnQ3UDlBYjYtTTFYYnFDcVY5M2IzVU9XUXR1cmRkcXFZVWVXcFdodnJXM3RxVk5JRXFFaDFEUW14d0hkQV95TTZVaXdZTGo0cjB2?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Alaska",
-      "district": null,
-      "headline": "Special committee identifies improvements for state-run Mt. Edgecumbe High School",
-      "date": "Fri, 16 Oct 2026 07:00:00 GMT",
-      "source": "Alaska Public Media",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaFUtZ0hKWklMTGVfM3NkV1pVenpjdy1RRVNPcDFFTkx3bkNEZm1feWM1c0R6Y1B6bXVIenE0dy1yd0pMYjFtb19Kel81bVNDT1lWUnRUSThXc2tBYW5ieTdNX3kzbExvNU9TWVFRdW5FeHYxX0FYTE5UMFM1QUREUDg5NUFzRWJlcFp3clQ4Wkt0em1aUGhvNlNhdnEydC1iV2VKTzNrRHhoYURpa1p0b1drWmRWdU9QLWJPdmQtZjNBdENvU0tkOWZ2SQ?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -1243,22 +1433,42 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "Oregon",
+      "district": null,
+      "headline": "Teacher tackles gunman during Bend, Oregon school shooting",
+      "date": "Fri, 16 Oct 2026 07:00:00 GMT",
+      "source": "FOX 13 Seattle",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS2NJR3oxREJYUVFkVWV5UGZTUW53WnRkT2Jhalo0WVFaVTJWeEhldnJVODBBV01qLV9qOGF6QjJJU2pwU01PbkNfSHBWTlJvcm5pRS1IWXlhcFhvSUFsaUxmekN1YVl4a1ZLTlF2RGVzbXdVZzBzeF9FNV9qazNfZjB0OHNEdw?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Oregon",
+      "district": null,
+      "headline": "Teacher threw cellphone, tackled shooter who killed 4 at Oregon school, police say",
+      "date": "Fri, 16 Oct 2026 07:00:00 GMT",
+      "source": "CBC",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14TkJjUnM2ZmlIQmQtSnJIT05oLVVIeUZybXhmNWlkS21KQjl3NVJxcURzZnJSV214QjNOLWFLWU9BV2ZQUXp2QWFMQWhrMUgyT1AzQUJQNGtxenVmT1AxajhFN3hKQ0c3dnBPbGdFck43Nnc5dDFCREwtSE8?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Oregon",
+      "district": null,
+      "headline": "Teacher and alert father helped save lives in Oregon school shooting, police say",
+      "date": "Fri, 16 Oct 2026 07:00:00 GMT",
+      "source": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQlRsem9zMURiVDBqbWF3V0hIeU0tMTdteUE3QWhjdXZFamFvOTJyTkhGNC1oODZNdDFrMXRUcjZoU05rTlJUMTQxa0gyZGphdTZ4LVVzWG5KLUlmcmpmUWZsMnd1QTE2YTE5UmtuRVdwUnVGQm5MbHVyc3lmYlJjaVlEY3JfUDF4Y3N1SE1JMFZNSlE3UVR3bGlfbk1DMVM2cWh6MTBVamFXVmhFY09qQ3kybU52UUlyRUl5LXpyRWpFQWpCbmc?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "Alabama",
       "district": null,
       "headline": "SRO accused of inappropriately touching Alabama middle school students",
       "date": "Thu, 15 Oct 2026 07:00:00 GMT",
       "source": "The Mary Sue",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVFpkakJTRTJ1OEJNTlZGVFE1ZjdFYXpWV3Q1a3Vna09HazJvNkdQZkZPUzY4RzlDVnNQZ2p1d0FOV2VVNTZ0YXl0My1yX0c1Zi1qZ2dxNGV0U1EwZV8tRk9OY1RZckpVdEJTYzVIS1VMU0hlaWhxNlZ4Nm9uWi1JMEZOMjJCUUZwam5fS2RGNXpMRWNOS2FycDRmTXAyRnhQaHJJektUSnZFWXRNTG9hdHVpaUppRVBiZUxtRGRHSlM4Y3ZfTDVlQ0dQMWxGcXdKT3ZLemhlUFIxUQ?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Hawaii",
-      "district": null,
-      "headline": "Police investigating school threats on Oahu and Hawaii island - Honolulu Star-Advertiser",
-      "date": "Thu, 15 Oct 2026 07:00:00 GMT",
-      "source": "Honolulu Star-Advertiser",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNFdYUXF2Q3JXRC1qSmdrekpXMmZLSjJNdW1nRk5OZWVBZ2tNT1FJUjVEakN6SmxjUDlpZlZKc0xPS2dhY3BCenotZHZkZkVTbzdHNzJmSzRpVVBPX2t3eTdfd2V0V2liRm8yZFM5dDRSYldXTDAwd3dUaFdDYVVENEVxNmxFQlVneERzMWlTaVYzdTdXOXAwbnRjaXVhT2JBd2VKQ0VkekZYNnZfWkJOMS1FMEVsMWRMWVE?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -1313,6 +1523,16 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "Texas",
+      "district": null,
+      "headline": "The Unbelievable Reason a Texas High School Just Canceled its Production of ‘Little Shop of Horrors’",
+      "date": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "source": "SheKnows",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2lkVXFLY2RkQTJXMVpPR3BsZnpTMHIweUtrVmJwbGY3MVFLaDlIVlZoS1MzaTZSYmlrUnVPRUVCNFRyMVRxMG5NUzYwMTdZeXEwbV9nYl95Vk5zTXYxbW5POFNib2xPNEdDS1M1cXZBR19JTGNrdGc5cmRFYncwVjNtZWlSWFQ2dnFrVERaWVU1eWhlNVpTYVYtZER5Qi1pQlVGT0YzMHQ?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "Minnesota",
       "district": null,
       "headline": "All 80 books banned in Minnesota last year came from one school",
@@ -1333,12 +1553,12 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Alaska",
+      "state": "Colorado",
       "district": null,
-      "headline": "Cyber incident disrupts phone service across North Slope Borough School District in Alaska",
+      "headline": "Dogs bring calm and joy to students following shooting at Colorado high school",
       "date": "Mon, 12 Oct 2026 07:00:00 GMT",
-      "source": "DysruptionHub",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfWFJqOHI4R1FPZmlTc0ZmNHpJdFZmNHEzYnJaSjFzTklxU1VnY3lUQm14amJxcHRQMXQ5c255YUpObTk1bVR5ZXNJRmZkV0dwdHVSTXl5cXp5M1Rpd25XT3JDNmNVRUFVc2o3WDlMVEN6S3p5Nk1UXw?oc=5",
+      "source": "Boston Herald",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xd3ZQT2tUVDUwek5UNkVUaTFka3ljVGhFcXUwMV9VZWpnLWdTM3ltQWFISVNrdDZ4WmFrQ0p2RmNFX051Z0JsYzNxRlBGdXAwVFgyS2Y1aWpfUURYWWxMd0RlQkVOVjYwd1N6UWhPNEVxRzB4WGFR?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -1399,6 +1619,16 @@ window.NEWS_CACHE_DATA = {
       "date": "Fri, 09 Oct 2026 07:00:00 GMT",
       "source": "The Southern Maryland Chronicle",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObGVOWnBFWFpZOUk5SHB0WDlKcHZlbWQxeXVZT3BIRzZtZ0hRRnVuNVVWLTBja1JpaVdSNXhSZHFzeTNOSGV5akcySm1DSkJLOC1hbjdXSUJzZ3VvdEdiamlVOWYyZDhjOEJ5am5mUlZoaVV2b0psQVRkcllldTdrS3B4YlZsWHc4SVhPSmhWZ0tJVlNSMmNidktsTE1XcmR1OU02T3dGSWE?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Texas",
+      "district": null,
+      "headline": "Abbott calls for elimination of screen time in Texas classrooms - FOX 4 News Dallas-Fort Worth",
+      "date": "Fri, 09 Oct 2026 07:00:00 GMT",
+      "source": "FOX 4 News Dallas-Fort Worth",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRy1aeXhQR2Q2RlJvVUVRcWg0T051Qlc1OVlSWjI0TUJfbXpWYUlRWU03alpVM05xbTc2S0EzZzJ6bUVJZDN5ZFRpZGpBZUVDYVFRNFFmMjBPZ0pLeUxHWmtxN3oxRVFjUDg3MVowQk1QMVBvX3RkczJseEhVY1RPdw?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -1473,6 +1703,26 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "New Hampshire",
+      "district": null,
+      "headline": "Remember this case? New Hampshire school district admits unlawful vehicle search violated student's rights",
+      "date": "Mon, 05 Oct 2026 07:00:00 GMT",
+      "source": "Buckeye Firearms Association",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYTJfOFNFR1JrU1BxSGtSOWZUMmZIb0ZpRFEtX05iU0ptNTJSTzRpMGtGZWRxbXFXZzBQS2lRcFFjVkxpNmFVUjF3dVU0ei1YRFV0QUpUWmFocHpfTG9qN2x0ZklERVJ0M0l2NVpVWVNDM2d5cnh5WnN0d2lfNk9NSjBEQ04wbG1IYmNHeDRmU2NqTVFvVXI1Rmx1Ql9tYUxURUVyWnYtWXpnQ2FmV1ZBNHVpMUpETnZZaXpCSWpQb2dRX0E?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "West Virginia",
+      "district": null,
+      "headline": "West Virginia high school teacher charged with sexual abuse, sexual contact with student",
+      "date": "Sun, 04 Oct 2026 07:00:00 GMT",
+      "source": "Lootpress",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWlJnYmJHdU4wNzdZRFJWT0pITnFNU1BOUHB1MW5tdE5FdG0zN0RmclA0QjVucmJSTXZhbEpQS001cjJ6aDJWNFQ3YnY5dDBwMURqVDFxU0EzLWxwdkNkLVM5Ql9hek1iTUxPSEIyWDM5ellDRG5oT19mVUQxYmlYQ1JrSnhITU5CZ3ZteVQ1WE41d01fLVdUMzBKRmtuME5LbWhRYjdhTFhyVUZaTXhBSm9TR0I?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "Idaho",
       "district": null,
       "headline": "People want the University of Idaho murder victims’ cell phone data. Their families are suing - The Spokesman-Re...",
@@ -1493,11 +1743,21 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "North Dakota",
+      "district": null,
+      "headline": "More than 50 years after a North Dakota school district burned copies of Kurt Vonnegut’s ‘Slaughterhouse-Five,’ ...",
+      "date": "Fri, 02 Oct 2026 07:00:00 GMT",
+      "source": "The Conversation",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQdnNMVDAydmJ0bE5IOE4td1Y4RHBpMHJGbGNwQjlCT3NWOXFrNFMwaEx1WnNmdmN4eGpCbUZkNWxOdC0tWVpHS1Jid01uR1paWUV2UUhyMDBJRWdJRi0yRm10dGJUa3RoUEVBS0tzLU9aV0U1OGRla1RsUGt2WUllVTQ5TnFORWVXcDFqU1I0dmlMS21RYzNGdEVRM3Ric3UzUFk0ZW52ODdwaUVUZHhlTlRfbXFZVEZHcjNNazJPZU9vV3pBMFRMR084Ymo4enZWRFp1UE1zbWhaYzM1RTY2cEpydXdvYV9DWUlvbVdnMXA0RnQtXzBWM1U0MU5NYkVJdWpUSjBPaW5uWGpPODNYOTRsRQ?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "Minnesota",
       "district": null,
       "headline": "ACLU Sues Minnesota School District That Banned All Stickers To Get Rid Of Rainbow Ones",
       "date": "Thu, 01 Oct 2026 07:00:00 GMT",
-      "source": "Erin In The Morning",
+      "source": "Erin In The Morning | Substack",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NOW9xbnNMWWQtU01Id1N5dndoaWJWQlRMOU1CbUt5dHgzRHN2Rm16MVJFRTQ0a09DNFNDZDk1bXpRTUJfdUtNYUU4bWRuWkIzeUdSX0hlVjNNMlpzbWNZbnJkVXJEVl82UmtFbGlyeEV0dnpuV3I4Zk5B?oc=5",
       "type": "scrape",
       "free": true
@@ -1633,6 +1893,16 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "Idaho",
+      "district": null,
+      "headline": "Bonneville High School victim of malicious hoax phone call",
+      "date": "Thu, 24 Sep 2026 07:00:00 GMT",
+      "source": "Idaho State Journal",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSHFNZlJ5U0hCeklmWTlFR0F4ejBPUWxnWl9WNmx5MkRfbW1mNkVBRTNvaTZOWFR3RXZoNmpuN0pNLU9YSkdBRVRPTmdqZV9rY1NYeDFLRWc3WjJCcEgxUDVvRzZral9pc3lGWkR4OWQ5THFDd1lvVll6U1BjNjdvRlpxTU1tVXU2eU5BeWRkdUp3U1QxTjFuWHR1QnFuYTU0Uy1tMDNoZEctTkFueWFsNm9fY0JFel92Tmw3WDNic1pZT3dvRGVfSWJ0bGNoamZ3NER5VnFYTXhfX2sxYWZGRU9OQ1hDWjdx?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "Nebraska",
       "district": null,
       "headline": "Gibbon Public Schools warns of phone scam targeting school families",
@@ -1753,6 +2023,26 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "Mississippi",
+      "district": null,
+      "headline": "Mississippi attendance law brings new rules for student absences",
+      "date": "Wed, 16 Sep 2026 07:00:00 GMT",
+      "source": "WLOX",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdDhTa2dveEhJRmpLTEwxYUtLb0xyTUFqX1FpMW1hZTZlSkdOeDNtVWZVSmgyTGJzanFLVWN6WkJrMjFzdFRxX0oxR2VUcy1BY3hsbUR6aWFiaWMtZlp3eXpnZUQzZXg5RHB3WmZCWmZGdHNVYllwbmx1eWdRcUlCRHE4ZnFGcnIteXE4RFNwS3VvNmVydGQtaA?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Tennessee",
+      "district": null,
+      "headline": "I’ve visited school districts from Tennessee to NYC. American kids are not ready for the AI revolution",
+      "date": "Wed, 16 Sep 2026 07:00:00 GMT",
+      "source": "Fortune",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdUhmcHc3RVZFYlY5Tk5FTkVlMEZCWjZtVlVvWndCMDlEd1FzY1hWVzd3WDh4ZUFSa2F4cENBc3ptaEdrbHNPNEJlbVZsOFdpUllZNHdSTURPYmJ5MUpyNmpPc250eTN1dDNKa05tZVI5U2pJbHFNNW9Wd0xKcXdld2FYUG4?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "Arizona",
       "district": null,
       "headline": "Policy vacuum leaves Arizona schools, districts to make their own tech and AI rules, expert says",
@@ -1773,12 +2063,12 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Minnesota",
+      "state": "Wisconsin",
       "district": null,
-      "headline": "Minnesota cell phone ban in schools: Push for statewide K-12 bell to bell policy - FOX 9 Minneapolis-St. Paul",
-      "date": "Mon, 14 Sep 2026 07:00:00 GMT",
-      "source": "FOX 9 Minneapolis-St. Paul",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeXVobzhVbFFlTHlLRGpBVnpFNEM0UzZLUHc2bFZmdUIzSFBsUHItUnhpR0ZEbGVKZTZjenVrVFFkaHM0M3k5dmtXWkNpVkhZQVp0QWlfOWdZemVfZFMyNFFzTWVsQ3VETEpiMHA3bXFhendkRFpqQ194algyVnRxZm9wWDFGRThsYlg2bFE1YW5UNThWS2w1eFVBM1VUOWlYeDhTZWdwSFE?oc=5",
+      "headline": "Legislation proposes screen-free Wisconsin classrooms until 3rd grade",
+      "date": "Tue, 15 Sep 2026 07:00:00 GMT",
+      "source": "WPR",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYTY2bWFtRHZZbFdHN3RRcWRKckR0VWduMHd4MEdLSlFZWG9uYjJReDROUWx4LWFIVFJfbk1VdEF0LWRSZDhWdG9jZlFnZDlVN0prb2Z5STdNYXE4OUc4cGNUSkdXX1VoaXg3SVBLcWNtU3owTjRqU0pDMVl3VkpDWl8zYWhyd3NsSjh2QnFvQ0F3RU9VNVc0SmJn?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -1789,6 +2079,16 @@ window.NEWS_CACHE_DATA = {
       "date": "Mon, 14 Sep 2026 07:00:00 GMT",
       "source": "News4JAX",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeHY2eUlWRVdFSVhIVzJJd2g5QWxFNmdGaDhFNnpkZ1VrTWtXQ3N4b09Bdnp2UUNmYUZyNk9BZkx6TWxOU29Jdm1HcEhVcnRNakVYYmw1ek5WYVc2SFNza3NKa2NGWU1KRlhEekIxUC1EY2pFclo4RFVGU250ZnZtNGgtRm5yRThRR1F6ZXVTMndhX2ZoalRKZ2xRbm5XUmJCSVE2enRKeGJlVkw3cjZuOW1OV1YzZWtnWkVlYThQQ0hMY0RyeFVRUlRyX2hZZHh6WXNUYUpsSlNiR3VNZlRJWmFySE1hNUtaeDNycnJhX0tDQ2tN?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Montana",
+      "district": null,
+      "headline": "Students find phone recording inside high school locker room; football coach arrested",
+      "date": "Mon, 14 Sep 2026 07:00:00 GMT",
+      "source": "NBC Montana",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNlpSdkRELVpUZ2lSUjZNTjhRRVFzOEZMWXljR1BtSER2VnN5NjFKclpsRHpFbWVGcGJwamkweHhNSzNCWDA4eU04YlRremhIOFNkWjlSSXNYWjJJN1A2UWNiY1JKa0kwMTVPZU9lYTFvMkx1WUtxVXRINDltbERubzR4Q0Z4RXgzU1lFVEtmc2FQT0JuREFINEdTdDN6QmhJaFExQnNqLWtFdjVFSGttTG9GUkpUNmpPZmlZZXlkVUNxRjdI?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -1849,16 +2149,6 @@ window.NEWS_CACHE_DATA = {
       "date": "Fri, 11 Sep 2026 07:00:00 GMT",
       "source": "6abc Philadelphia",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU1RXenVSSnEyRE5YMER0SXN2XzJ2ZmNLaTNiTTllNzdMc0dTYW9qdFJPekJ5MldvRlY2RjJiYVpIdy0zT2FhYTZGUURTVnVnbmc3RFZ1YVRmQ3g3Y2hObkZPb0tveEZsUDdrMFZNUFdRVF9QT05oa3NZN0FSRFlRMDBEaktjUUpRZlFQcjg0aTPSAZYBQVVfeXFMTmJlbDBGVFJFN1lSQUlVejZYdDRqVS1MekNKYWxLOTJEdlFubElweDVZYU5pYmZWYzdkNXVacTU4Sm5DdmgzNE5RMlVWX1VGQUZNTm41c1BENXUxWXhnU01EeTJPWTVxUkdTYVZBOUJrQUd6SmY2YUh6bVIzLTFRZUhxVHd2R1pBdXlRdWxmSDVlRS1CZnFB?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Minnesota",
-      "district": null,
-      "headline": "Minnesota gubernatorial candidates Demuth and Klobuchar share their education plans",
-      "date": "Fri, 11 Sep 2026 07:00:00 GMT",
-      "source": "The Mighty 790 KFGO",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRHVtUEVZNXJWSkZfcWpvVnNrbmZBMkQ3Z3ZWaGxzaUxmZm81YzI1amxHazEydDd0VExkQ212elVmRTV0bVJ3cURxYmJmQTJnc0IwTVVhTkhocVAxZ0NCTnRab0ZLRGxnS3U5YmduMzNCWjZqQWttVmpYMy12NkJXdGw3dC1tNFJRd0l1dm1MVjRWQUJVUVk2SjcwWTg3VU4zTDF0UzBTSUtLdWdNRzJoZjNn?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -2043,16 +2333,6 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Oregon",
-      "district": null,
-      "headline": "Lane County school districts report early results from Oregon school cellphone ban",
-      "date": "Wed, 02 Sep 2026 07:00:00 GMT",
-      "source": "KVAL",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMVpUQUZVbXZQb0hNcjI4cEZWZDNXa3ByRkpSckloZHE4Q0lqU1RfUTlIb3ZMa0ppLUFnc2k3TGtNUGdmQXFvYVhBV1Y4MVlkSE1pSThvVE9zTHg1eTBvM2dsZGpmT0V2WjBKOU5vZmU4M1FvQjJrbmVnZUZSYnFZTkZSRmpMcW1vWHUyZkFvZ0RZNFUxYVUyZDdEUUh6S2g4ZTdONlR4RkNDNEFGTlBJ?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
       "state": "Vermont",
       "district": null,
       "headline": "New year, new rule: No phones in Vermont schools",
@@ -2103,22 +2383,12 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Maine",
+      "state": "Rhode Island",
       "district": null,
-      "headline": "RSU 9 says cellphone rules already align with new Maine law",
+      "headline": "Rhode Island Teamsters Prepare for Strike at First Student",
       "date": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "source": "​​Lewiston Sun Journal​​ ​​​ ​​​",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM0V5aWw3ek1wNEI5RWZ2eDJVWXdxNm5OdTFrV0dBb1FBaEVsbFFVcGRlZnlaQU54VjBzdGJrRXBqQ0xtMzVDTjd4MVEtRWM4bkVmLUtQZnFBeWxldEdzY05SV2NDVHFLbGZjQXRWd0VwYzFGLVhfaURiNkFONGl6U0tCYktKSHFmaVVUN2NNUllOdTJQcnBucUJaYTUwaWM?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "California",
-      "district": null,
-      "headline": "Steve Hilton Vows to Make California 'First Place in the World' to End Smartphones For Kids Without Banni",
-      "date": "Mon, 31 Aug 2026 07:00:00 GMT",
-      "source": "Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPUDY3cF9sLUtzVldsNkx4cEFrcGJYQ3JyNlNHNjBucHY2WDI2aHRTUnZzNG41TzUyRmp3X0ZvZXJ2dHlwWlJ1aW9oYWV1MHc5TFpzbllybVB3dUhOdENqUmNQNldickJtRXVHM0M5M2VNSGE1SmZPLW9xMlh0eEgzUWhRdVBoUzVONGlCNmMxQ1FsOVJ0UE9yTmU3V0ZJRkljMGt5ZjF4VGFMVW9yN2xjWmp5UGh3ZGNVaUlTSjhTdTV1ZjdBanBrOS1XSXp3ZWtxMmtwekxCTXhqVW1qMERsVTY3a2ZwUFphM3B0V1JTNHdqVDFPTE1FWExNR3RzN0dPOVFncFJjdHVTTTd6NTNTaWVqU2kyVlE1T1NGZUlSZlFzcTg5S0RyVUlLR0NyT01xSVBoTkFHWmdmVHc?oc=5",
+      "source": "International Brotherhood of Teamsters",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTzRXMVBFamF2YUlVUmY0dnZOb0tMNnYxWkNDVFh4SW1zSHo1SzBPYm5GU0gtd3ZUMW1qd1FYc0hIeWF2Y09qWmdtMVVGYWZTYzUwd3hFcFhHb1Nmci1PVzY5S1pESlhsNWtmR1h6Y1ZQU3lQVEZJRkJRSWFNbnM4bTNkUzBrTjRWLXgxY3RTOFRtdw?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -2193,22 +2463,22 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "Kansas",
+      "district": null,
+      "headline": "Majority of Kansas school districts are in compliance with new phone law",
+      "date": "Fri, 28 Aug 2026 07:00:00 GMT",
+      "source": "KSNT 27 News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb3BFLVJQU1NhX0Nwc291QjZtTlhkZUpKdFZfdXMtODhlMm9qd3JsdkdWNmJybU5wTWF5eVFLSmZrY24zbGtRY2dGTktxUEdnNTBqd1BCYlF0dzhxeDJUQUVDa1ZMQkFCdEpoYnZMaVpPWHMwSVBKZ3IxMjEyWGdDWGVUN0luVWgweDJVeTROMUItdGtFNE82YTlPZzVqYTNIejBVNXhQb0Znd9IBrwFBVV95cUxPNTNKbUhYRGZEN1paUVA1U2VsYnVfS3MtckZZRDVCMmk0aHBtTWJ2QUtvM1I5T3JQZEVjMFBOWHB3Yy1UVE1tcjdkRHB2R01VNVU4MHNNRkd2Y2czM0JEcXZDUXZwaEI3Q1hfXzFXN3Faa1U1VDhwSHhaXzhfN1NLdlBkMFFkS0J3M3EzYjdtb3Q4bk9UWXlsWjh2ZU9fcU1qNV9tck9YZWV2TmFtaE1v?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "North Dakota",
       "district": null,
       "headline": "U.S. Education Secretary Linda McMahon visits North Dakota schools on national tour",
       "date": "Fri, 28 Aug 2026 07:00:00 GMT",
       "source": "The Bismarck Tribune",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTFFxX0Y0QTRpVmlKbGFPX2E0SkN5R0c2ZmtJMDZ3NmMwUHJmbTB2WnRDMkRnd2VzaWpGOTIwcGNMZWs0c25ENUREUjE3c1FUNmszWXhZQWh2djNPRFMyeGlJa3lROXNCaEZSQ0tkSlBidVZKNl9uRWVoeThKYkZyOHpuY2ZEamNLNl9hS3N0WnNMOXEtTHlPRzdvQW9oRVdqWV84LTRLY0hjR1VlcjdmMF9wR0I3Z3B5?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Texas",
-      "district": null,
-      "headline": "A year without phones: How Texas’ cellphone ban in schools is changing classrooms",
-      "date": "Fri, 28 Aug 2026 07:00:00 GMT",
-      "source": "Woodlands Online",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LMzFIZ0p2NWpUTXVBbHgtUWM0S291LU5WM3dLbXBucW1LdFBXR044VTJkeXJQZ3p0bXpBOEtwWUx2aFdQU1BLVnhjb0p4MS1nYXdyczkteUtGY1R0X0F1dzNkdFdaYjdvYTRB?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -2243,42 +2513,12 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Ohio",
+      "state": "Virginia",
       "district": null,
-      "headline": "Ohio Cell Phone Ban: What Students and Parents Need to Know for the 2026-27 School Year",
+      "headline": "Northern Virginia Mom Launches New, Old-School Phone",
       "date": "Thu, 27 Aug 2026 07:00:00 GMT",
-      "source": "wowo.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVnZ4NzJ0OWlMWEdRNVdwN2FGcUxLZzNSYlE0Y0Nqb1Y0dFo3R1JpakNIUWs3U1R1MG1uMi1ZalFWYWF2elc3b2lKS1A0eXRyZ0VNaEFIX3lkODZSQi1iMDNnMm9jSTAwbVdkdlFuczJQMy16OFNZZVhDNWNRUDlkT3JIRWRlZGxHcXpuNnN3YzR6dl9FNm1nZTc0WmZFZGllalM3QlNSOA?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Oregon",
-      "district": null,
-      "headline": "Washington governor lays groundwork for cellphone ban in public schools - Oregon Public Broadcasting",
-      "date": "Thu, 27 Aug 2026 07:00:00 GMT",
-      "source": "Oregon Public Broadcasting - OPB",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZDEycEZTRmVucjFFMVNrRzdTdktVZFJjQTUtZFlIREFQZnNhRlRiY2p6d1ROZjhZVkVMbU0tbUVLcXpPaVNmb0FqTnlDa3JrNW9qVlczRFBCWURvWUFuWjdoYXB3ZGJCS2h3RFprRzZhWXhGOUxEN0hyZGxTV2l3SFlsRTJnQQ?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Texas",
-      "district": null,
-      "headline": "No Phones, More Focus: How Texas Classrooms Transformed Over One Year",
-      "date": "Thu, 27 Aug 2026 07:00:00 GMT",
-      "source": "Texas Border Business",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ0VvSzVQVTRla05YV0lEZWtrNWc5VFFqQWpEWE5vVjNZSHVJUmRuZy1aUUtrYXZuSDVUVVlGSXUwX0VNekRJTFdQUURXVTNpYkZJbWJXS083VVc5SFVQOEdEeDkzVVZ6OUNlUVhyTUlUY2FidUlhc1VLTzhfc0pidGpDV0syMFJiUHk4Q2JWVk9wMHlKSFZHeWRoNlRSZ19GOEE?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Delaware",
-      "district": null,
-      "headline": "Survey names the most stressful school commutes Delaware",
-      "date": "Wed, 26 Aug 2026 07:00:00 GMT",
-      "source": "Delawareonline.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcWJlMk9TX2RVMFplTS1JVy1zY1dJV0h5QnY5NkxmeVZBLUpCZ2lPc3I3MGtsQ3RkdWdoT2kxeVNhcm5RTndtMURTNWlLTmVaNTc0WVpURGU0bWtUeDN3b2V6ZVlhTGdVc2FnUGt0djktUUdWbFZ0Sk96dVBHWHNhVDlfLUk0ZWhVcFhNclhxOTlGNnl6cWI3NThKUGRjcUJCNk1jYzZMR0tfeUh3ZVJENGVVMkRpNnM5SkdBdnJUXzk0aExkTGl5MVVXVk0tSkZiYXc?oc=5",
+      "source": "Northern Virginia Magazine",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU0JTclFYM2hySEJKZlpNVjZmSnRtUExtMXpWbml1c29TcUFJcFI3bEdTeXlvczM3RGVyVlBxVUtYMXF6SHlxSjNGanEzcFFGb2pHY19abWdvdGFRTWhtYTNhY0hVdlFKWjRKdGZNM3dBajRGVTZNWGxoa0tQREJwOWpHYUM4Tk1fOVJ4aWJKcmh4TVFJZG9ZdlRXb2tlaVVjRHZqUnlYcU5uVXhnbXc?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -2473,6 +2713,16 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "Maryland",
+      "district": null,
+      "headline": "Maryland students prepare as school districts roll out cell phone restrictions",
+      "date": "Sun, 23 Aug 2026 07:00:00 GMT",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOejZoWkM2ZWFGQTNUUnM2OW50elFEcWRjT1R5bHFEX0djM2xlR1VLX0ltSVhOT0kwT05zVFNNbkR2X0tUVXRETkY2RFg1M19sVTJOckt6VjhyTm1xLTFmbHZVT25waTFzWUR1cUliY084a0E1YXROSjRIOE5FdlFwcXpTV2hrbjByRWVhZi1TUjZoZ1c3NjdHX2ozTEQ0cnFrNm9IZS1vQ3dMMGZZTWZLVzhaVTQ0UVpYZmow?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "Vermont",
       "district": null,
       "headline": "Vermont’s statewide ban on cellphones in schools starts this year",
@@ -2553,16 +2803,6 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Nebraska",
-      "district": null,
-      "headline": "Nebraska’s largest school district asks police to stop using electric shock gloves on students",
-      "date": "Thu, 20 Aug 2026 07:00:00 GMT",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQW1KMjh0RENPaGcyUU8xUHlRa2s5cVYyV0pUVmFGeG15M3hYbG9MbzIySDRWSS1zNFZEbEpOY2toOXQ1VVNSeHpfUUpuV1BoWDJqSjUwOHBKMVBnWjZoWDdmNVRuTlUtVzQtOVZoYlRoNnZTbjJTdXN2Ti0wRUJjUDkxYmpKUm5GZS1wZ2o2Z0dKUnQ0Mk5XNGY4b21oM2tTbTBZ?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
       "state": "North Dakota",
       "district": null,
       "headline": "North Dakota education leaders, lawmakers look to limit screen time, device use in public schools",
@@ -2579,16 +2819,6 @@ window.NEWS_CACHE_DATA = {
       "date": "Wed, 19 Aug 2026 07:00:00 GMT",
       "source": "EWTN News",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CRy16VFc1bFNNVExxcWkyUlNLcDN1Tmo4Z3lPTVB2TFhnVF93ekRHUmF4V3NTTkt6RGh0TTRfdWU3Xzg3d3FwSTVKaG5haU5pMnVV?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Maryland",
-      "district": null,
-      "headline": "Frederick County, Maryland, students face new phone restrictions",
-      "date": "Wed, 19 Aug 2026 07:00:00 GMT",
-      "source": "WJLA",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPUkZLaHMxOHVhTmVkQWZySHFjM3FpZmhTRXc1QUpxdmp0cEVPMWZhc3ZzdVUxVUd6NlJNbGN5Z2djNl94RnJZc1EzS0RCLU9MRzFaS3VWYWNqVzZKQlF6YThtMHJGd2pZV0RXUFVIODhrbVM5RzlwMVZ2Tmx4Qlp5R0J3VFp0cjhXMmlfUlN2RmM0aEJVazV4RFllNS1EUHI4cmtVandyRnVka21sOFUtUEFXYmkxTnF5Zm1jdkJoUEFXNW9NcmplbGZkUEFMaE5jRWo4UjhFeFF0dTMwd19GUHRsUDNVeXBUbWhhdlRvdFBzTlRDb0dMdkd4Z20tbGVRdlk4T2lpT3htXzdrSlNpbXlXdHo0UVNnTkRkZno0ekFVQWE0YXl6bzdBcHd2alcyQnc?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -2663,12 +2893,12 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Wisconsin",
+      "state": "South Carolina",
       "district": null,
-      "headline": "Madison schools superintendent: ‘Better days are definitely ahead’",
+      "headline": "School bus carrying 42 students crashes into South Carolina home",
       "date": "Tue, 18 Aug 2026 07:00:00 GMT",
-      "source": "Isthmus | Madison, Wisconsin",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWkF2WkRTTFI4NFlLQ3c1MlJ6aENHMUNvVlNMUmVMV3NVeFBpYzZUUFpVb09ONmhTd0pEeVA3MFI5Ylh5WHBMcEVTTmxWV1lza2dLTjJkbmxveHcwbzB6VzZFb3pHLS1zcmxuR3lucHV2QnlGVkktbE92c1h6RWtXME5VakdWT3pIMkJabHNIQ2ZGeG5HQ3c?oc=5",
+      "source": "KSNB",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc0hXNFYyem8yWFNxeEU3bUUwVlcyMmxiYU1sYlpndU5SMC1XLUozU3R1MXl1U0NzZ19JdGJyWXJRR0hKSlRNY2tSemx3cFl6WUpGM0VQdTg3Y0VKeWYzdHV0UW1Bd21fXzd6VXVuNEwycWJXbloxMXJ6ZG5TcTRUZHF5SEVGZjBmc1ZDQ0xCZXRnYkFWU0NsWVJsWUwyMEhTMFc4dWFB0gG6AUFVX3lxTE1RYkR4U0pEb0dLcks4ZkhON3k5eDMydEtYZVRnTlNnQU5Xa3NSbDJnQjA0NmxrdmY5bzJkUXZmVnlpdDFVYlJaWE1paFQ3QW9vV2xyLTZNaUpETXNOVnpUZnl6N2lOZjlPNkhaQjdqZUVpa1BHWl9kSFhRY05PZnZ1b2Q3a3g4ZGRLTlQ3RGFWb2tMeUlRbkxKWDJXbXdldERJTHpBazZWSFg2Q3N6WkJONHE5LTRJOW9PUQ?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -2713,12 +2943,12 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Kansas",
+      "state": "Arkansas",
       "district": null,
-      "headline": "Kansas students forced to put cell phones in lockers before school as new 'bell to bell' law enforced",
+      "headline": "Two Southwest Arkansas Schools Enter T-Mobile Friday Night 5G Lights Contest",
       "date": "Fri, 14 Aug 2026 07:00:00 GMT",
-      "source": "New York Post",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ2JWeHdNMXdsbGJwYlY1X21IVFAtc09rOWQzMmJpRU8yX2RyWU1YVy1oM0JoMmdLbXItUDBpVHZ4aF9XMkJ0Q054bjVfWlc3MnR5NlpUbEozdmh5ZXFuYVpIOVBrYXoxT1lQTFNzcTlIQWk0WW9CTTV4a2ZzMjNOS25QTzRGaVpOMEZBdU9wTWptbktTcTF3ODFYXzRWYnlPX3lPSWU3QnJURnZ0dmRvaTJYUThDVE9oMXFRMzNvUW42S1BPdlpsa1YyNXRzZTVGdk51Uw?oc=5",
+      "source": "Southwest Arkansas Radio",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU3NTRGVPRjhHUkU0ellnSElsc0VzdGo4a05HU21OeUR3OHJZQ25BMXU2ajJ4RVFFeGN1OW9qZk8wYkRWeENRNGxwdjRKdFhfODRKQndYMkhqSGEzWkEzS0h6U3VVS3N6dlo3OVNpLTR2c09qVlJkcEN5djB4aWg5b3ZBSzh5X05VcnZxdDVVcDFMeGtxYW1LNXpwSVRjeG1TbUFFcmdYX0EyV0RqeXluN2dR?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -2753,22 +2983,22 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Mississippi",
-      "district": null,
-      "headline": "Opinion | Cell Phones Are the Distraction in Student Pockets",
-      "date": "Thu, 13 Aug 2026 07:00:00 GMT",
-      "source": "Mississippi Free Press",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ19Rejh3LXpqZGdsWUs4UmxrNTh1NDlNSjVmTDNPQVI3T29OM0pxWmk4b19UVkFQM0R3UkFFRzJGa2liVFdJWFBHLXdRN0UzOWxjVk1Sb1lmc29TYzVZMURpQkNPSGQtOVpjTXFkdUdQTk9QdDdvSWdyRFgwYUZTR1RkbkZMUEY4cC1zUnZLT1VuOUEzWmhSUGp3ZU0?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
       "state": "Nebraska",
       "district": null,
       "headline": "Gov. Pillen Celebrates Back to School Month",
       "date": "Thu, 13 Aug 2026 07:00:00 GMT",
       "source": "Nebraska Governor's Office (.gov)",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IajNjRGNWd3JVdnBvNV9QUk9XT1JWSEYzUUF1OVpzMjJQSVl1UUJIakljend0UWRIUWNJWlhHQ2VoeTRLbTlwSGhwZktWcVBtQS13MjhYZC1KMWg4RDRvbUJUcjRGOUxfWDI5Y0pQejdGV2dNT0N6ZA?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Nebraska",
+      "district": null,
+      "headline": "2 Lincoln families file suit claiming Nebraska’s public school policies violate their free speech rights",
+      "date": "Thu, 13 Aug 2026 07:00:00 GMT",
+      "source": "Nebraska Public Media",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWjJTVEN2c01RU0ZiZFQwZU00bVpEc3UwRzJGYWdCRTlsbHM2dFdQdV8xQ0ExYnVxVktzWXhsZzVrc3U5Y2NTMFEzNjZQZW01eXB2cDdqUEtGTVp5OEVWSTIxNUR2ZTZoeDFVSHZlVU10aEtXV1J3YjBjRVJjZUlxdF9HSDFYVW5oNzV1U2pmQWJtMFJqMDhKcWV3djNnQlFFT3VsV3Q0T2RWeXRHODJFYXFjbWh5SWllUkhwQnBzTkFrLThLVkFwYTZoV1lZV0h5Q2JidmNmWElRNjhhMktvSFVKVFdhY3dBTGdCVlN2TQ?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -2853,16 +3083,6 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Idaho",
-      "district": null,
-      "headline": "West Ada School District unveils plan to cut student screen time across all 60 schools this year",
-      "date": "Tue, 11 Aug 2026 07:00:00 GMT",
-      "source": "Idaho News 6",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTkVFdHFESVVRcDNxMmhqSVhjeDJURDhDSjkxU2lvXzFtWFp2SFBGWWk4SXc3SjBYTVhLMWU0MXQxOFVJVmFwUDhNelRGam9ONjZIekg0bi1takxGZXQ1Yzc1MjBNMGIybExhLTlOTGxpc0lFSUcwX05ZS0xSTWFCLXY3Yk94c0tZbjBqSXNfa1NTelRvUXlGY2tkaU5zSE1fYkd5Q3RESzMxbFNvT0xjd1pVUkJ1a1JxRXJTQ1ZIQ2Q5U3BVU0JyMnllVjktU3NFYnQ5MWdub1NJTGVrWFNrd0dfWlRDWGtHeEtiTzhDS042Q2FFQ2p5Mw?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
       "state": "Kentucky",
       "district": null,
       "headline": "Why these Kentucky schools are limiting Chromebook use in class - The Courier-Journal",
@@ -2903,12 +3123,12 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Kentucky",
+      "state": "Iowa",
       "district": null,
-      "headline": "Kentucky school district bans energy drinks",
+      "headline": "Legal challenge to Iowa’s school book ban enters a new phase",
       "date": "Mon, 10 Aug 2026 07:00:00 GMT",
-      "source": "WKYT",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT1EyWUh2em0yZ1B4MDBZR0xXdWdSY3MtMDRiSkRQRGdvZ0M0VHhXWFZjU3dYaFA1dVZOaTEwYnJEUzBMdWxDVTExTkxYbW9OeXhLVkhHdlh0dXVOZE5tT0lINDlHRVpaak14NGFOVW05M0hxLWVTbDZNbVN1SVgzMDdn?oc=5",
+      "source": "Little Village Magazine",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1Z6ckRZQTh0NV80aVg3UHlReXpTTG1hUllDa3Z3aS02NnBNR2x0eEN4MVhOam4zWkxMVkozSW1YQ1F6TVlUUU10MHVuaC1tWXJCb1JpcG8wNzZsRWFVek5IMS14ZjlQQVhKcjJNWTk5QkcwN1ZKbHhkT2l3aGloWXZLUVRWRlV1cWNkbzRtcGFhdVk?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -2995,20 +3215,20 @@ window.NEWS_CACHE_DATA = {
     {
       "state": "Oklahoma",
       "district": null,
-      "headline": "New education laws in effect as Oklahoma schools prepare for first day",
+      "headline": "Oklahoma schools to keep no-cellphone policy as classes resume",
       "date": "Wed, 05 Aug 2026 07:00:00 GMT",
-      "source": "KOCO",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaVNDcWNKVjVEd185SVljZU5JZFBvVHZaMHczVUNYN2xPU0dWZWhsZnp5RVhGeFpqMkwyMzZpV1BQeEVtRzlmUFMwVVNOSC1FbzdRMXNwY3pPNEVXUkxLTUxYU0ZBNXRiMDAwbTRCMHdtWngyNDJHY1ZXakRUSUhIckJrdzExcFgzSHNZeUVUY3E0MmM5?oc=5",
+      "source": "KOKH",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmpyVUxZZkRFQzJFVTVvX0FzWHprVlk3Q3BSYktodjlldm1Gamx2V0RkdzRVNzdjNy1vUDltcDJDaTAyMlVFZ1R6emllUEVjWUJxWHJicWU2dVlucnNZOTEzMmhtMVVQdTNwX184Tmo5Z0xYaExsMmM4bEZEMWpHMGFuTFlmRHhaUzI4cHJzX0JvaWxiVm00YnAta3RfWUdFd0otdUlrTXUweWhuOXJpOWVISQ?oc=5",
       "type": "scrape",
       "free": true
     },
     {
       "state": "Oklahoma",
       "district": null,
-      "headline": "Oklahoma schools to keep no-cellphone policy as classes resume",
+      "headline": "New education laws in effect as Oklahoma schools prepare for first day",
       "date": "Wed, 05 Aug 2026 07:00:00 GMT",
-      "source": "KOKH",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmpyVUxZZkRFQzJFVTVvX0FzWHprVlk3Q3BSYktodjlldm1Gamx2V0RkdzRVNzdjNy1vUDltcDJDaTAyMlVFZ1R6emllUEVjWUJxWHJicWU2dVlucnNZOTEzMmhtMVVQdTNwX184Tmo5Z0xYaExsMmM4bEZEMWpHMGFuTFlmRHhaUzI4cHJzX0JvaWxiVm00YnAta3RfWUdFd0otdUlrTXUweWhuOXJpOWVISQ?oc=5",
+      "source": "KOCO",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaVNDcWNKVjVEd185SVljZU5JZFBvVHZaMHczVUNYN2xPU0dWZWhsZnp5RVhGeFpqMkwyMzZpV1BQeEVtRzlmUFMwVVNOSC1FbzdRMXNwY3pPNEVXUkxLTUxYU0ZBNXRiMDAwbTRCMHdtWngyNDJHY1ZXakRUSUhIckJrdzExcFgzSHNZeUVUY3E0MmM5?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -3023,22 +3243,22 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "Virginia",
+      "district": null,
+      "headline": "Virginia banned phones for every K-12 student, all day long: here’s what changed and why it matters",
+      "date": "Wed, 05 Aug 2026 07:00:00 GMT",
+      "source": "WSLS",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ25ldkhOU1hGT2dJdG5QaWkyUWNNWGZtYy11MEhXTXozT3Jjc0VIQmpqUE5weHhzNDhTWkQyWkFJc1pEVkptMS0tRUpXUTgyQng3ZGpnRGZFaHlmbVB0VVFKTW82d1VXWkxHZkpsVUZma0ZzSTFoV2dwTWlVZ05iMURmd0YtNUVSUlVZZ1JKcU9VaVQyWUpBNnBUUlhoQVY2cmdoOThvbm9NWjViT0NfT3d5TUpLUnpCT181UmNYci1rSzc5QjJjbnJxYzNpeWhIR3R3UVFTRQ?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "New Hampshire",
       "district": null,
       "headline": "Teachers satisfied with cellphone bans, but policy is not ‘silver bullet’",
       "date": "Tue, 04 Aug 2026 07:00:00 GMT",
       "source": "New Hampshire Bulletin",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOal9rZm5DMUd1aVJqR3V1aERNYTd4NEpSUkVLTWcwNHpEZ3RZWDg2NFgyYUVjdkQzM3hfcDRZX2F5SHkyY3ZTeWc0dzBWdDZqSFF6aDh3aEZuNGRzcGxGVlM3RVpkdjVqOVZnQzRuR2M3MEdONFNWMFlOZHk0SmtDYlVTSmZod2Z4WmYzSFhKcHFlbHRDRDlURmJrU0c4d3JYcjBVcVVLSnhYeU9ONzd1cWkxdDQ4QQ?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Georgia",
-      "district": null,
-      "headline": "New law bans cell phones in Muscogee County School District",
-      "date": "Mon, 03 Aug 2026 07:00:00 GMT",
-      "source": "Now Georgia",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSFk4dm1ZUEJjVkE2Wl80UFBlQ01MZ2VTX3JSNnloVnhfZTVPQktUWW9UNktQTTRSYWMxZXpCY0xxcUJ1YzNzYm1IT3NVNGh1N18xSllTYzFsbXFEcDBpT1pseW1abUZ2NUJJZk5fNW8yT3VKTkVxdHYxck9GdFlLSnRESDVMczRBWHRv?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -3059,26 +3279,6 @@ window.NEWS_CACHE_DATA = {
       "date": "Sun, 02 Aug 2026 07:00:00 GMT",
       "source": "Colorado Springs Gazette",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQVp2VTk0dVJZUFFMenZldVlZWFNoWms1QXlsZWpBaVpJdkRFOUtqUk5wMlEwc1FQUnNYNGl1Tl9hdm12Tk53amVITUlNQXpxME1rV1hhbXRIRkhqU292QmhFODVpOUxFTG9OekNnbmdGTUFJMXlTek0xMnpjU1pleVp2YzVlejU0RzdSb2tNaXFyd3ZPT2dGOFB1NFY4TU4xbzBqTjE5WVNkcGpDSmY5bFZKUTVYa242ZHFxQjdUUHAzVXpmQnpPMnZoTmFHWHJEZHVmWmlVMA?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Kentucky",
-      "district": null,
-      "headline": "Kentucky school district bans popular everyday item over fears they could be used as a ‘weapon’",
-      "date": "Sat, 01 Aug 2026 07:00:00 GMT",
-      "source": "New York Post",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNDNoVGxoTmVRWDhrZHhVZmZjX2tHNWRDYkQyR3pfdFRvakl2YXlrWXBoRzlrdmtrMXE0SHUwOHFfTGVOc0xPT3hwTEFBZFRnQjVkNk1EWDdzdUNMOElRamhKbWJWTHFCa2tkaE9uaWRIWFk3NFRxMmtiN0dOd3RVSFhXSzRLV1hFRk9SRlNNMlUzM1JNbVNobVQ3Rnp6NGZ3M2tUUnpYcVNfLWRCWUxWY29qazFFZWNOdkU3aG93?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "New Hampshire",
-      "district": null,
-      "headline": "NH cellphone ban helps students build social skills",
-      "date": "Fri, 31 Jul 2026 07:00:00 GMT",
-      "source": "Valley News",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DbHJRbzB5a2MxN3MxWmF6eXJJVTFYbEZGWHZ2c2NZc25KeHFoZ2hkTG9sNzZyWHE0TnNPV3dEMU9NV2lYeXllVXFKak9DMGdwVjN2OW83d2hGTEF0VjFQU3J4dE0?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -3203,32 +3403,22 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "West Virginia",
+      "district": null,
+      "headline": "West Virginia host families needed for International Exchange Student program",
+      "date": "Mon, 20 Jul 2026 07:00:00 GMT",
+      "source": "West Virginia Press Association",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeW1yTEpsWW44VnpZTm5BVGpHd3IyenZpS0gxS0VzbDlGOTJ4RjRsY1dBaWh6TlNYbTlTQzVnT2d2MGI0X0hVc25oYlI2dmlNUjYyTnJfUHUzOUVPbktsdEdEaFNyclExODY3c0tZWXAwYThROXpLYkdGLXZUSjJuc2ZKVTBqZVYwTXZqR3RPTGhvMlNYdEVSQzJKVlBPaDBFd182T0RyNTRrd19uNmpxUE9B?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "North Carolina",
       "district": null,
       "headline": "North Carolina’s ‘school cellphone ban’ was supposed to help students focus. Is it working?",
       "date": "Sat, 18 Jul 2026 07:00:00 GMT",
       "source": "WFAE",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWjAtZVJ1THR4Z0wzdlhZck91dFZWektpRktyeENSTy0tWjd2a2M0SkV3SWhMTUJtQndZcEtjeURfa0hDN0NIU0VCYVZ3SnJQV1N4ZWtuMGdnSjZJeHhMckktazRVVnBlRFFhR3VURG12TDNDa2g4U2YzaXpCQk9mbTZ6WWh5R0FGbDhMcU5IaXgwT1VMd3h0S1J3TFFuUkFhVkdnR25PNGEwQ0MxY01URUJNb2I0ZjhNUW95dmYxYVhkSXpPMEJB?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Oregon",
-      "district": null,
-      "headline": "Southern Oregon schools report gains from cellphone ban but face enforcement challenges - Oregon Public Broadcas...",
-      "date": "Fri, 17 Jul 2026 07:00:00 GMT",
-      "source": "Oregon Public Broadcasting - OPB",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQW9EX3RHdzJTd09sR2YzRmJNTVJ6WWE2X3dmSldRYnNncS15OFBlQWlCRHk4RDB2SzlTcTYwQ3c5cjR2bl9FcE55OXF2a2N6eGV5Z0tYMHdKT0NGWlRrRHZLV1JRUUxCSWFBVGtfMDlWT2tSbEkwWDY4cGtfUUlRVGs0NHJ4Y3BKcGlzMEZpS29QQndqZ0M3TTVCMA?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Arkansas",
-      "district": null,
-      "headline": "This private school in Arkansas had students scrub floors and attack a fellow classmate.",
-      "date": "Thu, 16 Jul 2026 07:00:00 GMT",
-      "source": "Arkansas Advocate",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVXktbDZpUXhSS3l5WVowTTZaeHdBMnlodDZIVmNUdlcwTGpNdzkyVjFUUUtIQzFTeVFXejVpUk1GM01MdWVOeWZYS084Q2IxSGt0NHdhSEJDX0w1RFhLejJ3cWNhVnVpSUVvazVTUnB6MG9BQW9IS1FjSmhTcEpJM0xLLWVuRGZLeU00em5kQWVOaTVZYUNIY0FkMjg2TDcteE5CRHozT2VUMzViUlk1bTE5ZDVTbTY5SDRKSXlqVG8xdW1CYjRV?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -3263,16 +3453,6 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Oregon",
-      "district": null,
-      "headline": "Southern Oregon schools report gains from cell phone ban but face enforcement challenges",
-      "date": "Thu, 16 Jul 2026 07:00:00 GMT",
-      "source": "Jefferson Public Radio",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QS2Y2OU5XbjljTzliNjNQYWxXNzFBXzVmcVZJZnkyYzlkTHZmQmRIQkxvWjdjUWdZbG92dnRrbFlLampNRnp4R1l3V1U4T256YjNsano0TzM2bmdYZTE5T1VGc2Nna0gtT3JBaHRfbTh4SV9mOFozamRR?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
       "state": "Louisiana",
       "district": null,
       "headline": "Louisiana college student IDs can soon be digitized",
@@ -3283,22 +3463,22 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "West Virginia",
+      "district": null,
+      "headline": "What do West Virginia’s students want from their public schools? Here’s what four of them say.",
+      "date": "Wed, 15 Jul 2026 07:00:00 GMT",
+      "source": "Mountain State Spotlight",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWXJJamVZVnBkTkVCNmtzZW1LdExLQk1MczdQZWNUR1Z3X2xWZTE2ZWNMYzRvTHhubFlOX005bER5dE9YN1hBeFRJejAzNlZJM0RNWEJocXg1U21JWkJBU295Qk02ZzNSemlBV181S2ZQVXg4a01rM2dVTmdaa09HWHNrMA?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "Utah",
       "district": null,
       "headline": "Opinion: The impact and hope of phone-free classrooms in Utah",
       "date": "Tue, 14 Jul 2026 07:00:00 GMT",
       "source": "Deseret News",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQzhqQy1xemt1dHJUUTNjeEp4aXVCQTlxLUhTRVl5bndJZ3hzRHZqOHFDNFdaT3dsSm9VR0VzV0xWZTFZZHBIMHcyX1RBVHFNVHZBLVB6TzN0emg1cUY1UnUxUUp5YWxIVHNxSjJ0M19UMHh0TXdKcVhUS2xwdlZiTWlSaXNUVzR5di1DWQ?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Colorado",
-      "district": null,
-      "headline": "All Colorado school districts must now have a cellphone policy. Here’s what the 20 largest adopted",
-      "date": "Wed, 08 Jul 2026 07:00:00 GMT",
-      "source": "KUNC",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdEVJWDIyQXNLb05TOHQzWTJnQ2NfcS1rT0dEOTRPMU8tN0VFZm1rNXVUQWJod0hOM1dMUE9jQ09pZGNSSTctdUI1RGhRRGYwY3hpQ0haVGEtcWdZNFlxUE04d2QzalFsLXJDbkVBdmh5VGdKV1h3NEtiYURsTWczalJpVldYcGxOblBpXzFKMFc2dVZucnZkYVZSbHlrOWZvWWs1ZWwtYktVTWpkVjRPUWlrbEtzNFh2QlctcThSY01jZGFFV0tWeUQzTDZ1dw?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -3323,6 +3503,16 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "Nevada",
+      "district": null,
+      "headline": "H.S. students seen as largest group hit by cars going to and from Southern NV schools",
+      "date": "Thu, 02 Jul 2026 07:00:00 GMT",
+      "source": "KSNV",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcTVXLXJqY3lKNVNka2V2eW5VTVAwN0xTNjUtd09VTW5JSHhiTVJIS1pUZXZ0ZEd4WjFEOGJyZzVJX29uYl9JYmJfdFYwYi15aFFOdS1zLVV3YnpGQ0swd0pSS19IdkpLVkVtZkQyM3R1a095Y0FGeWJMdjBuT0l1Z01CcUw5TV92WnBzb2R1VThwWFVsc3B5d1VaUllrSE5ic19pcXZzMkI2UTFtYU5obnZfT2c?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "Wyoming",
       "district": null,
       "headline": "Wyoming Students Participate in Summer High School Institute at UW",
@@ -3339,16 +3529,6 @@ window.NEWS_CACHE_DATA = {
       "date": "Wed, 01 Jul 2026 07:00:00 GMT",
       "source": "FOX5 Vegas",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVnhlSkdZYjZwREdYX3E0ajRsdTR0LUdxSnJWS1BzTXAteE1tYUo2a2VtSFNkd1IzbWJ3V2xtQ29vUFM5SHZYdDBKQ211bW90RDBkZ2Z4S2tWTzc4NzZibk5HWFN1YXVfMnRPc3ItZGFTOGwxMXJvSmttbWhMREpoQTJodHJMd1BZQTBtX09JeU1WaFppTG9vSFVLLVk0ZVhvWEhLemtn0gG6AUFVX3lxTFBrS2ZULUJzLW9JTmpkaS1UY2xxWGduRTJMQlBhdkV4YVBHdHUyaW1YSkJFeVp1aVg2SmRzYXp4V0tfVUlPU21nUkpOalJkalBqaExJaGlYMTVjV1ZrXzhNTnJ5R1lvNVZ4dHhRazFmTGlVaEp0dGdGc3MwcGxNdngzMXRDVkZWaWRCWnZZTWdSNFhkMGZHUFppR1czWmt4cFNxQjlieDAyc1NKcDNmOXJWVERLY21TTVJjUQ?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Nevada",
-      "district": null,
-      "headline": "Nevada’s new school cellphone law takes effect, requiring districts to set rules and penalties",
-      "date": "Wed, 01 Jul 2026 07:00:00 GMT",
-      "source": "FOX5 Vegas",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMHRrRGY3WkNmR0taNFN2T05vN1NLc2FVMk9EUTZLS0dMWkI5UTVTWnZETXNoVDg2d1o0UnI5S0pKWWdlQzdxNzBPU3A1aW5Lajd2Y2doZnd2ZDlwc2RXTFdIR0EtcFo5WUJCWGY1am5FN19EUlFfM0ZvLTBQSWRkT194WVpOenk1bHNreEVMMjdGSmJuYU83V0tQSjVUZ3VzVXBhUjBYWlc1aHZoc0wwVEh3M0hIWWJIUG9lblZmZzdBNmpkRlg1RQ?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -3403,16 +3583,6 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Oregon",
-      "district": null,
-      "headline": "Ferguson’s call for school cellphone ban has a familiar ring to it in Olympia - Oregon Public Broadcasting",
-      "date": "Mon, 22 Jun 2026 07:00:00 GMT",
-      "source": "Oregon Public Broadcasting - OPB",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZnJWdW5YNUJ1bnVSaHAzTWJyd1g5NE5XaDJZWEw4V0ZKWVd5c0E0QUhPVjBzcXlhcXNTUWtiVHJQQmFaZmJEZUlOUU50SmR3YTdXTFZpRXplNzIxc1pRQ3hhNW05WHFnMDBzVldvcVptVWZESm85eHppeWpnbncyOEs4d2xyVy1PQVIxZmxVbWd2TTBkZUNNSQ?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
       "state": "Virginia",
       "district": null,
       "headline": "Cellphone Ban Frustrates Parents, Students, Teachers at This Va. High School",
@@ -3443,22 +3613,22 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "Wyoming",
+      "district": null,
+      "headline": "Wyoming’s small schools have big ‘silo’ problems under new funding model",
+      "date": "Mon, 15 Jun 2026 07:00:00 GMT",
+      "source": "WyoFile",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb3ZRa25fRWtsaHJ2alo4Tm00YmZ5SFpqSHFvMVhfNk9yVmhTekkxZGFTQml3ZlhHZWRNQzlUZnFaUThOcXI0NlRkQkZKdFRzVzNqclhtRE5rakRRbzFROXZGSmU4eUV0Z01Zd3RhS0FrRG9NSUczOWFDblI0NnhyNWVMNlFfbGZ1cUIwNFBHTWJfU0Rk?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "Louisiana",
       "district": null,
       "headline": "Louisiana school cell phone ban earns positive reviews after first year",
       "date": "Fri, 12 Jun 2026 07:00:00 GMT",
       "source": "KTBS 3",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYkhyS0gyQXB2WTlnSXgzVmF0c0JWLUh3VWNNUVJUTXdaYkZ5UlhWb2dwR1dIY3d2RVJMTW53YUoxR2pqR0ROY0gxUEgzaUZNcXYwVTc2aWs0UjE4QWdQRGd0dEhLQkc1S2UweDVfV216dDZjODZXQVZyMTBoVGNxcGViaWMxZ1J4ZHBPY0NEUGJEYXNFaUgyMnRUX1hoam9NWC1NVDBmU2JETy1oTVZfS1hSYkJXV1gycVF5OUZNbEpiOVFqT3ItM05MVUZJOXY3MjRqQlFrRjRNUF9xUGFjdA?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "North Dakota",
-      "district": null,
-      "headline": "Fargo Christian school sues North Dakota over state teacher licensing laws",
-      "date": "Thu, 11 Jun 2026 07:00:00 GMT",
-      "source": "KSJB AM 600",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LOWl4ZFc4aEVqX000cXJvZjd1M3BtbHQ3QWtMZ3pPZUhMR1l3M0d6eURKYXo0YmNDYk5pWmkwTWowdWJhamZfbWxKQ01UeXBVNHc?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -3473,12 +3643,12 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Oregon",
+      "state": "Wyoming",
       "district": null,
-      "headline": "Washington governor announces proposal to ban cellphones in public schools - Oregon Public Broadcasting",
-      "date": "Wed, 10 Jun 2026 07:00:00 GMT",
-      "source": "Oregon Public Broadcasting - OPB",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV0gyVXZVejN0aGNwcEpOWGxzd0F3TUZIandpUEJ0c19GaV9SS0hJczM5VHg4YkxMOWg0R05DZnpNMHpjQ0dxYVlVY1NWTE9EUGQxSXlUeDYyN2J0UEp4Um9yM2xTcUVfblVFcUEtWXRRbktRTzBXc3RqaFI3MUlleVR0QQ?oc=5",
+      "headline": "Wyoming students spend less time in PE. An expert wants to change that.",
+      "date": "Fri, 05 Jun 2026 07:00:00 GMT",
+      "source": "WyoFile",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVGRUbE5LdHVyYnBmQUJGWlVmMXpGMy1ZbjNtQXhOeVAtVnUxcG04ejdZVHhEWlB1TUZyRVBhblMyMTFXMXc1cDdfWTZMcWVyMmM2NEFQN25tZjVtV0taVDh5bG5kQVpzVlRzckRURHpyQ1BiUHo5VnJ0R0VwMENDeER1MXowbHpLLU1LemF6ZE1HSDJf?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -3513,12 +3683,12 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Iowa",
+      "state": "Rhode Island",
       "district": null,
-      "headline": "In Iowa, RFK, Jr. issues Surgeon General’s Warning about kids’ screen time",
+      "headline": "‘It was time.’ Infante-Green says she’s ready to hand back keys to Providence schools",
       "date": "Thu, 21 May 2026 07:00:00 GMT",
-      "source": "Radio Iowa",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUVBQSTVNQ3AxRE9DMkVwV0pIdkNRNEpONzdSenBRWmRFd09TX0x1SEl4Ml9id1BCWEhTR2RpU09SVUhxWDd4T3FTLUljOFhGNy1WU0RjU2RLX1hZQXV6N1kyQTctdl9CVk5QU0lIR2RiaXBlTlZvU0YzbnBJSjI2blVmWUJuTHNOcTlNT2NXVUhZbk5FMUR2SG8tYXFIbmUtcUR2X0hXQ2hfREU?oc=5",
+      "source": "Rhode Island Current",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQnh5MW5KTXhzelNMMFJwbWpGZ09FSkdBVXBfSmsxWlRRTnFnaHhPQnVqSFdFQ0p2WFhnS01XMXAzXy1KT04zbnNvR2xFNXYxYjZ4TWxzRWo3ZU01VW5NNERmQUpKVTJlRkZxMXNHN2Y1eFhFRGtvOHA0X2JFNEtDb2Zoc3hWODlURHBhbUdzYlUyRWdfd29rVFhNN1hyR09BNXFMdHdWVUs0bWFfTDNuT2Z1OHg1cjFkcnBzWDZoRDVZQQ?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -3529,16 +3699,6 @@ window.NEWS_CACHE_DATA = {
       "date": "Wed, 20 May 2026 07:00:00 GMT",
       "source": "Fox News",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdWE1YmM1Z2NPVVRfOUxqbFQtOEVMZklYY0xoeHFkSUlaenZrVDJyZkFTTk56cVAxLWN6V2FXZFJyZGRyWktfWGNQTU8yWktjRkViUXBCVlN2ZERMWWhrWUxRMWg5S2o5WVZ5MnBnbHBWTlcyV0wtYm5UcGEyaGxDTVBlT0tLZ08zZ1FsN1hVLTh3MWp0WjNVSWlzRGpENkNvc1dDbThBSDNvSGNENTdIOVdVSUV0MExmRXhRaXJqY0g?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Tennessee",
-      "district": null,
-      "headline": "As Tennessee limits screen time for young students, here's how low-tech learning plays out in one school",
-      "date": "Wed, 20 May 2026 07:00:00 GMT",
-      "source": "WPLN News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdzdpN3RreDdhN0NsYTROcmVvbGNHMVFLQmxPbFA3YXVBMGV5Tm1jNjNsaFdlQkZvYkZ2VkVjdENUUHhuNHp2dDlQMllLRXRlLUo2c1hFNWZyU3ZBNDB6VnNJQzRiR2o5Tm9hY3pQNmpIVFJMSWdBdjYxcTRIWjhpOW1oS0ZqUURvUm5NM0VlSnpFSTN0NmZxaVhjSFhzNFdFV2tZMmdVb3RMYkhEYkJ2aGNydGZXbFhtTzJ5akJpZ1pCN28?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -3563,22 +3723,12 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Louisiana",
+      "state": "West Virginia",
       "district": null,
-      "headline": "Several states — and the LA public schools — are setting limits on screen time",
-      "date": "Fri, 01 May 2026 07:00:00 GMT",
-      "source": "NPR",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ2JhbGlXOEJPcXJpR2UtRENYZG5HemMtdlVOa3BZdm5oaVVwaEtybVpGd0JpaVJEdUVmZm5VeHFiWW93ZEJDamhKc2s3azViZF9yM1c4bXB2TF9BeXNJTjA0U1dRUEIxUm8xWUhxZkNieFJqMFBNQ2J2TnVMbVMyRDFCLURRQWxReGY0?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Montana",
-      "district": null,
-      "headline": "Montana State STEM student admitted to prestigious pre-law program",
+      "headline": "Jefferson County Schools Go Virtual Friday After Two Days Of Threats",
       "date": "Thu, 30 Apr 2026 07:00:00 GMT",
-      "source": "Montana State University",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMWJUemNfa285SGdnLUwtTkJYUVBKMmptR3RFV2dVdEVXUzRVTUlHTzFlc01BWV9QeThlQ0YxQkNUT1B6RWYyZkRGeGZnWG9UT0VScGJ6WjNGaE9xMVpjN1g2c1N4SVY2WnpNUG5CTFhuMzBGQ2Z6SlY5X0NJcUI1SUNUS2VQUS1VT2dKaXl4VjZCSU9KY2ctbjhPdFh2SENOV3Q4?oc=5",
+      "source": "West Virginia Public Broadcasting",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTU9SWnJ0Y2x1bzExZFdENUc0MFNQN0xNaV9pS3NCa1g3bkJmRGR1WHdyOF8zcEdhSEdHdHhPWWJnMmU2eVdseWh1OGIzMm1Yb183cktaZl9vTWJuVTh4dFdSbFJaNlVfRkVGRlVsaDVtcl9xUlJ5d3hlVnpna3pBNzhWU2trXzVRRmV1SUt0X1BRWjdTckxoNXJZRjVzdmppek5nRDNkYnJJdw?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -3593,42 +3743,12 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Virginia",
-      "district": null,
-      "headline": "How Online School Builds Self-Discipline Without Cell Phone Bans",
-      "date": "Wed, 29 Apr 2026 07:00:00 GMT",
-      "source": "West Virginia Press Association",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRE9zcU8zanozY1RkWWJUeVhDRFdpTHRMXzZxWDVndzZBZmFuYVBpRTJOeFZxSDBGZFEyajhQN1BSbHQ1WVZCeTdMdVdOekFRUDduUGdDeTdLVnBKZXJGOHJFOG90ZGRnY05WQnd0WXN5cGhONFlZcEEzQ29kQXpWUFFMS0xzT0dON29qQWptUVljaWttZDREQmp0QVRMSnc?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "West Virginia",
-      "district": null,
-      "headline": "How Online School Builds Self-Discipline Without Cell Phone Bans",
-      "date": "Wed, 29 Apr 2026 07:00:00 GMT",
-      "source": "West Virginia Press Association",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRE9zcU8zanozY1RkWWJUeVhDRFdpTHRMXzZxWDVndzZBZmFuYVBpRTJOeFZxSDBGZFEyajhQN1BSbHQ1WVZCeTdMdVdOekFRUDduUGdDeTdLVnBKZXJGOHJFOG90ZGRnY05WQnd0WXN5cGhONFlZcEEzQ29kQXpWUFFMS0xzT0dON29qQWptUVljaWttZDREQmp0QVRMSnc?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
       "state": "Ohio",
       "district": null,
       "headline": "I-TEAM Special Report: How Ohio’s cell phone ban is transforming the classroom",
       "date": "Wed, 15 Apr 2026 07:00:00 GMT",
       "source": "WTVG",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaFVscnl3M1JvU0VHSGtpc3p5TFNTZFY3RmZuVmVTTVkxaWxGTklzR1pjWW5NTVRYcks4ejN5Rk82MnpBd2tzNzhBN2JudDA5d2NYWWFoN1dwOTdacFJ3Sy1CbUFOOE9ZUGI3RDI2MVVCNzRxZDhINm5EMDVmZ1ZkQkVaaXF6dlJMMlZxekNKVFN5YmlWM05BSmU1cXhjN3lGX2fSAbYBQVVfeXFMTVRkbWUyMzZnSGwtYUZBTjZNanlGXzE1Qjh6RE1nNWpwWXpDVXVsYldsSVU2eWliT0ZMN0JndmRULVhGbGp1blYzWnhZQzZocG4wSmIyX1VvLVRJeko4ZFhpZmM3RUt5LXAyMHlyRVBTWDVFTkFKS0dpSEFLYlpCV1hiNFF1Mzd5X0Uzc0dDZ291LTBObUF2UTZzbUFDOTV2LVE3cGI3d1kwRFdDUE14TnBHMUE5QkE?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Virginia",
-      "district": null,
-      "headline": "Va. tightens student cell phone bans under newly signed law from Fairfax senator",
-      "date": "Mon, 13 Apr 2026 07:00:00 GMT",
-      "source": "FFXnow",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYnU5N0M1aTFLLTlqNnRGS1R2ZTlNN3hYSEJQamU5bmpnZFBaTnhlWFJCWVlsX0JWMlc0YUJrTzZFejIycDZjWUZpWjNTZGJVMUJPOE8tNEZDWGRTaDh3c3hJN2lHZFdUdmRwMnc0VHhUZ01LY2pXYXh6WDJkejlNZEVvWHVaRmtadkVKNGNfQVBhSG8xdEIwRUoxSU05RUFLcVBaUGxuQmk5clU1Q1FnVTcxSHc?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -3653,12 +3773,32 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Wyoming",
+      "state": "South Dakota",
       "district": null,
-      "headline": "Silos, cellphones and literacy: Breaking down Wyoming’s new public ed policies",
-      "date": "Fri, 20 Mar 2026 07:00:00 GMT",
-      "source": "Wyoming Public Media",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbTlTN2VJSTMxVW5iOWFTdHZNRVUwQzFPZG1LNDh2djlKdjFoLVhxRWhlOUc2UVFjWWdOQlBDa3RzWXdOTWdRS1RLSmFaNjhOOGFIdndPR2VuU29BSmd4M0lhRWhSVy1WekRYV1RyNGFmbG9CckRyR0hlUUsxR1pMRlVWQVkzOXExNExhSzg2RzVVN0hpM3h0cDkxQWlNUmxGNVdSM20xR0pyWlQxOWY2Vi1fUmRhSjRua3I4OWdzdnhNbFRfYndzaTlmbzZfdw?oc=5",
+      "headline": "South Dakota expands universal free school meal access",
+      "date": "Tue, 31 Mar 2026 07:00:00 GMT",
+      "source": "FoodService Director",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTzNRXzRZMUxkTXg1a2s4eV9hSWYxM0lEeUgxUkVMbTlHUmZiazBQZFRZTVdzOXZUaUUzX09hU050WjZHemhuMWR0TWxVb2M4enFwVnhLcWMtZ1RJMzQyYTlLeEJTOEVJNHdscGp5ZTNtNWQwWmVHYVl2eTJyX0Z4UGdFVm85MXhXc0x1YzJyMHVrWWd5R09pQ25HOW5vRTFhTnlCSk1HZXlhb25YcGhxZkFkSzgyZFM1TlFsZDNMQQ?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "South Carolina",
+      "district": null,
+      "headline": "South Carolina bill would require mobile panic alerts in schools to speed emergency response",
+      "date": "Mon, 30 Mar 2026 07:00:00 GMT",
+      "source": "WBTV",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONHpiRGwyQzZONmVQNkRCMGVQcFRLOVpTMU9XNHY2Z1lIR05LcUJEekNqU29LVGxSbFlBMGdHejR1amRxSHpEbERONEw4SmpQTGNrMXMtMDVKX0JpS0JWV0RtS3V5ejF0bUd1MGhlMDQ4WUozQ3lDaFE5UG1KSnk2NDJaNUFvVW1GMnlZUVVjTGpFY2JFeDJEUGMyT2prTGoycTJ4SlphTHNqdERMT1lVeVZrTmlHN3JSRU400gHPAUFVX3lxTE1hNmtNbm9uXzl0MmlVRHJaQnpkOTE1N2JqWE91a1R4SHdlZGo5MzlxLWlsaGRhYVNLXzgxQTlZUVJNQ0xSdXNQbTBxRW9ZZmp6ZnRLX05KSzAzVXZ6ZTJzdEtpMEZZeFRDMkhNNmVZbzIzWlRiWV9NRTdNOUo2RXRiT21lblNtMTFvN08tVThZU3dncDI3MmpLenBZUHZnWHVwVnBjWUxKWWlxZVZLR3h6dEd3UnlOckZDc204WlJ0RTVOZ0pzdXJwY0pGZXR2Yw?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "South Carolina",
+      "district": null,
+      "headline": "South Carolina considers mobile panic button system for schools to increase safety",
+      "date": "Thu, 26 Mar 2026 07:00:00 GMT",
+      "source": "Heartlander News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdXBxMHBGSXFLdm5HZGVDd3ZVaDRnX2RvbjVJTE1Nemdvc192bkZWMklwMXgxc1BRcHFZejkwNUpBWUFHSHh6RzdLZXV2U0F2cGJTbjByU3o2Q2JsSVQ4XzRYcVI0YnlsTm45Q1RReW9PRHQ5czVhZ09oQ1VkSlhVRTM1eU54bTdIenEzNzFXdW5BRlU3NzJxZm9qNlBocWJRMVowaDlwZUpqVHRWRDFraA?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -3703,42 +3843,12 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "Wyoming",
+      "state": "South Dakota",
       "district": null,
-      "headline": "Wyoming Governor Signs New Laws On Oil, Health, And Education, While Vetoing Key Budget Bill",
-      "date": "Mon, 09 Mar 2026 07:00:00 GMT",
-      "source": "KGAB",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYcksyQm0zVkJETWxtSjAtMnBfaUJ3VGlFLUxyb01PNXJYaGE0OExFV1pIYmViTmxFT1FoWnhHamVZWjRGQ2kwWWtmb1FCYXNFT2ZoTmZXeUxJa0hjR0RKZ0U0c1A?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Wyoming",
-      "district": null,
-      "headline": "Bill to ban ‘sexually explicit’ books from school libraries dies",
-      "date": "Thu, 05 Mar 2026 08:00:00 GMT",
-      "source": "Wyoming Public Media",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ2hySTNDdGsxTnhZZlZ5YU1lVUdoQXZTVFhONjdfc0Rsd0FFeWN4Nnk5MVZuV09vUk5jSzlLUzRhNmg1ZE4weFkwV05PZGVtNG9YUmVLdFZNNGZTeHBSbW5ac3ItVEFJR2VNZWxHLUcyQUtmZFhlWVIwM1dkSE8xYmxzVmNPR0U5UHBRTWxFdDVSSWV1RXJldjdqWXlVS2xxd21RaFpYdTdJNGZqRWpMTXhfQnVqbVJINGc?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Rhode Island",
-      "district": null,
-      "headline": "Bill Spotlight: Rhode Island Ban on Smartphones",
-      "date": "Wed, 04 Mar 2026 08:00:00 GMT",
-      "source": "paragoninstitute.org",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMUlUamlTczREdEZ1ZVlpaHg2SW52WF81RURaRFYzRTI3LWU3Y0RtUXVzRFhRa2g0ZjczYTVUMHVpVXdKYU9ldmNnbWx2cnBQQTkydUtUbEdDNEVsRnpLcFJXS2VGc3hBeVRxTWpZcWlIWE9IY2RGN1ZYSUdTTEg3UXZR?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Rhode Island",
-      "district": null,
-      "headline": "School sports anti-hazing bill sees no opposition during RI House panel hearing",
-      "date": "Wed, 04 Mar 2026 08:00:00 GMT",
-      "source": "Rhode Island Current",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVnZmQlhyNzZjbk8td0REMEsxSUNkcVdzaU10Tm5TMkw5Qy1UOHh4TXZyUFk0bk9CbE0wSXZzdFRHUTlyUkpUZlRaempvblBwVXdHeEJEbEhnY2tfUXNZYXg4SlVEcjJ0bVRBaWMybnZITEIzc2ROTzBxclhXb3c4RTRMbWM0SlFiUHdjMHEtQ0laNU9GazMzU3IzYWVVc1lHUEJtTmdTTi1ZQUhYa1l3a08yaFB5Z290SXhJTU9HQQ?oc=5",
+      "headline": "South Dakota Legislature: School cellphone ban comes up short - Brookings Register -",
+      "date": "Tue, 03 Mar 2026 08:00:00 GMT",
+      "source": "Brookings Register -",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdHpvWFQtbkRJa2llUHFldkJtVGJldWZTM0tFQlBtN09MX1l2R1ZULW4tU1R0aVRvM3ZINWpmOXJkOXoySklhY2FwMWtMMzFrZW0xcUVFU1UwWUZYTER4ZTBjeHM4T21QMmR5LTBiQmw2VlQ2T19VQ21haWVvWkdYRWpFYkdDeWRRSTFDWW9mSjhNN1BOXzRtS2FaNmpZV3dBUXc?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -3773,6 +3883,36 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
+      "state": "Kentucky",
+      "district": null,
+      "headline": "What worked and what didn't with a cellphone ban at a Kentucky school",
+      "date": "Fri, 20 Feb 2026 08:00:00 GMT",
+      "source": "WBUR",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPelNkQ3FJX1RMa2lkZjBKcUhxOHM3Tzh0bFJXbGVScFVPb1hFaXRVSHdWS2lSdnVzN0FqQm5SSGh6dW5oTWFFVFhTT0RWYWJBMTMyYTRFZ0NiTlE0LUFFak5XWnhxbzZvalNzMjdRMGt1U3lqZWtScEdWVUpQeTNPbWhqemctQ2t2bDFJM29hTFRKQzZRV3Y4?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Kentucky",
+      "district": null,
+      "headline": "What worked and what didn't with a cellphone ban at a Kentucky school",
+      "date": "Fri, 20 Feb 2026 08:00:00 GMT",
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JYjRkaWlVaUM4N1hkUlVrQmRxUlJzYVVqTlZFbVhoVmNqdEYwQU9KdG8zSDAyZ3BVejFYMzdXejlzb1J2UXRKVFVuVkFkNEY1ZVY3dmNPLTE?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
+      "state": "Kentucky",
+      "district": null,
+      "headline": "What worked and what didn't with a cellphone ban at a Kentucky school",
+      "date": "Fri, 20 Feb 2026 08:00:00 GMT",
+      "source": "Ideastream",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdE4tc1hEcXZ3NmVkVUFtczlOUjZJb0o0Y0JEZFJqVkE3UEVoS3Z0Q3UzOU01UGZfeHhqYzBRZnJUMFhlZm1PeDJPX0dCMjJjeG0zejdwRnhJV3ZPLVVQZXVwbEFoWkZFdTQtNXlNdGFfOEIyRGh3Y1AwaUVXWGd6UUN0a0hfdDBsc1lFbmRtdDVsaWhudGt0Z0dXMWtZRGVaR18tN2tJX3JFdw?oc=5",
+      "type": "scrape",
+      "free": true
+    },
+    {
       "state": "Ohio",
       "district": null,
       "headline": "Commentary: Ohio’s school phone ban example shows mixed results",
@@ -3795,20 +3935,20 @@ window.NEWS_CACHE_DATA = {
     {
       "state": "New Mexico",
       "district": null,
-      "headline": "Bill completely banning cell phones at public and charter schools in New Mexico moves forward",
+      "headline": "New Mexico school cellphone ban clears Senate in 32-6 vote, heads to House",
       "date": "Mon, 16 Feb 2026 08:00:00 GMT",
-      "source": "KRQE",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUWFJVW9fbXRNbWhGWjRLUXBMcVBmNTZ1YmNzYXh3d2VSbko3bmFjeC1lWW5FaDZCZFNHaHhrcmVUaEdpMFZzal9BcDktNGVCRmlBSmlKTDRzZG5aQS1GNmgyRzZKQ3VsRlktNVV5aGtvb3ZtdzFoX0lqajgwdlU4Y2JUWUtWMU1LYkItdE9VTUtXZGFPeUJGOFZIcVJhbHl6OVJrX0ZnUnh3QjQ2SXZUWGJ5WnR0c3pWdF9kMlJWY18wemlRZTRna2lUMjFhaWZYNHc2cWpBNUlUR3Y2SHh6cm16ZDF1cGPSAewBQVVfeXFMUFNmZW9oMUUxTENqblQ1ODNKQ0ZfNEhHTlhWazZJMzEtejhIa3g1Q2VzLUxmMmxsU3Y0akdyMVBtakY3d3dPSHV3cUx5dTN1R1ZqUjdDUXFNZHdhUXFCZkFFbE5pNktEUnVSTlA3QzZjcnZaNEZ4STdybGdvdHA0TEFGckZWUER4ampHQmwzU204aHpPanRhRWlDemRLWjNFSkNyb2U3bXNwQVpPU0NUM19WYWhnYmhORmppOWlKZ1BQVHVkb3FMaEE0SWNlWTk3QUF6SHY5aWp2ZU1zdlpZd085Z2FRM055Y0FsTTM?oc=5",
+      "source": "Albuquerque Journal",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObDh2dC1IWFNuOEFVX3Uwamx2cWVlZDZUVEdCN3FoV2ctc2ZDWVhrOXZFaVR1cUFGNkp2RnpxRnRvcTQ3OEJ2aXNnaUktdzdvcjhCM1doTTlOSnU1aG9sMWtwSDh6WTN6WkwyU24xR1BBbkQ3dHFIbjdhT2hCUm5EbXpJVUtudFpXbWpLZXV3?oc=5",
       "type": "scrape",
       "free": true
     },
     {
       "state": "New Mexico",
       "district": null,
-      "headline": "New Mexico school cellphone ban clears Senate in 32-6 vote, heads to House",
+      "headline": "Bill completely banning cell phones at public and charter schools in New Mexico moves forward",
       "date": "Mon, 16 Feb 2026 08:00:00 GMT",
-      "source": "Albuquerque Journal",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObDh2dC1IWFNuOEFVX3Uwamx2cWVlZDZUVEdCN3FoV2ctc2ZDWVhrOXZFaVR1cUFGNkp2RnpxRnRvcTQ3OEJ2aXNnaUktdzdvcjhCM1doTTlOSnU1aG9sMWtwSDh6WTN6WkwyU24xR1BBbkQ3dHFIbjdhT2hCUm5EbXpJVUtudFpXbWpLZXV3?oc=5",
+      "source": "KRQE",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUWFJVW9fbXRNbWhGWjRLUXBMcVBmNTZ1YmNzYXh3d2VSbko3bmFjeC1lWW5FaDZCZFNHaHhrcmVUaEdpMFZzal9BcDktNGVCRmlBSmlKTDRzZG5aQS1GNmgyRzZKQ3VsRlktNVV5aGtvb3ZtdzFoX0lqajgwdlU4Y2JUWUtWMU1LYkItdE9VTUtXZGFPeUJGOFZIcVJhbHl6OVJrX0ZnUnh3QjQ2SXZUWGJ5WnR0c3pWdF9kMlJWY18wemlRZTRna2lUMjFhaWZYNHc2cWpBNUlUR3Y2SHh6cm16ZDF1cGPSAewBQVVfeXFMUFNmZW9oMUUxTENqblQ1ODNKQ0ZfNEhHTlhWazZJMzEtejhIa3g1Q2VzLUxmMmxsU3Y0akdyMVBtakY3d3dPSHV3cUx5dTN1R1ZqUjdDUXFNZHdhUXFCZkFFbE5pNktEUnVSTlA3QzZjcnZaNEZ4STdybGdvdHA0TEFGckZWUER4ampHQmwzU204aHpPanRhRWlDemRLWjNFSkNyb2U3bXNwQVpPU0NUM19WYWhnYmhORmppOWlKZ1BQVHVkb3FMaEE0SWNlWTk3QUF6SHY5aWp2ZU1zdlpZd085Z2FRM055Y0FsTTM?oc=5",
       "type": "scrape",
       "free": true
     },
@@ -3853,152 +3993,12 @@ window.NEWS_CACHE_DATA = {
       "free": true
     },
     {
-      "state": "West Virginia",
-      "district": null,
-      "headline": "West Virginia public schools increase training for children to prevent online sextortion",
-      "date": "Tue, 23 Dec 2025 08:00:00 GMT",
-      "source": "West Virginia Watch",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVGpyZ3RXN3hLcUZqSm1uUGh5dEpWbnNWQlN6SEN2cWp0SEZ6SFM5WVVWMjRiSWFhQTZwbFl4SzhzbF80YnpmOFU5cXJEWTJnbjBQcGdDeGoxWUZKWW16RXZJd2lIeU40M0ozT1p6OUZ5bWxqblN2ZDlQZE5wTUpqY1d4TFNWUnZJd1otVHczVGNhTHhUVHhtVGVXZUhwSjJkWEstMkJHcGxvbUg0bFNiSTk0SzRwM2l1d21SUEdQNTZsNUJENUZQUGx3?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "West Virginia",
-      "district": null,
-      "headline": "West Virginia again bans religious reasons for school vaccine exemptions",
-      "date": "Tue, 02 Dec 2025 08:00:00 GMT",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRmxXZjlONXV1UU42YmRUZDhJN0FIV0FQQXZ1VWkwZkZNRmg2ZWZYc2QtR2I1eUJhSFNhZWo0Zm4xZks2QTloUmVncDZPdXQ0TkVpUWlqbC01STg2M1gzSGNWZ3VyWkd3NlFrNXZveGRNWmVSbTNSUGhhaGp2eUJKVEJ0VnM0YlNKZW5IeE9VY1Vna0ZPWTQ2NFc0ckhrSWpOYzNMN3g0VmM0dUpHRkhv?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "West Virginia",
-      "district": null,
-      "headline": "International group sues WV health, education officials over state’s new artificial food dye ban",
-      "date": "Mon, 13 Oct 2025 07:00:00 GMT",
-      "source": "West Virginia Watch",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc0FtSy1pZHB5QS1FVElheVo4VzJFU1JKVTVnZHQycXpPOVk1RWxMb3IwUW1vcUtIZW4wYmFVXzhfMnJ5c3ByV3MwdWo0T0VkenBOM1Q5MlpFc0ZwSEZ6ZHVyaUNTcDFMa0tPOG5KM1FQQU5ZU0tsSkRFUnY4dFd1ZUQySkdqWnN6dS1DNlFuUkNGVE5rdngwRFVtVlQzcklwdWlhLVY5MUhiMzNfYVc5aldKNWZvcTc0VHlZQVV4SWN4S2hTYTlUMmlMNnJTWF92N0E?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Montana",
-      "district": null,
-      "headline": "Montana Family Foundation alerts schools on Title IX laws",
-      "date": "Fri, 03 Oct 2025 07:00:00 GMT",
-      "source": "KTVQ",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeU1kVUxsZGZUOWVMVTlGaWFMT1RwSHRvZWptQ2dZbU9jb29FbVFHVGlmeUFwNml4Y3RSWUo4MFBOcGR3cVBmNVNlekJfdi1sYnoyaXQ4b0RJRGFrZ1RaczNwQ1JNZ3kzRV9wUS1wNllfYkFaTUt1VEY5eVdXQXV3RzN1UVlLeDFKRVVfb2VUOWlkUHdvSURVeDVn?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "West Virginia",
-      "district": null,
-      "headline": "‘In God We Trust’ signs will do nothing to improve education in West Virginia",
-      "date": "Tue, 16 Sep 2025 07:00:00 GMT",
-      "source": "West Virginia Watch",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVF9lZ0RWNFAwb3ROcUxIQWhTZDVIc0VhRGNJc1FRZERSOGIxUjVDSDc1c2lrWmU0c00yWTlyaGtXdzFnT2RaWXZJczB2LUxxRjRNbzJzRzZmWjRfODRLcXNIZ2FFWVU3ckhGMkZwNW5RRnhqMDBmVnRpcjlWNnNSWlE3QkUyd2pDeUdJQmNGZzd6RnFtOVdvNGFfQUM1MFY0dkZBXzByQTVqM0JJdTdPbmFBaGFqV3dj?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
       "state": "South Dakota",
       "district": null,
       "headline": "One-third of SD school districts remove or lock away student phones",
       "date": "Fri, 29 Aug 2025 07:00:00 GMT",
       "source": "South Dakota Searchlight",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbjdadEdYOW9XNlVIZ1ZoQ1FrZXNScDlHMm90MkxZNXFYbTR1VHk1dFBraVgwODZZYVhVdkpCV09WZzBVUkt5LWdLWXJ5Q1lUWW9BcklNTzJ6TGY3UHhJVEhKLWRXc2hyRGdTbkE0dkp1MDFmcUpKR3dqUWk0WEpDNzhWYmlQUHVDalRMLVNkQmFFNHVyODFPcGV0OHhHNWN6clMySUNVV1FEVFZUR1dzSWkxQ3NYTU1zYlljNWpvdHA?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Montana",
-      "district": null,
-      "headline": "Governor Gianforte Kicks Off New School Year With Drummond Teachers",
-      "date": "Mon, 25 Aug 2025 07:00:00 GMT",
-      "source": "State of Montana Newsroom (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0NUMDRVdjB6UjNGbzR4T0Z3cS1EM0RIdTRGTTQ1dHJOMU9MOVFlNGNzMDQtQmR6akd3dHJvb0RQcU4wdXhlLXFJZ1VmR1VtN0JzQnZuejBfQVl3X2xBX2FhREJZdW9kOEFXNjN1LU5hS1d1V3JXVndaSVJyeXZjbGRHOHlYYnBDOWhva19EcTFWcUFxak1iOGN1a2JmdUZkWHlLWVVXaw?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "South Carolina",
-      "district": null,
-      "headline": "New school year starts with student cellphone ban in effect across SC",
-      "date": "Tue, 22 Jul 2025 07:00:00 GMT",
-      "source": "Live 5 News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSDc2bV9RbkYwaTNrYUV2MVpoZjM0VEVCUm1iUjRYUjNpdmYtQU0xd0g5bVRvV0hsdXk0c0JVYXVmMXczdWVqZjF2SFNMRXNqNlhFUS03N295QkFJX3pMbTRoMzlwbS1BaUM3TGEwY05DeUttWEloQm80OF91d01md1RoMml4QU0xbUoybFowdG8yQ2trc0ozUDFWako2T1RRaVlrUW9aVdIBuwFBVV95cUxQZUdadVJJZFBUUlR5bVlMd1Nib1BHbmx4QkwwM0ZNdDZuaFN3clZCbllIZlNJSS16U21iQ2ctR0ZpS1NmSnhyQzh6cHIxMUQyNjdTTHhDRTFWVUxVSFhoZ1E3WlozQmFqSnBsWTR2dU5IMVpjajM5VUszdGtqbks4MzExTmE5RnAwVk5oZm0zaFhueFNhZ3U3SXlrdU4xdWo2RWNGZnBaZ0FkMi1UTGxfQ1dTeHE0V01fTlZB?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "South Carolina",
-      "district": null,
-      "headline": "After a semester, SC schools' cellphone ban shows promise but raises enforcement questions",
-      "date": "Wed, 02 Jul 2025 07:00:00 GMT",
-      "source": "Post and Courier",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYkE0RU96RVBVMXBQa2dLZ1hfRm9DY0lKcERfWUtkT2M4UE9RMjNWZ0I4Uy1lbWpvaVpfUU8tRlJ2a1lqak9RVEdwS1lVRHk2Vy1fSmtWUmE5OC1zUml2Z0FUWVJRVGE2MjVxR3YxTGJCRk1WZXFURVVyd0lYU1A2emNjRzN3Znd6bVdTNlNUWU5BVTdFeW5HcnZVYnQ4SXdvWVl2T1doU1ZZdl9kdmdsbWs1MDF1OWJPa0N4V19NNE5mR0lQWEowX1pLa04?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "South Carolina",
-      "district": null,
-      "headline": "South Carolina now leads nation in state-mandated school book bans",
-      "date": "Tue, 06 May 2025 07:00:00 GMT",
-      "source": "ACLU of South Carolina",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSDJaZGV0RjByWGxUVFNHVHlIeHd1d0F2blpPM0Z4Wk9XclV6bXZYdWhuRlFJc19BM0E2Tjh4UFlXTXZrZ2IwdDVxZnNTbExQWTBXT1BSbXlNODk3d21mTEplM0RZS09KVjJzdUwxUkEtQWl1QUhObXNfcDQ1Nk4yTnpNZlU1MF9zTjhicjcyVEpRSlN5bjh2SVRzNkRsckc4LWlF?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Montana",
-      "district": null,
-      "headline": "Gov. Gianforte pushes for restrictions on mobile phone use in schools",
-      "date": "Thu, 27 Mar 2025 07:00:00 GMT",
-      "source": "Montana Public Radio",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeURrb3ZVdXRnV3BraGJHR1RTWnY2S3VSUFhYalRpX0tqWjdhTDZaOUZmVzJnUGJ2VXJzYlFjYWZtY1VaUGk1ekRUUXV2UjA1UG9QVmpVUERVQXhfVWFkV3J6c2x2WFpjNkEtVHV2amNDbEkyXzdrZldJSzlNSzcxMjltNkJnV0M4MHVZWWs2b1VtbzRoUEFFZ05CUVBEa2tWLVpfTU1fUVA0Zmp2dHZ5aFkzUQ?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "South Dakota",
-      "district": null,
-      "headline": "SD House defeats gender identity notification bill and taxpayer-funded education lobbying ban",
-      "date": "Fri, 14 Feb 2025 08:00:00 GMT",
-      "source": "South Dakota Searchlight",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOTlwcEJvd0dZOUlhVDN0aVYxQ0hIQkc3R1JBYWRKS2ttSUduVHJFZjZVVzZjZ3p4SjFXdHI2Y1VpclE0ZTBoSm5pQllUYnJvOHN1QmFWWVFSRVJWbVJOcmZrQ01xYVdkcEJlb0huM252WFFXSlRaTG9nVkhqMU5EdnpRbWw5d0dBZC1hOGtkRGhlRWU0VWJzckxtdEJTZE1nNTBIMV95QkNuT1NLRjZybFBBUXE2Wlpndm4zaFV5WjdJU3hSRnp2c3lDY2dqZw?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Montana",
-      "district": null,
-      "headline": "Governor Gianforte Discusses \"Cell Phone-Free\" Schools in Superior",
-      "date": "Tue, 10 Sep 2024 07:00:00 GMT",
-      "source": "State of Montana Newsroom (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdTJtSnYxaHQxSl9OYmxZN3dDOUJHazMwY201cmRRTzRYdGVWT0NGdEk4MXN5UDNfU19Td2RmR3E3clVWN1JDalotU3dlOTV2aGZ6YVJKcW5kV0pxNkQ3VXZtSV9rNF9veTBIamRMaXFuQWxTbnV3ME1qdGljTkZsU3ZRQVJIS0dieHlhTGExYWE5a05SUUhteTh2c1IzU0l4MjlZ?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "Montana",
-      "district": null,
-      "headline": "Helena to consider limiting billboards",
-      "date": "Mon, 09 Sep 2024 07:00:00 GMT",
-      "source": "Montana Free Press",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWFZzNUdHVFNvWmViNjFucDdTTGd0WUZuVVROZk40ZmdkWFR6QXpibENCNjlWQlBpaWxJS0wzMkplUGJLbXVaeV96ZmJZMEFpd1lWVG9pWW43WGRHdWNhNDI5MTVMWXNuQjFxbUtFZzgxTXZGWW44ZENVdXpKMjB3N3hNckswZw?oc=5",
-      "type": "scrape",
-      "free": true
-    },
-    {
-      "state": "South Dakota",
-      "district": null,
-      "headline": "A Jewish Florida man looks to South Dakota in bid to overturn Supreme Court ban on school prayer",
-      "date": "Thu, 29 Aug 2024 07:00:00 GMT",
-      "source": "Jewish Telegraphic Agency",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdlFkWWl4Q1cxMXNjVnY4cHdBNUJoc3RXZFBsSVZPRDFOdERBbHNlaV9wNzlaZF84UkJnM1VURVlRYzFIU1FBX3loQVl3V1VlbXY2a1hQX18zR1d6eFJUZWRSNEVhR0lHQk1sOG14UEhEZ29ZTnJUVTZMa19Zdnp1WlpBMkp5eUtZakJHSGFKOTFPVzB4cHY5d1BWRTBlQmtjeGRla0tibzA2OENfckJIMGF0OXNWcEw0Nk5fUGdPN0hHQUNpb2s1VUhDQWpoM0d4LXZ3dmpR?oc=5",
       "type": "scrape",
       "free": true
     }
